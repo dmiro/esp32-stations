@@ -1,26 +1,26 @@
 top_votes.txt
-1000
+100
 
 top_click.txt
-1000
+100
 
 country_es.txt
-1757
+50
 
 lang_es.txt
-5000
+50
 
 tag_dance.txt
-1909
+50
 
 tag_90s.txt
-969
+50
 
 country_us.txt
-5000
+50
 
 lang_en.txt
-5000
+50
 
 country_fr.txt
-3053
+50
