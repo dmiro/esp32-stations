@@ -6,10 +6,6 @@ https://lhttp.qingting.fm/live/1138/64k.mp3
 IPDA - Rádio Capital
 https://playerservices.streamtheworld.com/api/livestream-redirect/AC_RADIOONLINEAAC_SC
 
-9c9343da-4a5d-4b86-9090-9c9814560624
-Rádio Fagner
-https://stream.zeno.fm/rpxw1znq1zhvv
-
 d87b23db-3787-452e-8830-74f92579eab5
 Rádio São João Batista
 https://5a2b083e9f360.streamlock.net/rbatista/rbatista.stream/playlist.m3u8
@@ -106,6 +102,10 @@ https://stream2.svrdedicado.org/8168/stream
 Rádio Tambiá
 https://player.srvsh.com.br/proxy/7114
 
+25e8eb52-241b-40bc-921e-3649d693a157
+Ecoar FM
+https://radio.nrodrigues.com.br/stream
+
 46859921-bec2-4326-a085-bb1d4728c9b3
 Chat Raadio
 https://puma.streemlion.com:1830/stream
@@ -150,10 +150,6 @@ d90884f9-1754-4ca8-8f56-ecf019a85326
 Rádio Toca Raul
 https://stream.zeno.fm/xrhbskhanz4tv
 
-dbb02536-91dc-40b8-83a0-c3284105bf33
-Rádio Verde Oliva - Manaus (98.3 FM)
-https://ice.fabricahost.com.br/verdeolivama
-
 ac7e1772-b7de-4161-9254-553863db1953
 RCC FM
 https://hts03.brascast.com:9000/live
@@ -165,6 +161,10 @@ https://radio.saopaulo01.com.br/8164/stream
 4eb92978-dbd2-4e33-9291-03a4bbd4a8b7
 Rádio Toca Tudo
 https://stream.zeno.fm/xyskv4rpk98uv
+
+dee58493-b5d7-42bc-907d-ea714b437134
+Tropicalia 93.9FM
+https://rds3.desdeparaguay.net:8002/tropicalia
 
 fbe71ae1-a028-4654-8a31-aa4f6db567c3
 Shanghai Traffic

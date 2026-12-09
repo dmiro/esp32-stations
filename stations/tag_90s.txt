@@ -1,11 +1,3 @@
-a5cabe73-b627-469c-a768-ce92977465da
-AceRadio - 90s Alternative Rock
-https://bigrradio.cdnstream1.com/5107_128
-
-b024d4fe-e2e4-446a-9e9b-755c3f57e134
-AceRadio - The 90s Pop Channel
-https://bigrradio.cdnstream1.com/5108_128
-
 b232f11f-5141-46f3-80ac-a2b3c0c6a5db
 Radio Megamix
 https://icecast.megamix80.com/stream5
@@ -41,6 +33,10 @@ https://mixiafm.floot.app/_cdn/senal/mixia-fm-ar.m3u8
 26090bb7-3d34-452b-890b-8672617f933b
 MIXIA FM Latinoamérica
 https://mixiafm.floot.app/_cdn/senal/mixia-fm-latam.m3u8
+
+7b016d2c-f1e4-456d-8925-f3730ea5fe7b
+AvRack Radio :: Mixed Music
+https://stream.avrackradio.com/high
 
 507e53e3-20c0-4714-97d5-5bb0b20ebd80
 /opus
@@ -114,10 +110,6 @@ https://86.105.224.34:8000/radio.mp3
 106.5 WWLW - Sky 106.5 Classic Hits (Clarksburg / Fairmont / Morgantown, WV)
 https://live.amperwave.net/direct/wvradio-wwlwfmaac-ibc2
 
-dfcdc7ae-4cb7-4434-a09f-9fdd62cc3fc7
-FLASHBACK FM Nonstop
-https://stream.streambase.ch/ffmnnstp/mp3-192/
-
 4a896e54-f2b3-431f-b2a0-729c6c078ac6
 FEEL GOOD Jura
 https://stream.radiofeelgood.ch/feelgood
@@ -178,13 +170,13 @@ https://neuwiedfm.stream.laut.fm/neuwiedfm.mp3
 90s FM
 https://eu1.fastcast4u.com/proxy/prontofm?mp=%2F1
 
-dbc5790a-4b55-4b71-97d9-7751e32b16af
-XERS Radio
-https://cheetah.streemlion.com:3120/stream
-
 684c64d4-9c62-40cf-b330-5637be5f838f
 Chat R�dio
 https://radio.chatradio.cz/chatradio
+
+b024d4fe-e2e4-446a-9e9b-755c3f57e134
+AceRadio - The 90s Pop Channel
+https://bigrradio.cdnstream1.com/5108_128
 
 9b1507c9-05b4-406d-89b5-9ee07f279f32
 Ritmo en Frecuencia
@@ -197,3 +189,11 @@ https://stream.zeno.fm/nmmy059gp50tv
 54749b59-ff02-49cb-b838-20a318b6effd
 Libelle Radio
 https://stream.libelle.be/libelle_livestream.aac?FLID=5
+
+6ce2b5a2-eebb-40b5-9ad5-1c76c7995128
+Flash Hits
+https://radio.flashhits.com.br/hls/stream.m3u8
+
+61573c6a-95dd-444d-90be-871e3b0b667d
+Glaz | Radio
+https://www.glazradio.tech/listen/glazradio/radio.mp3

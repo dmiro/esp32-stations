@@ -18,10 +18,6 @@ ec1de59f-eb39-48d4-8a30-3a2673668a7e
 Thunder 98.1
 https://live.amperwave.net/manifest/townsquare-ktanamaac-hlsc3.m3u8
 
-61208127-81dc-4f5b-ae3b-d3911ccb2fdf
-La Bandida Grupera
-https://misradios.saucillofm.com/listen/bandida/radio.mp3
-
 df6147e7-f11a-4edb-9d98-33ad633ecb82
 KLTT 670 AM
 https://ais-sa8.cdnstream1.com/p56c0aeabim/ccw6g26tn8g
@@ -97,6 +93,10 @@ https://server10.reliastream.com/proxy/radiomon/stream
 6e4933d0-1c30-4a49-a461-db5a5b980e0f
 Kaos FM NZ
 http://74.91.125.187:8068/stream
+
+e375473c-43ad-4d70-b8f5-3695837a4f6d
+CYBERGROKR AI RADIO
+https://cybergrokr-stream.cybergrokr.workers.dev/stream.mp3
 
 ea59a5b2-01fe-4ea8-9a45-de4ee5a52f21
 Filadelfia Stereo Deland
@@ -190,9 +190,9 @@ https://listen.openstream.co/3891/audio
 Padlangs Huistoe XM
 https://s22.myradiostream.com/16060/listen.mp3
 
-a5cabe73-b627-469c-a768-ce92977465da
-AceRadio - 90s Alternative Rock
-https://bigrradio.cdnstream1.com/5107_128
+153b94f9-6b47-4c31-b6e0-a488324b82ed
+Playlist Infinito Radio
+https://carol.epichosts.co.uk/proxy/ndrade/stream
 
 c4b3ad37-050a-45d8-a794-0085dbba5a49
 Chérie FM Noyon

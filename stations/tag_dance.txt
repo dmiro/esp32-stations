@@ -14,10 +14,6 @@ d77b2159-2c9d-42c1-93c8-ac28c0b70952
 Alien Radio
 https://radio.alienplugins.com/stream
 
-aef24e0c-78ed-4048-bc2b-8e32e351d9fa
-Radio Energy NRJ Bulgaria
-https://29003.live.streamtheworld.com/RADIO_ENERGYAAC_L.aac?dist=WEBSITEBG&dist=DESKTOP
-
 9e23e6b8-588b-4392-a45d-9d1fed4f0be7
 P8 The Anthemz Rio Branco
 https://mais-tuner-replay-production.up.railway.app/live/p8riobranco
@@ -94,13 +90,13 @@ https://stream.zeno.fm/4pt9ykw7py8uv
 PilotFM
 https://online.pilotfm.ru/pilot?v=1788326407182
 
-3bd6f962-8068-49f4-ab1c-ee4e0bbf9e8c
-Radio Flash Back Mix
-https://mc01.streammaximum.com:7005/stream
-
 7caa8012-4b97-4c34-a4a5-b0e81780546c
 P8 The Anthemz
 https://mais-tuner-replay-production.up.railway.app/live/p8anthemz
+
+44a08d28-a138-426e-b64c-a7afcff77012
+best-radio
+https://icecast.gocast.fm/stream/best-radio
 
 4cc3a060-9993-4e65-a879-920d51935688
 P8 The Anthemz Goiânia
@@ -113,10 +109,6 @@ https://beatstreet.thefinest.amsterdam/listen
 1807baf8-5f76-4404-8f63-e17ed32a11c5
 EUROPA+
 https://live-radioliepaja.lv/listen/europa/radio
-
-829fe0ce-5357-4419-8611-3c9bfb444724
-I love music – I love radio
-https://ilovemusic.de/iloveradio.m3u
 
 cd2fa629-3ea1-4fcd-839c-9c1f58e21388
 European Hit Radio - LMT Straume
@@ -197,3 +189,11 @@ https://prvionairsubotica-masterasfm.radioca.st/stream
 c007053b-2bf4-47e8-8361-87eb524a171b
 Captain Baltimore - 24/7 Rock Off
 https://radio.captainbaltimore.com/listen/247_rock_off/radio.mp3
+
+f2082826-8489-481c-b572-e441062c50f5
+Magic Radio
+https://magicradio.ice.infomaniak.ch/magicradio-high.mp3
+
+60ccf256-398b-4514-9569-3716921acdd1
+The VIBE - Dancefloor Radio
+https://radio.vibe.pt/stream

@@ -10,10 +10,6 @@ ec1de59f-eb39-48d4-8a30-3a2673668a7e
 Thunder 98.1
 https://live.amperwave.net/manifest/townsquare-ktanamaac-hlsc3.m3u8
 
-61208127-81dc-4f5b-ae3b-d3911ccb2fdf
-La Bandida Grupera
-https://misradios.saucillofm.com/listen/bandida/radio.mp3
-
 df6147e7-f11a-4edb-9d98-33ad633ecb82
 KLTT 670 AM
 https://ais-sa8.cdnstream1.com/p56c0aeabim/ccw6g26tn8g
@@ -81,6 +77,10 @@ https://media.wmra.org:8001/wmra
 0b03d691-9e34-4944-b612-92f17d006759
 WKTY
 https://playerservices.streamtheworld.com/api/livestream-redirect/WKTYAMAAC_SC
+
+e375473c-43ad-4d70-b8f5-3695837a4f6d
+CYBERGROKR AI RADIO
+https://cybergrokr-stream.cybergrokr.workers.dev/stream.mp3
 
 ea59a5b2-01fe-4ea8-9a45-de4ee5a52f21
 Filadelfia Stereo Deland
@@ -150,10 +150,6 @@ f41ae219-1935-4399-9c2b-6eaa28f9ea05
 WMVA1450
 https://listen.radioking.com/radio/251104/stream/295453
 
-a5cabe73-b627-469c-a768-ce92977465da
-AceRadio - 90s Alternative Rock
-https://bigrradio.cdnstream1.com/5107_128
-
 c699ce3d-0e61-4161-9b0a-d7b4e01d255c
 Fiya 99.1 Radio
 https://listen.radioking.com/radio/359950/stream/409465
@@ -197,3 +193,7 @@ https://streaming.live365.com/a52944
 ce0bf67f-9d52-4832-b178-bfffc124cb72
 KAUS Voice 1480 AM
 https://live.amperwave.net//direct/alphamidwest-kausamaac-ibc2
+
+66b6726f-0cdc-40f3-94cc-bb5108dfa046
+Antenna Web Raleigh
+https://tinyurl.com/Antenna-Web-Raleigh

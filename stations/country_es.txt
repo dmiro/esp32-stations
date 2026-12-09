@@ -26,10 +26,6 @@ https://srv6021.dns-lcinternet.com:10256/stream
 radio5 Comunidad Valenciana
 https://dispatcher.rndfnk.com/crtve/rne5/vlc/mp3/high
 
-138a5b4d-eccd-45a5-a8fe-fa2c611668dd
-esRadio Valencia
-https://aequum821.dns-lcinternet.com:8200/stream
-
 2c240fea-a667-4dbd-84d5-48cf776ffd68
 radio5 Extremadura
 https://dispatcher.rndfnk.com/crtve/rne5/cce/mp3/high
@@ -45,10 +41,6 @@ https://dispatcher.rndfnk.com/crtve/rne5/pmi/mp3/high
 41e58f4b-edc5-444b-85b2-c09a1bc3daa3
 radio5 La Rioja
 https://dispatcher.rndfnk.com/crtve/rne5/rio/mp3/high
-
-98803dae-bed1-4261-ba2b-e356e579fdb4
-Europa FM Medina
-https://server10.emitironline.com:8102/;
 
 2f716b6b-dd9d-43a1-8eaa-27b0ddbf63d1
 radio5 Melilla
@@ -197,3 +189,11 @@ https://servercloudim3dia.im3dia.com:8001/esradioalbacete.mp3
 9dda814a-6205-4f3a-91fa-d2db46445e83
 Bloom Radio
 https://bloomradio.nl/ruudradio/stream
+
+6da5ad20-70a1-4f49-84ed-0dfcc8dd6a9a
+Integración Radio
+https://eu1.lhdserver.es:9061/stream
+
+06958df6-d217-4005-bc4f-3a51ab752132
+RTV Miajadas
+https://srv7031.dns-lcinternet.com/8044/stream

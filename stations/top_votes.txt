@@ -98,13 +98,13 @@ http://radio.stereoscenic.com/asp-h
 Frisky
 http://stream2.friskyradio.com/frisky_mp3_hi
 
-8e63e8b6-4e70-4bc0-9f5d-07e8477a4480
-إذاعة القرآن الكريم من القاهرة
-http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5
-
 6ce8da92-859f-4f96-a5e4-503c1ddfbfbf
 Classic Vinyl HD Opus
 https://icecast.walmradio.com:8443/classic_opus
+
+8e63e8b6-4e70-4bc0-9f5d-07e8477a4480
+إذاعة القرآن الكريم من القاهرة
+http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5
 
 960de706-0601-11e8-ae97-52543be04c81
 Шансон Радио
@@ -150,21 +150,21 @@ http://sarcheshmeh.icdndhcp.com:18452/stream
 Radio Caroline
 http://78.129.202.200:8040/;
 
-960cf833-0601-11e8-ae97-52543be04c81
-SomaFM Groove Salad (128k MP3)
-https://somafm.com/groovesalad.pls
+b1201e74-2979-44d8-866e-02f74347a8d0
+Radio Armisa
+https://onair.armisa.it/listen/armisa/radio.mp3
 
 bd9c1301-562d-451f-94bf-6a76e3bb898e
 Kiss FM 106.5
 http://online.kissfm.ua/KissFM
 
+960cf833-0601-11e8-ae97-52543be04c81
+SomaFM Groove Salad (128k MP3)
+https://somafm.com/groovesalad.pls
+
 1f900b9a-ea3b-4eac-9505-1df5bef175be
 Люкс FМ 103.1
 http://icecastdc.luxnet.ua/lux_mp3_128
-
-b1201e74-2979-44d8-866e-02f74347a8d0
-Radio Armisa
-https://onair.armisa.it/listen/armisa/radio.mp3
 
 962a1abd-0601-11e8-ae97-52543be04c81
 Радио «Комсомольская Правда» | КП Россия
@@ -178,13 +178,13 @@ https://icecast.anon.fm/radio
 Русский Рок - Russian Rock
 http://rock.volna.top/RusRock
 
-961dbb40-0601-11e8-ae97-52543be04c81
-.977 The Mix
-http://playerservices.streamtheworld.com/pls/977_MIX.pls
-
 60ceaabd-4efd-4f47-b961-0dab6f475731
 EuroDance 90 radio
 https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323
+
+961dbb40-0601-11e8-ae97-52543be04c81
+.977 The Mix
+http://playerservices.streamtheworld.com/pls/977_MIX.pls
 
 960b1967-0601-11e8-ae97-52543be04c81
 Nashe Radio
@@ -262,13 +262,13 @@ https://somafm.com/secretagent.pls
 Юмор FM
 http://live.humorfm.by:8000/veseloeradio
 
-96336b01-0601-11e8-ae97-52543be04c81
-Hard Rock Heaven
-http://listen.cdnstream.com/hrhradio/1521_128.m3u
-
 37acc36e-e070-4225-9d9f-d3c3610470fd
 Iran International (HTTPS stream)
 https://stream.radiojar.com/iintl_c
+
+96336b01-0601-11e8-ae97-52543be04c81
+Hard Rock Heaven
+http://listen.cdnstream.com/hrhradio/1521_128.m3u
 
 9619ea14-0601-11e8-ae97-52543be04c81
 Radio 105 Network
