@@ -114,10 +114,6 @@ https://streaming.nrjaudio.fm/ou62mhxp336f
 Radio B.L.C
 https://listen.radioking.com/radio/342442/stream/391045
 
-c575015e-b904-4ab6-b79b-377fb350883e
-Radio Ballade
-https://stream4.vestaradio.com/Ballade?nocache=1640774493
-
 c094048f-7ae5-418a-9180-ada89bf10243
 Chérie FM Rouen
 https://streaming.nrjaudio.fm/ou2jf5pw5hs7
@@ -197,3 +193,7 @@ https://streaming.nrjaudio.fm/ouquzayoeo8p
 b7d0e982-f8a1-4c74-97b2-d886b8833abe
 NRJ Pop Rock
 https://streaming.nrjaudio.fm/ou76jwf3s5gi
+
+a0e54c19-059e-4d6b-97ae-5a15dc2c4385
+Henri Dès
+https://radiohenrides.radiohls.infomaniak.com/radiohenrides/manifest.m3u8

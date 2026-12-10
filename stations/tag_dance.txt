@@ -190,10 +190,10 @@ c007053b-2bf4-47e8-8361-87eb524a171b
 Captain Baltimore - 24/7 Rock Off
 https://radio.captainbaltimore.com/listen/247_rock_off/radio.mp3
 
-f2082826-8489-481c-b572-e441062c50f5
-Magic Radio
-https://magicradio.ice.infomaniak.ch/magicradio-high.mp3
-
 60ccf256-398b-4514-9569-3716921acdd1
 The VIBE - Dancefloor Radio
 https://radio.vibe.pt/stream
+
+4e88b010-3869-44d2-95d8-15fa03428fc2
+ElectricFM - America's Real Dance!
+https://stream.electricfm.com/

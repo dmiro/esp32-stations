@@ -90,13 +90,13 @@ https://dfm-dfmrusdance.hostingradio.ru/dfmrusdance96.aacp?0.9987259013359274
 Dance Wave Retro! | MP3
 https://dancewave.online/retrodance.mp3
 
-961fa288-0601-11e8-ae97-52543be04c81
-Ambient Sleeping Pill
-http://radio.stereoscenic.com/asp-h
-
 961787d1-0601-11e8-ae97-52543be04c81
 Frisky
 http://stream2.friskyradio.com/frisky_mp3_hi
+
+961fa288-0601-11e8-ae97-52543be04c81
+Ambient Sleeping Pill
+http://radio.stereoscenic.com/asp-h
 
 6ce8da92-859f-4f96-a5e4-503c1ddfbfbf
 Classic Vinyl HD Opus
@@ -126,33 +126,33 @@ http://icecast.vgtrk.cdnvideo.ru/vestifm
 Iran On Air
 http://ice41.securenetsystems.net/KIRN
 
-e23a948f-b571-49be-85a2-4f6df822fc00
-Европа плюс
-http://ep128server.streamr.ru:8030/ep128
+595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3
+Christmas FM Non-stop!
+https://xmas-node1.zip.wf/live.aac
 
 aa408a3b-3d07-415d-8af1-a60b64e07043
  Radio Navahang
 https://navairan.com/;stream.nsv
 
+e23a948f-b571-49be-85a2-4f6df822fc00
+Европа плюс
+http://ep128server.streamr.ru:8030/ep128
+
 af6f51b1-0ca9-11ea-a87e-52543be04c81
 Intense Radio - We love Dance 256K
 https://secure.live-streams.nl/main
-
-595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3
-Christmas FM Non-stop!
-https://xmas-node1.zip.wf/live.aac
 
 365deb9d-4422-433c-9f4a-5f243220624c
 Radio Sarcheshme
 http://sarcheshmeh.icdndhcp.com:18452/stream
 
-9606ceae-0601-11e8-ae97-52543be04c81
-Radio Caroline
-http://78.129.202.200:8040/;
-
 b1201e74-2979-44d8-866e-02f74347a8d0
 Radio Armisa
 https://onair.armisa.it/listen/armisa/radio.mp3
+
+9606ceae-0601-11e8-ae97-52543be04c81
+Radio Caroline
+http://78.129.202.200:8040/;
 
 bd9c1301-562d-451f-94bf-6a76e3bb898e
 Kiss FM 106.5

@@ -130,6 +130,10 @@ https://streaming.live365.com/a52870
 Boss 90s Now
 https://streaming.live365.com/a52821
 
+bfb6e2d4-3b5a-4c63-9b27-5dadbfa74a60
+Metropolys Retro Session
+https://stream.rcs.revma.com/8hra0u067wnwv
+
 2bd778e0-17b5-49d8-a9a0-a802d5c627ac
 Fréquence 3+ K7 Autoreverse
 https://hls.net-radio.fr/Frequence3Plus-9/Frequence3Plus-9.m3u8
@@ -138,9 +142,25 @@ d4b5eb0e-01f9-4eef-a800-1e22ce4c194a
 High Hood Radio
 https://servidor23-3.brlogic.com:7162/live
 
+95e944c3-74d6-467a-803c-339d23ad95d4
+Metropolys Dance Classics
+https://stream.rcs.revma.com/ngcgxpaw5znwv
+
 edad68fb-24de-4f6d-8943-75f06bdb7f54
 Sunny 101.5 WNSN
 https://playerservices.streamtheworld.com/api/livestream-redirect/WNSNFMAAC.aac
+
+91bf8419-2eb0-436e-9513-252b7547056b
+WOTR.fm - On The Record
+https://radio.wotr.fm/listen/wotr_fm/radio.mp3
+
+3d6045cb-441c-433a-9336-516ad25b8065
+NDR 2 - Niedersachsen j
+https://ndr-radio.ard-mcdn.de/ndr/radio/ndr2nds/hls/master.m3u8
+
+f4a8cecb-87d6-4034-afce-722732a5eb0b
+NDR 2 - Niedersachsen (mp3)
+https://icecast.ndr.de/ndr/ndr2/niedersachsen/mp3/128/stream.mp3
 
 d19f2b75-f378-4b0c-93bd-0620420302e1
 Remember 90s By RamperDjs
@@ -158,6 +178,14 @@ e93c991e-e930-4531-8ade-a624b3452e5f
 Classic FM Østjylland
 https://netradio.classicfm.dk/cla8a
 
+84910f2b-c787-4297-91af-9b8469769156
+FG RnB Legends
+https://stream.rcs.revma.com/kau7e6tbxd3vv
+
+59bcd5a4-262b-463a-b2f4-c083db85a096
+FG Pop Legends
+https://stream.rcs.revma.com/hdzyzvtbxd3vv
+
 0c6c118e-0fca-4811-baac-1d58f84ee44a
 Radio Candela Mega Classic Hits
 https://c2.radioboss.fm:8487/stream
@@ -169,31 +197,3 @@ https://neuwiedfm.stream.laut.fm/neuwiedfm.mp3
 0bfcf21e-d8c8-4128-b5ba-3ff1ef66fdfe
 90s FM
 https://eu1.fastcast4u.com/proxy/prontofm?mp=%2F1
-
-684c64d4-9c62-40cf-b330-5637be5f838f
-Chat R�dio
-https://radio.chatradio.cz/chatradio
-
-b024d4fe-e2e4-446a-9e9b-755c3f57e134
-AceRadio - The 90s Pop Channel
-https://bigrradio.cdnstream1.com/5108_128
-
-9b1507c9-05b4-406d-89b5-9ee07f279f32
-Ritmo en Frecuencia
-https://stream.zeno.fm/9chucgdsqp8uv
-
-5ec9e0d5-72a7-459e-b827-10e088b404d9
-Discover Fayette Radio
-https://stream.zeno.fm/nmmy059gp50tv
-
-54749b59-ff02-49cb-b838-20a318b6effd
-Libelle Radio
-https://stream.libelle.be/libelle_livestream.aac?FLID=5
-
-6ce2b5a2-eebb-40b5-9ad5-1c76c7995128
-Flash Hits
-https://radio.flashhits.com.br/hls/stream.m3u8
-
-61573c6a-95dd-444d-90be-871e3b0b667d
-Glaz | Radio
-https://www.glazradio.tech/listen/glazradio/radio.mp3

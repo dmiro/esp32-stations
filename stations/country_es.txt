@@ -50,10 +50,6 @@ ad90669f-b87a-4457-855e-a81775d5d926
 radio5 Murcia
 https://dispatcher.rndfnk.com/crtve/rne5/mur/mp3/high
 
-3c80c8af-cb01-4bc1-8bd0-5546394d9fd0
-Europa Fm Tenerife: su agencia de márketing
-https://str1.mediatelekom.net/proxy/europafm2/;
-
 e6b9cb43-d82d-4cdb-a711-db9aa1c979f8
 radio5 Navarra
 https://dispatcher.rndfnk.com/crtve/rne5/nav/mp3/high
@@ -65,10 +61,6 @@ https://server8.emitironline.com:18743/
 61d6bba1-8cd4-446c-a62d-b648452586d5
 Fabulosa FM 94.1
 https://sonic2.sistemahost.es:8010/stream
-
-19d67b9a-179d-401c-bd92-3478c1b505d9
-radio5 País Vasco
-https://dispatcher.rndfnk.com/crtve/rne5/vit/mp3/high
 
 41f7e13f-9a02-4e7e-850e-6de159e9df03
 FM Bierzo 107.3
@@ -138,10 +130,6 @@ http://212.83.151.18:36686/;stream/1?1552499879263.mp3
 GUM FM
 https://hello.citrus3.com:8706/stream
 
-36ca0b18-379f-4e31-aa30-01cb7885ca39
-Real Betis Radio
-https://comcast01-h-cloud.flumotion.com/betistv/radio1.mp3
-
 cfebf081-ff18-4a32-b053-726b0fcfe64f
 RADIOPERMU
 https://stream.radiopermu.org/listen/radiopermu/radio.mp3
@@ -161,10 +149,6 @@ https://s37.derstream.net/hit_pirineos.mp3
 97030553-2ba5-4541-b165-c92ccf9196bf
 Relax FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/RELAX_FM.mp3
-
-ae6286f5-6264-4974-8229-80ac8559a75e
-Hit Radio FM Huesca 107.1
-http://stm2.emiteonline.com:8003/hitradio
 
 f7a5338f-1191-4b43-aa9a-436d8f436c4f
 Ripollet Ràdio
@@ -197,3 +181,19 @@ https://eu1.lhdserver.es:9061/stream
 06958df6-d217-4005-bc4f-3a51ab752132
 RTV Miajadas
 https://srv7031.dns-lcinternet.com/8044/stream
+
+6c1e6e15-81d0-4e79-a07c-5e44833db3f2
+kick!fm
+https://icecast.kickfm.eu/mp3-high
+
+620e5aa0-b596-4abc-be77-d432548ac39f
+Rumba FM
+https://securestream.radioshd.info/9348/stream/;mp3
+
+9bd68379-f036-4c1c-8cba-9dd61b49f33c
+Ràdio Caldes
+https://relay.stream.enacast-cloud.com:40062/radiocaldes128.mp3
+
+30217d7e-3dcc-40ca-863f-0ff654eb1e04
+Radio SanSongs(Sansons).
+http://icy.aweradio.app/radiosansongssa/music
