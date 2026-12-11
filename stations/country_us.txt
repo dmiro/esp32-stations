@@ -6,10 +6,6 @@ https://streaming.live365.com/a64935
 98.1 The Beat
 https://live.amperwave.net/manifest/southernstone-wloraac-hlsc1.m3u8?gpp=DBAA
 
-ec1de59f-eb39-48d4-8a30-3a2673668a7e
-Thunder 98.1
-https://live.amperwave.net/manifest/townsquare-ktanamaac-hlsc3.m3u8
-
 df6147e7-f11a-4edb-9d98-33ad633ecb82
 KLTT 670 AM
 https://ais-sa8.cdnstream1.com/p56c0aeabim/ccw6g26tn8g
@@ -82,6 +78,10 @@ e375473c-43ad-4d70-b8f5-3695837a4f6d
 CYBERGROKR AI RADIO
 https://cybergrokr-stream.cybergrokr.workers.dev/stream.mp3
 
+e2cc21db-c1f4-463c-8028-51f61587d474
+'80s Mixed
+https://a3.asurahosting.com/listen/80s_mixed/radio.mp3
+
 ea59a5b2-01fe-4ea8-9a45-de4ee5a52f21
 Filadelfia Stereo Deland
 https://play8.tikast.com/proxy/filadelfiaestereo?mp=%2Fstream
@@ -150,6 +150,10 @@ f41ae219-1935-4399-9c2b-6eaa28f9ea05
 WMVA1450
 https://listen.radioking.com/radio/251104/stream/295453
 
+2b57d7d1-9a8c-45ad-90c0-2fe08db5a2ed
+Awesome 80s
+https://streaming.live365.com/a71055
+
 c699ce3d-0e61-4161-9b0a-d7b4e01d255c
 Fiya 99.1 Radio
 https://listen.radioking.com/radio/359950/stream/409465
@@ -193,7 +197,3 @@ https://streaming.live365.com/a52944
 ce0bf67f-9d52-4832-b178-bfffc124cb72
 KAUS Voice 1480 AM
 https://live.amperwave.net//direct/alphamidwest-kausamaac-ibc2
-
-66b6726f-0cdc-40f3-94cc-bb5108dfa046
-Antenna Web Raleigh
-https://tinyurl.com/Antenna-Web-Raleigh

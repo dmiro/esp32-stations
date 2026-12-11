@@ -87,7 +87,7 @@ DFM RUSSIAN DANCE
 https://dfm-dfmrusdance.hostingradio.ru/dfmrusdance96.aacp?0.9987259013359274
 
 964be8b7-0601-11e8-ae97-52543be04c81
-Dance Wave Retro! | MP3
+Dance Wave Retro!
 https://dancewave.online/retrodance.mp3
 
 961787d1-0601-11e8-ae97-52543be04c81
@@ -114,6 +114,10 @@ http://chanson.hostingradio.ru:8041/chanson128.mp3
 дорожное радио (Dorognoe Radio)
 http://dorognoe.hostingradio.ru:8000/dorognoe
 
+595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3
+Christmas FM Non-stop!
+https://xmas-node1.zip.wf/live.aac
+
 9614bbb6-0601-11e8-ae97-52543be04c81
 LBC Radio
 http://media-sov.musicradio.com/LBC973MP3Low
@@ -125,10 +129,6 @@ http://icecast.vgtrk.cdnvideo.ru/vestifm
 964807c7-0601-11e8-ae97-52543be04c81
 Iran On Air
 http://ice41.securenetsystems.net/KIRN
-
-595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3
-Christmas FM Non-stop!
-https://xmas-node1.zip.wf/live.aac
 
 aa408a3b-3d07-415d-8af1-a60b64e07043
  Radio Navahang
@@ -142,13 +142,13 @@ af6f51b1-0ca9-11ea-a87e-52543be04c81
 Intense Radio - We love Dance 256K
 https://secure.live-streams.nl/main
 
-365deb9d-4422-433c-9f4a-5f243220624c
-Radio Sarcheshme
-http://sarcheshmeh.icdndhcp.com:18452/stream
-
 b1201e74-2979-44d8-866e-02f74347a8d0
 Radio Armisa
 https://onair.armisa.it/listen/armisa/radio.mp3
+
+365deb9d-4422-433c-9f4a-5f243220624c
+Radio Sarcheshme
+http://sarcheshmeh.icdndhcp.com:18452/stream
 
 9606ceae-0601-11e8-ae97-52543be04c81
 Radio Caroline

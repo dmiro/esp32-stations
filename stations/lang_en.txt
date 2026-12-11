@@ -14,10 +14,6 @@ https://radio2.pro-fhi.net:19065/stream.mp3
 98.1 The Beat
 https://live.amperwave.net/manifest/southernstone-wloraac-hlsc1.m3u8?gpp=DBAA
 
-ec1de59f-eb39-48d4-8a30-3a2673668a7e
-Thunder 98.1
-https://live.amperwave.net/manifest/townsquare-ktanamaac-hlsc3.m3u8
-
 df6147e7-f11a-4edb-9d98-33ad633ecb82
 KLTT 670 AM
 https://ais-sa8.cdnstream1.com/p56c0aeabim/ccw6g26tn8g
@@ -97,6 +93,10 @@ http://74.91.125.187:8068/stream
 e375473c-43ad-4d70-b8f5-3695837a4f6d
 CYBERGROKR AI RADIO
 https://cybergrokr-stream.cybergrokr.workers.dev/stream.mp3
+
+e2cc21db-c1f4-463c-8028-51f61587d474
+'80s Mixed
+https://a3.asurahosting.com/listen/80s_mixed/radio.mp3
 
 ea59a5b2-01fe-4ea8-9a45-de4ee5a52f21
 Filadelfia Stereo Deland
@@ -194,6 +194,6 @@ https://s22.myradiostream.com/16060/listen.mp3
 Playlist Infinito Radio
 https://carol.epichosts.co.uk/proxy/ndrade/stream
 
-c4b3ad37-050a-45d8-a794-0085dbba5a49
-Chérie FM Noyon
-https://streaming.nrjaudio.fm/ou3i48uizv6i
+2b57d7d1-9a8c-45ad-90c0-2fe08db5a2ed
+Awesome 80s
+https://streaming.live365.com/a71055

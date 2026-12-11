@@ -66,17 +66,9 @@ https://ls-hw.qtfm.cn/live/5016/64k.m3u8
 Rádio Fundação
 https://radios2.justweb.pt:8092/stream/1/
 
-218b9923-cda8-4345-bd5e-763565474ca9
-Radio Eigekai Indies
-https://stream.radiojar.com/66zgtscuc1duv
-
 70a00092-b58f-4691-8dbd-2145df31dfc5
 Rádio Flashback Fc
 https://player.srvsh.com.br/proxy/7974
-
-251be0fe-8e0e-435f-9305-b908d8033f49
-Rádio Só Kakarecos Disco
-http://sokakarecos.ddns.net:9000/disco128
 
 715c3f43-4b3e-4f2e-819e-1266a2cc5c5f
 上海戏剧曲艺广播（HLS）
@@ -142,10 +134,6 @@ https://player.srvsh.com.br/proxy/7114
 Ecoar FM
 https://radio.nrodrigues.com.br/stream
 
-96f2a79b-22d0-4303-be5b-515019465332
-上海长三角之声广播 FM89.9（HLS）
-https://ls-hw.qtfm.cn/live/275.m3u8
-
 82fbe5db-82ec-4419-aa47-58866e8b2c55
 公安县综合广播（HLS）
 https://ls-hw.qtfm.cn/live/5063/64k.m3u8
@@ -197,3 +185,15 @@ https://server01.ouvir.radio.br:8006/stream
 bd96d995-1c03-4fa6-b1b3-a92dd491f34e
 Rádio FM 95
 https://ice.fabricahost.com.br/radio95fm
+
+d90884f9-1754-4ca8-8f56-ecf019a85326
+Rádio Toca Raul
+https://stream.zeno.fm/xrhbskhanz4tv
+
+b07a502a-490d-4955-8882-3b3f315aae0a
+大連都市之聲廣播（HLS）
+https://ls-hw.qtfm.cn/live/1086.m3u8
+
+7210164f-22fb-4711-8f8c-ed8ce5e30d07
+白山交通广播（HLS）
+https://ls-hw.qtfm.cn/live/5083/64k.m3u8
