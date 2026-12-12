@@ -54,10 +54,6 @@ https://live.amperwave.net/manifest/elyrialorrain-wkfmfmaac-ibc1
 The Peak 104.1 FM
 https://live.amperwave.net/direct/horizonbroadcasting-kwpkfmaac-ibc1
 
-cea775a7-4e93-42a6-b1f3-e303dc17b60b
-Gospel Chalet Radio
-https://a12.asurahosting.com/listen/gospel_chalet/radio.mp3
-
 fa0cde28-45f6-442d-8f2e-599be559f2da
 106.5 Jack FM
 https://live.amperwave.net/direct/alphacorporate-kooifmaac-ibc4
@@ -197,3 +193,7 @@ https://streaming.live365.com/a52944
 ce0bf67f-9d52-4832-b178-bfffc124cb72
 KAUS Voice 1480 AM
 https://live.amperwave.net//direct/alphamidwest-kausamaac-ibc2
+
+66b6726f-0cdc-40f3-94cc-bb5108dfa046
+Antenna Web Raleigh
+https://tinyurl.com/Antenna-Web-Raleigh

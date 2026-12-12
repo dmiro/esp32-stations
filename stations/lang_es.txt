@@ -22,10 +22,6 @@ https://lhttp.qingting.fm/live/1140/64k.mp3
 Logos FM 91.3
 https://streaming-prod.brandaodeveloper.com.br:8000/stream
 
-c3b72c55-26b8-4341-8259-1dba3156a27e
-Rádio Fan FM Aracaju
-https://08.stmip.net:7114/
-
 9abb756f-7f22-49e5-bedf-e750d86bc951
 Rádio São Luis FM 98.7
 https://stream1.svrdedicado.org/8080/stream
@@ -194,6 +190,10 @@ b07a502a-490d-4955-8882-3b3f315aae0a
 大連都市之聲廣播（HLS）
 https://ls-hw.qtfm.cn/live/1086.m3u8
 
-7210164f-22fb-4711-8f8c-ed8ce5e30d07
-白山交通广播（HLS）
-https://ls-hw.qtfm.cn/live/5083/64k.m3u8
+ac7e1772-b7de-4161-9254-553863db1953
+RCC FM
+https://hts03.brascast.com:9000/live
+
+3d6446e7-b7a0-4378-943b-b257a6c6c6d2
+Rádio FM 97
+https://radio.saopaulo01.com.br/8164/stream

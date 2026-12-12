@@ -114,6 +114,14 @@ https://streaming.nrjaudio.fm/ou62mhxp336f
 Radio B.L.C
 https://listen.radioking.com/radio/342442/stream/391045
 
+2485967d-1e6e-4b54-bb3e-be87de742e4d
+Hits 1 Latina
+https://stream.latina.hits1radio.com/
+
+e49eb87b-ffa2-4666-87ef-1333552bf519
+Hits 1 Electro Chillout
+https://hits1chillout-audiomediaradio.radioca.st/chillout
+
 c094048f-7ae5-418a-9180-ada89bf10243
 Chérie FM Rouen
 https://streaming.nrjaudio.fm/ou2jf5pw5hs7
@@ -162,6 +170,10 @@ https://streaming.nrjaudio.fm/oupqwvbgddr9
 Radio Bresse
 https://stream3.vestaradio.com/RadioBresse
 
+f4697a23-2767-4566-a7d2-61a6bf960798
+Europe 2 Hits
+https://wr.lmn.fm/vr-wr4.mp3
+
 4de1cca3-dca6-4d02-941f-527228043fd7
 NRJ Saint-Nazaire
 https://streaming.nrjaudio.fm/oumrke8fnozc
@@ -185,15 +197,3 @@ https://streaming.nrjaudio.fm/oupn6nbgddr9
 8f68ffa8-6196-4fd4-9d42-f91839418e4a
 Radio Camargue
 https://ice.creacast.com/radio-camargue
-
-c92ea5d8-feb0-47f9-bb11-a42ea4dcbc53
-Chérie FM Saint-Quentin
-https://streaming.nrjaudio.fm/ouquzayoeo8p
-
-b7d0e982-f8a1-4c74-97b2-d886b8833abe
-NRJ Pop Rock
-https://streaming.nrjaudio.fm/ou76jwf3s5gi
-
-a0e54c19-059e-4d6b-97ae-5a15dc2c4385
-Henri Dès
-https://radiohenrides.radiohls.infomaniak.com/radiohenrides/manifest.m3u8

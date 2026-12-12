@@ -3,7 +3,7 @@ MANGORADIO
 https://mangoradio.stream.laut.fm/mangoradio
 
 962cc6df-0601-11e8-ae97-52543be04c81
-Dance Wave! | MP3
+Dance Wave!
 https://dancewave.online/dance.mp3
 
 9617a958-0601-11e8-ae97-52543be04c81
@@ -106,6 +106,10 @@ https://icecast.walmradio.com:8443/classic_opus
 إذاعة القرآن الكريم من القاهرة
 http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5
 
+595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3
+Christmas FM Non-stop!
+https://xmas-node1.zip.wf/live.aac
+
 960de706-0601-11e8-ae97-52543be04c81
 Шансон Радио
 http://chanson.hostingradio.ru:8041/chanson128.mp3
@@ -113,10 +117,6 @@ http://chanson.hostingradio.ru:8041/chanson128.mp3
 961e5274-0601-11e8-ae97-52543be04c81
 дорожное радио (Dorognoe Radio)
 http://dorognoe.hostingradio.ru:8000/dorognoe
-
-595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3
-Christmas FM Non-stop!
-https://xmas-node1.zip.wf/live.aac
 
 9614bbb6-0601-11e8-ae97-52543be04c81
 LBC Radio
@@ -310,13 +310,13 @@ http://radiomeuh.ice.infomaniak.ch/radiomeuh-128.mp3
 NPR 24 Hour Program Stream
 http://npr-ice.streamguys1.com/live.mp3
 
-edc133eb-0736-4056-a955-2f02fdc8c0e2
-الجزيرة صوت
-https://live-hls-audio-web-aja.getaj.net/VOICE-AJA/01.m3u8
-
 ad7f5a16-d660-4587-ba38-871e89419e2a
 Sana’a Radio راديو صنعاء
 https://dc5.serverse.com/proxy/pbmhbvxs/stream
+
+edc133eb-0736-4056-a955-2f02fdc8c0e2
+الجزيرة صوت
+https://live-hls-audio-web-aja.getaj.net/VOICE-AJA/01.m3u8
 
 7ab5fcfc-46ed-40be-9c47-27da8f8ef56c
 LOVE RADIO Only Love Songs 70s80s90s - www.love.radio

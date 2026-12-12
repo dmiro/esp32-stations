@@ -66,14 +66,6 @@ https://sonic2.sistemahost.es:8010/stream
 FM Bierzo 107.3
 https://streaming12.elitecomunicacion.es/proxy/bierzofm/stream
 
-1538e2d2-9758-4ce4-ab19-9dce60a3ed1e
-Radiofusion
-https://srv7031.dns-lcinternet.com/8032/stream
-
-a3e8a7e3-2db1-4c61-bb02-fdcd58102cd9
-FM Musical, Mágicamente Especial
-https://sonic.mediatelekom.net/8476/stream
-
 d0d0c3b9-2448-4864-a25b-ea764a2809af
 Radiogolex
 https://streaming12.elitecomunicacion.es:8218/stream
@@ -102,10 +94,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOLE_ASO_CO
 Josema Retro Radio
 https://radio.josema.zapto.org:8443/listen/retro/radio
 
-d579d1cd-0b30-49c3-bf32-b163f98d27f8
-Gold FM
-https://stream.emisorasmusicales.net/radio/8050/goldfm.mp3
-
 0336896f-314d-45ea-bda3-9af408dde304
 RAP107
 https://relay.stream.enacast-cloud.com:40048/rapradio128.mp3
@@ -130,10 +118,6 @@ http://212.83.151.18:36686/;stream/1?1552499879263.mp3
 GUM FM
 https://hello.citrus3.com:8706/stream
 
-cfebf081-ff18-4a32-b053-726b0fcfe64f
-RADIOPERMU
-https://stream.radiopermu.org/listen/radiopermu/radio.mp3
-
 ccf66642-1b69-4d1c-9e33-3534a6bfb8fb
 Habla Radio
 https://s33.myradiostream.com/15294/;stream.mp3
@@ -146,10 +130,6 @@ e16d4add-2cbf-4c2b-bece-793c023ab905
 Hit Radio FM Huesca 107.1
 https://s37.derstream.net/hit_pirineos.mp3
 
-97030553-2ba5-4541-b165-c92ccf9196bf
-Relax FM
-https://playerservices.streamtheworld.com/api/livestream-redirect/RELAX_FM.mp3
-
 f7a5338f-1191-4b43-aa9a-436d8f436c4f
 Ripollet Ràdio
 https://directe.ripolletradio.cat/live?mp3
@@ -158,21 +138,9 @@ https://directe.ripolletradio.cat/live?mp3
 Cope Yecla
 https://eu1.lhdserver.es:9169/stream
 
-556e54d1-793d-49ef-aea1-1c456765b26d
-Hola POP
-https://stream.emisorasmusicales.net/listen/hola-pop/holapop.mp3
-
-1bec3727-3a7b-487a-ba9b-bd87aa9f17ff
-Inforadio UCM
-https://stream.zeno.fm/qefzsghgz5nvv
-
 86fb1249-8092-4248-9d12-dfe651192c81
 Inicio esRadio
 https://servercloudim3dia.im3dia.com:8001/esradioalbacete.mp3
-
-9dda814a-6205-4f3a-91fa-d2db46445e83
-Bloom Radio
-https://bloomradio.nl/ruudradio/stream
 
 6da5ad20-70a1-4f49-84ed-0dfcc8dd6a9a
 Integración Radio
@@ -186,10 +154,6 @@ https://srv7031.dns-lcinternet.com/8044/stream
 kick!fm
 https://icecast.kickfm.eu/mp3-high
 
-620e5aa0-b596-4abc-be77-d432548ac39f
-Rumba FM
-https://securestream.radioshd.info/9348/stream/;mp3
-
 9bd68379-f036-4c1c-8cba-9dd61b49f33c
 Ràdio Caldes
 https://relay.stream.enacast-cloud.com:40062/radiocaldes128.mp3
@@ -197,3 +161,39 @@ https://relay.stream.enacast-cloud.com:40062/radiocaldes128.mp3
 30217d7e-3dcc-40ca-863f-0ff654eb1e04
 Radio SanSongs(Sansons).
 http://icy.aweradio.app/radiosansongssa/music
+
+bd4497ad-f65a-4ccc-a0d2-175b74124453
+Ràdio Calp 106.8 FM
+https://stream.emisorasmusicales.net/listen/radio-calp/radio-calp.mp3
+
+fc91c072-831a-400c-a078-2f39117c9100
+La Marina FM
+https://streaming2.elitecomunicacion.es:8248/stream
+
+caf214fb-ef3d-4692-9f4a-4f86e3ae3040
+Ràdio Cubelles
+https://streaming.enacast.com/cubelles128.mp3
+
+4ca266b6-2e71-474d-8e2b-3695677b717b
+La Mega FM Asturias
+https://broadcast.radioponiente.org:8032/;.mp3
+
+23c5c24e-d0e4-45cd-aa62-628c38c03de5
+Ràdio Cunit
+https://streaming.enacast.com/radiocunitHD.mp3
+
+e246a6b2-9a4b-45d6-ac9e-fa46d0b14e6f
+La Mega FM Costa Tropical
+https://streaming12.elitecomunicacion.es:8638/stream
+
+5ccf931d-5168-4e1d-b144-4640a3abc21b
+Ràdio Granollers
+https://relay.stream.enacast-cloud.com:30324/radiogranollersHD.mp3
+
+f1c476c5-e3a6-4f6a-ba11-6dacf10ab13c
+La Mueve Radio
+https://sunaer-stream.com:7113/LA_MUEVE_CADENA_HD
+
+410d5732-0a9b-4ea9-825a-097fd22f4720
+Ràdio Igualada
+https://srv7031.dns-lcinternet.com/8024/stream

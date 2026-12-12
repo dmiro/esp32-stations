@@ -62,10 +62,6 @@ https://live.amperwave.net/manifest/elyrialorrain-wkfmfmaac-ibc1
 The Peak 104.1 FM
 https://live.amperwave.net/direct/horizonbroadcasting-kwpkfmaac-ibc1
 
-cea775a7-4e93-42a6-b1f3-e303dc17b60b
-Gospel Chalet Radio
-https://a12.asurahosting.com/listen/gospel_chalet/radio.mp3
-
 fa0cde28-45f6-442d-8f2e-599be559f2da
 106.5 Jack FM
 https://live.amperwave.net/direct/alphacorporate-kooifmaac-ibc4
@@ -97,6 +93,10 @@ https://cybergrokr-stream.cybergrokr.workers.dev/stream.mp3
 e2cc21db-c1f4-463c-8028-51f61587d474
 '80s Mixed
 https://a3.asurahosting.com/listen/80s_mixed/radio.mp3
+
+d61257fb-418e-4cde-9871-cdadeb010f47
+Level Up
+https://live.tambayan.app/levelup.mp3
 
 ea59a5b2-01fe-4ea8-9a45-de4ee5a52f21
 Filadelfia Stereo Deland

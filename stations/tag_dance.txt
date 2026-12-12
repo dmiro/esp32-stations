@@ -186,10 +186,6 @@ c007053b-2bf4-47e8-8361-87eb524a171b
 Captain Baltimore - 24/7 Rock Off
 https://radio.captainbaltimore.com/listen/247_rock_off/radio.mp3
 
-60ccf256-398b-4514-9569-3716921acdd1
-The VIBE - Dancefloor Radio
-https://radio.vibe.pt/stream
-
 b0fae953-da15-4501-9972-ae7fd0358cd0
 Radio Atomic Romania
 https://radio.sonicpanel.ro:9958/stream
@@ -197,3 +193,7 @@ https://radio.sonicpanel.ro:9958/stream
 4e88b010-3869-44d2-95d8-15fa03428fc2
 ElectricFM - America's Real Dance!
 https://stream.electricfm.com/
+
+454e3b28-7e15-4870-92f0-93ed2930faa0
+Radio Mirage - kanał główny
+https://azura.radiomirage.net/listen/radiomirage/radio.mp3
