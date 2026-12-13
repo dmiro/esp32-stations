@@ -1,7 +1,3 @@
-b232f11f-5141-46f3-80ac-a2b3c0c6a5db
-Radio Megamix
-https://icecast.megamix80.com/stream5
-
 ec4e6546-df1a-4bba-a326-551e6e1a5616
 European Hit Radio - SuperHits Gold
 https://29053.live.streamtheworld.com/EHR_SUPERHITS_GOLDAAC.aac
@@ -34,6 +30,10 @@ https://mixiafm.floot.app/_cdn/senal/mixia-fm-latam.m3u8
 AvRack Radio :: Mixed Music
 https://stream.avrackradio.com/high
 
+78e9f2d4-0d1e-46c5-b3ab-e5dad70bad28
+Radio Venus 105.1 FM Paraguay
+https://tigocloud.desdeparaguay.net/movvenus/movvenus.stream/playlist.m3u8
+
 507e53e3-20c0-4714-97d5-5bb0b20ebd80
 /opus
 https://stream.solid-software.net/opus
@@ -45,10 +45,6 @@ https://bigrradio.cdnstream1.com/5183_48
 4e01e9be-8381-4347-9fe6-9dceca22a424
 107.9 LITEFM
 https://live.amperwave.net/manifest/townsquare-kxltfmaac-hlsc3.m3u8
-
-67bf08e6-18b1-4c2e-8bf7-f5981382d605
-Saurosoft Radio
-https://streaming.saurosoftradio.it/listen/saurosoft_radio/radio.mp3
 
 f055b658-4fd9-49f2-818b-821bbb216e16
 DBERG
@@ -78,6 +74,10 @@ https://securenetg.com/listen/station_877/radio.aac
 90s Hits
 https://stream.zeno.fm/hv05zy0spv8uv
 
+d6c97536-f4b9-4787-93f1-b82a9ac78fef
+Show 90’lar
+https://listen.radyotvonline.net/hls/play/show_90lar.m3u8
+
 8853a631-a949-4212-9f16-ca0614d73342
 Rare Net Radio
 https://premium.streams.gr:2200/sc/rareradio/stream
@@ -85,6 +85,10 @@ https://premium.streams.gr:2200/sc/rareradio/stream
 6017a8c8-d8e6-4d59-98a2-f1c4ca7f82b0
 The Best Mix WNSR
 https://streams.radiomast.io/7b61283b-ea0b-49d1-8045-1680591e8558
+
+0298d38a-2008-47ed-b281-20bbd6148378
+Radyo Pop 90
+https://25703.live.streamtheworld.com/POP90128AAC.aac?/;stream.mp3
 
 9a9325dd-bb2e-4e6e-91b3-a83b5d94bcc2
 L-FM - De gezelligste zender van Brabant
@@ -97,6 +101,10 @@ https://qolradio.com/live-do
 b5cf3dc7-88ce-4fec-b49b-b3512537fb74
 Shuffle Radio
 https://artemis.streamerr.co/listen/shuffleradio/radio.mp3
+
+423431f1-c8ef-4654-9694-7a4f0b34f0ce
+KISSTORY (UK)
+https://live-bauerkiss.sharp-stream.com/kisstory.mp3?direct=true&aw_0_1st.skey=1602676850
 
 815c41da-0e40-4a3a-bd10-71a80317aa19
 GrungIn Radio
@@ -189,11 +197,3 @@ https://c2.radioboss.fm:8487/stream
 4cda08b9-f63c-41a8-97bd-538dd9d06780
 NeuwiedFM
 https://neuwiedfm.stream.laut.fm/neuwiedfm.mp3
-
-0bfcf21e-d8c8-4128-b5ba-3ff1ef66fdfe
-90s FM
-https://eu1.fastcast4u.com/proxy/prontofm?mp=%2F1
-
-684c64d4-9c62-40cf-b330-5637be5f838f
-Chat R�dio
-https://radio.chatradio.cz/chatradio

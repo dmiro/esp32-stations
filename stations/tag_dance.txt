@@ -14,17 +14,9 @@ d77b2159-2c9d-42c1-93c8-ac28c0b70952
 Alien Radio
 https://radio.alienplugins.com/stream
 
-9e23e6b8-588b-4392-a45d-9d1fed4f0be7
-P8 The Anthemz Rio Branco
-https://mais-tuner-replay-production.up.railway.app/live/p8riobranco
-
 b68d3add-31ae-44fa-8eb8-53a7ffcc7f5e
 Radio Nova 101.7
 https://29053.live.streamtheworld.com/RADIO_NOVAAAC_L_SC?dist=DESKTOP
-
-b232f11f-5141-46f3-80ac-a2b3c0c6a5db
-Radio Megamix
-https://icecast.megamix80.com/stream5
 
 baec52fa-ea20-4c27-bff7-d91f60670c01
 Super Hit Mix Radio -- The Perfect mix for Any Ocasion! (powered by Live365)
@@ -166,10 +158,6 @@ aff729f6-ba46-4396-ba9b-7e12b40f6e5a
 Onești City Radio
 https://streamer.airadiohost.com/listen/air/a2
 
-d6cea710-365f-4598-9f82-236666554954
-DJ GarX Radio
-https://djgarxradio.com/stream.mp3
-
 f055b658-4fd9-49f2-818b-821bbb216e16
 DBERG
 https://stream.laut.fm/dberg
@@ -197,3 +185,15 @@ https://stream.electricfm.com/
 454e3b28-7e15-4870-92f0-93ed2930faa0
 Radio Mirage - kanał główny
 https://azura.radiomirage.net/listen/radiomirage/radio.mp3
+
+17686756-caaa-4d2d-9fd2-f4cad80a14ee
+livezwei
+https://stream.laut.fm/livezwei
+
+7424d4b4-b19f-4e3d-96b6-53006125cd06
+Absolut Top ClubNight Mp3
+https://edge68.live-sm.absolutradio.de/absolut-clubnight/stream/mp3
+
+13a1551a-d85e-4323-9e22-6e281b3691ac
+RAVE//CTRL
+https://stream.zeno.fm/7yvrwdhft33uv?nocache=1795924637496

@@ -130,10 +130,6 @@ eec90d24-f6a9-47dc-b06f-4dfd5c46655b
 Radio LAVDC Panorama d'Afrique
 https://stream.zeno.fm/6ya7cvxnff9uv
 
-157a4085-b653-46b8-b4ca-88dbf70b0df8
-The River
-https://playerservices.streamtheworld.com/api/livestream-redirect/KWRLFM_SC
-
 9db3648d-8b8b-4fc9-a7f6-1fd396a87c10
 Heaven 1390 AM & 100.1 FM
 https://live.amperwave.net/manifest/saga-wspoamaac-ibc1
@@ -197,3 +193,7 @@ https://live.amperwave.net//direct/alphamidwest-kausamaac-ibc2
 66b6726f-0cdc-40f3-94cc-bb5108dfa046
 Antenna Web Raleigh
 https://tinyurl.com/Antenna-Web-Raleigh
+
+b59ed1d5-ad37-4c6b-b449-a9780eef529f
+Candid Radio New Jersey
+https://stream.zeno.fm/me84ns8r008uv

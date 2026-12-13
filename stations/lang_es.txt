@@ -106,10 +106,6 @@ a08cb8cf-2a02-4a83-a1b8-8b29c5bface4
 Rádio Tamandaré
 https://s45.maxcast.com.br:8058/live
 
-d7f6e0c8-df6d-4fb6-be4d-4e3675e902b3
-上海经典金曲广播 FM103.7（HLS）
-https://ls-hw.qtfm.cn/live/273.m3u8
-
 6062462c-cde2-40ee-8f5d-113ad8b8ee1b
 贺州综合广播（HLS）
 https://ls-hw.qtfm.cn/live/5043/64k.m3u8
@@ -197,3 +193,7 @@ https://hts03.brascast.com:9000/live
 3d6446e7-b7a0-4378-943b-b257a6c6c6d2
 Rádio FM 97
 https://radio.saopaulo01.com.br/8164/stream
+
+4eb92978-dbd2-4e33-9291-03a4bbd4a8b7
+Rádio Toca Tudo
+https://stream.zeno.fm/xyskv4rpk98uv

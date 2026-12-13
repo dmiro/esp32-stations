@@ -78,10 +78,6 @@ https://relay.stream.enacast-cloud.com:30400/formenteraradioHD.mp3
 Radiolé Almería
 https://streaming.indalteco.net/proxy/radiole?mp=/radiole.mp3
 
-6c2d4932-ed14-4110-8b67-d6eabe03dd1a
-Josema MSX Radio
-https://radio.josema.zapto.org:8443/listen/msx/radio
-
 83a04a8a-b41e-4d8f-987a-cd872dca281b
 Frecuencia Murcia Económica
 https://eu1.lhdserver.es:9153/stream
@@ -89,10 +85,6 @@ https://eu1.lhdserver.es:9153/stream
 8c69e982-26ff-439d-8821-f52b4f630d3a
 Radiolé Costa de la Luz
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOLE_ASO_COSTA_LUZ.mp3
-
-68b37987-23cd-4072-8830-f2da12ad1e75
-Josema Retro Radio
-https://radio.josema.zapto.org:8443/listen/retro/radio
 
 0336896f-314d-45ea-bda3-9af408dde304
 RAP107
@@ -197,3 +189,11 @@ https://sunaer-stream.com:7113/LA_MUEVE_CADENA_HD
 410d5732-0a9b-4ea9-825a-097fd22f4720
 Ràdio Igualada
 https://srv7031.dns-lcinternet.com/8024/stream
+
+4d10ae6a-5dd9-4452-9c6b-5a6934f58c46
+Onda Cero Tierras de Medina
+http://server6.20comunicacion.com:8100/?utm_source=chatgpt.com
+
+751b0893-1aea-4e4e-afe6-66148b7a1065
+Ràdio Montblanc
+https://relay.stream.enacast-cloud.com:40045/radiomontblanc128.mp3

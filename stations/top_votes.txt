@@ -86,6 +86,10 @@ http://playerservices.streamtheworld.com/pls/977_HITS.pls
 DFM RUSSIAN DANCE
 https://dfm-dfmrusdance.hostingradio.ru/dfmrusdance96.aacp?0.9987259013359274
 
+595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3
+Christmas FM Non-stop!
+https://xmas-node1.zip.wf/live.aac
+
 964be8b7-0601-11e8-ae97-52543be04c81
 Dance Wave Retro!
 https://dancewave.online/retrodance.mp3
@@ -105,10 +109,6 @@ https://icecast.walmradio.com:8443/classic_opus
 8e63e8b6-4e70-4bc0-9f5d-07e8477a4480
 إذاعة القرآن الكريم من القاهرة
 http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5
-
-595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3
-Christmas FM Non-stop!
-https://xmas-node1.zip.wf/live.aac
 
 960de706-0601-11e8-ae97-52543be04c81
 Шансон Радио
@@ -170,13 +170,13 @@ http://icecastdc.luxnet.ua/lux_mp3_128
 Радио «Комсомольская Правда» | КП Россия
 http://kpradio.hostingradio.ru:8000/russia.radiokp128.mp3
 
-b6fa9d93-97bf-48b0-8624-e8f84b817823
-Anon.FM
-https://icecast.anon.fm/radio
-
 9ecb2533-eee0-11e9-a96c-52543be04c81
 Русский Рок - Russian Rock
 http://rock.volna.top/RusRock
+
+b6fa9d93-97bf-48b0-8624-e8f84b817823
+Anon.FM
+https://icecast.anon.fm/radio
 
 60ceaabd-4efd-4f47-b961-0dab6f475731
 EuroDance 90 radio
@@ -378,13 +378,13 @@ http://ic2326.c1261.fast-serv.com/rm128
 SomaFM Space Station Soma (128k AAC)
 https://somafm.com/spacestation130.pls
 
-8f6646dc-222a-4cbf-9f48-4bd60fea4493
-NBC News Radio
-http://stream.revma.ihrhls.com/zc6043
-
 9608eb3e-0601-11e8-ae97-52543be04c81
 Rai Radio 3
 http://icestreaming.rai.it/3.mp3
+
+8f6646dc-222a-4cbf-9f48-4bd60fea4493
+NBC News Radio
+http://stream.revma.ihrhls.com/zc6043
 
 e4a7e1e4-263c-11e9-a80b-52543be04c81
 Радио 7 на семи холмах

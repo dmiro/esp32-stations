@@ -2,10 +2,6 @@
 FHR Radio Entertainment
 https://streaming.live365.com/a64935
 
-32edf62c-947e-4791-8eb8-03a508463557
-MegaMusic
-https://listen.radioking.com/radio/185788/stream/227893
-
 d438233f-c86a-483b-b0c7-5cd9164f7027
 Promodiles Radio
 https://radio2.pro-fhi.net:19065/stream.mp3
@@ -106,10 +102,6 @@ add98938-bb08-415b-b3e6-378360e2bf79
 Sun Radio
 https://ssl-proxy.icastcenter.com/get.php?type=Shoutcast2&server=199.180.75.58&port=9139&mount=&data=mp3Steaming
 
-49a32157-53ab-49e6-b3e2-173c0ea16924
-Menense Radio
-https://stream.zeno.fm/m0ybgwmffphvv
-
 7fde4b2c-1e67-44b2-88c8-d582aa00bc6a
 Prysm Radio 1
 https://stream.rcs.revma.com/p9qyxmfucrruv
@@ -158,10 +150,6 @@ eec90d24-f6a9-47dc-b06f-4dfd5c46655b
 Radio LAVDC Panorama d'Afrique
 https://stream.zeno.fm/6ya7cvxnff9uv
 
-157a4085-b653-46b8-b4ca-88dbf70b0df8
-The River
-https://playerservices.streamtheworld.com/api/livestream-redirect/KWRLFM_SC
-
 9db3648d-8b8b-4fc9-a7f6-1fd396a87c10
 Heaven 1390 AM & 100.1 FM
 https://live.amperwave.net/manifest/saga-wspoamaac-ibc1
@@ -197,3 +185,15 @@ https://carol.epichosts.co.uk/proxy/ndrade/stream
 2b57d7d1-9a8c-45ad-90c0-2fe08db5a2ed
 Awesome 80s
 https://streaming.live365.com/a71055
+
+c4b3ad37-050a-45d8-a794-0085dbba5a49
+Chérie FM Noyon
+https://streaming.nrjaudio.fm/ou3i48uizv6i
+
+9dd27c3f-7cdf-47a7-9e12-4bdee7bc3819
+NRJ Reims
+https://streaming.nrjaudio.fm/ouvf45oarp52
+
+991e3705-318d-4b34-a9a7-960722bc85a6
+Nostalgie Grenoble
+https://streaming.nrjaudio.fm/oumr4h8fnozc
