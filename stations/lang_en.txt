@@ -1,7 +1,3 @@
-6de2f7f6-d727-4456-9622-2f0da416f9c1
-FHR Radio Entertainment
-https://streaming.live365.com/a64935
-
 d438233f-c86a-483b-b0c7-5cd9164f7027
 Promodiles Radio
 https://radio2.pro-fhi.net:19065/stream.mp3
@@ -166,10 +162,6 @@ https://listen.radioking.com/radio/251104/stream/295453
 Monumental Radio
 https://stream.shoutcastservices.com/proxy/monumentalradio/stream
 
-c397c1da-6a3a-4022-a681-6e920008bd96
-KISS FM
-https://s9.nexuscast.com:9565/kissfm.aac
-
 e8d73d2e-eb5a-4486-acaf-f5291302f8f0
 Bible FM
 https://listen.openstream.co/3891/audio
@@ -197,3 +189,11 @@ https://streaming.nrjaudio.fm/ouvf45oarp52
 991e3705-318d-4b34-a9a7-960722bc85a6
 Nostalgie Grenoble
 https://streaming.nrjaudio.fm/oumr4h8fnozc
+
+569ce1ba-8304-49b3-9842-18332d36780f
+Cave FM Southland
+https://stream.velocitynet.co.nz:8000/stream
+
+0ae89ee6-6fcd-4e87-bdde-918462fc4961
+Radio Top Resistencia
+https://live-ar1.cdnrad.com/hls/radio-2075/live.m3u8

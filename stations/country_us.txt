@@ -1,7 +1,3 @@
-6de2f7f6-d727-4456-9622-2f0da416f9c1
-FHR Radio Entertainment
-https://streaming.live365.com/a64935
-
 562ca858-9967-4ca2-b5de-e99bc39c9e40
 98.1 The Beat
 https://live.amperwave.net/manifest/southernstone-wloraac-hlsc1.m3u8?gpp=DBAA
@@ -197,3 +193,7 @@ https://tinyurl.com/Antenna-Web-Raleigh
 b59ed1d5-ad37-4c6b-b449-a9780eef529f
 Candid Radio New Jersey
 https://stream.zeno.fm/me84ns8r008uv
+
+64b07c2e-ba1b-47d2-96ee-2b12a52fdf17
+Amor FM
+https://stream.zeno.fm/0ixia3kotmfuv

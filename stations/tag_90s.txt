@@ -14,6 +14,10 @@ da958a95-99bb-4a47-9754-3dbaa900d522
 Nettvy Radio
 https://nettvy.no/radio/stream
 
+05cd25b3-1328-4c78-9a75-062658b1466b
+Magic FM
+https://nova-radio.neterra.tv/magicfm
+
 15811395-d395-48b6-9433-4041e5fc5cda
 MIXIA FM México
 https://mixiafm.floot.app/_cdn/senal/mixia-fm-mx.m3u8
@@ -54,13 +58,13 @@ https://stream.laut.fm/dberg
 FM Alas  93.9
 http://149.50.144.162/listen/fm_alas_93.9/radio.mp3
 
-454e3b28-7e15-4870-92f0-93ed2930faa0
-Radio Mirage - kanał główny
-https://azura.radiomirage.net/listen/radiomirage/radio.mp3
-
 cebdc9cd-f8a5-42cf-a6b5-1a0d7d794a8a
 Hebigat Radio
 https://radio.didaskitchen.com/stream.flac
+
+f5411fc2-be9f-44d7-b192-9b992efa697c
+Music FM – Just Music
+https://solid33.streamupsolutions.com/proxy/kxxuovvv/live
 
 f47d5a02-f904-473c-997c-b88cd7bc3925
 Giant Radio
@@ -101,10 +105,6 @@ https://qolradio.com/live-do
 b5cf3dc7-88ce-4fec-b49b-b3512537fb74
 Shuffle Radio
 https://artemis.streamerr.co/listen/shuffleradio/radio.mp3
-
-423431f1-c8ef-4654-9694-7a4f0b34f0ce
-KISSTORY (UK)
-https://live-bauerkiss.sharp-stream.com/kisstory.mp3?direct=true&aw_0_1st.skey=1602676850
 
 815c41da-0e40-4a3a-bd10-71a80317aa19
 GrungIn Radio
