@@ -6,10 +6,6 @@ d77b2159-2c9d-42c1-93c8-ac28c0b70952
 Alien Radio
 https://radio.alienplugins.com/stream
 
-b68d3add-31ae-44fa-8eb8-53a7ffcc7f5e
-Radio Nova 101.7
-https://29053.live.streamtheworld.com/RADIO_NOVAAAC_L_SC?dist=DESKTOP
-
 423f171b-23e5-4a4d-8980-7760e701e94f
 Mixes 360 en proceso Mesclas musicales live
 https://stream.zeno.fm/u2gdnqcwr3ktv
@@ -21,10 +17,6 @@ https://radiomargaret.co.uk/station/live.mp3
 baec52fa-ea20-4c27-bff7-d91f60670c01
 Super Hit Mix Radio -- The Perfect mix for Any Ocasion! (powered by Live365)
 http://streaming.live365.com/a91980
-
-c1bbd6a5-71ed-452b-a755-b10501afdde8
-Radio TEV Dance
-https://streams.radiotev.lv:8443/dance
 
 5d6da948-182d-4b30-a3ac-9c3b713f78f7
 02 radio station 
@@ -134,10 +126,6 @@ https://a1.asurahosting.com/listen/alise_plus_shake/radio.mp3
 GAMING - atomicradio
 https://listen.atomic.radio/gaming.m3u8
 
-fc6adc0b-04c6-4520-a4ca-e6c603cd2f5d
-NRG Rádio Energia
-https://ec5.yesstreaming.net:1370/hls/stream_7_aac.m3u8
-
 40d328d6-c229-40a5-9bdc-892af633fa8f
 Marweltan Radio59
 https://stream.zeno.fm/ohodrsmndawtv
@@ -154,17 +142,9 @@ d07e291a-f9c5-42a6-8989-c34877b1f712
 Radio wierzchlas
 https://stream.radiowierzchlas.pl/live
 
-ad49ef17-560e-4c29-acc1-053271df4e64
-Radio Luna Užice
-http://radiomedia1.yunethosting.net:8000/stream
-
 c55ef318-aebf-490f-845a-6b59568653a5
 Indy Dancers - DanceCast
 https://listen.radioking.com/radio/295585/stream/342070
-
-0afd3630-3c2a-4c08-ac6d-d1095467de5d
-City radio Novi Sad
-https://cityonair-masterasfm.radioca.st/stream
 
 4e81e478-a054-4d59-9144-2d932027e67b
 Total Hits
@@ -182,14 +162,6 @@ https://stream.laut.fm/dberg
 Patejago Radijas
 https://radio.patejago.lt/stream
 
-c9079907-eb48-443e-b284-2030d15c4d2a
-Prvi radio Subotica
-https://prvionairsubotica-masterasfm.radioca.st/stream
-
-c007053b-2bf4-47e8-8361-87eb524a171b
-Captain Baltimore - 24/7 Rock Off
-https://radio.captainbaltimore.com/listen/247_rock_off/radio.mp3
-
 b0fae953-da15-4501-9972-ae7fd0358cd0
 Radio Atomic Romania
 https://radio.sonicpanel.ro:9958/stream
@@ -197,3 +169,31 @@ https://radio.sonicpanel.ro:9958/stream
 38a69520-fb61-49bf-874c-c348bd5ce256
 Radio Refrain
 https://radio.castpol.pl:8390/radio.mp3
+
+4e88b010-3869-44d2-95d8-15fa03428fc2
+ElectricFM - America's Real Dance!
+https://stream.electricfm.com/
+
+17686756-caaa-4d2d-9fd2-f4cad80a14ee
+livezwei
+https://stream.laut.fm/livezwei
+
+7424d4b4-b19f-4e3d-96b6-53006125cd06
+Absolut Top ClubNight Mp3
+https://edge68.live-sm.absolutradio.de/absolut-clubnight/stream/mp3
+
+497b0ca0-648a-4a71-86db-7e3425921ed3
+FlavorJamz Radio
+https://stream.flavorjamz.com/stream.mp3
+
+7844e836-8bd9-4e65-ab8c-49dc88fa1dc1
+SimpleFM
+https://radio.simplegames.fr/listen/simplefm/radio.mp3
+
+d9fc3290-cf66-426d-82f7-ba3c91ad1f4e
+RADIO WAAH
+https://servidor29-3.brlogic.com:7026/live
+
+53b5f203-b091-45a6-82ab-748530fe1ff0
+NRJ Dance 2026
+https://streaming.nrjaudio.fm/oumo2g8fnozc
