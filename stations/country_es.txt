@@ -122,10 +122,6 @@ e16d4add-2cbf-4c2b-bece-793c023ab905
 Hit Radio FM Huesca 107.1
 https://s37.derstream.net/hit_pirineos.mp3
 
-f7a5338f-1191-4b43-aa9a-436d8f436c4f
-Ripollet Ràdio
-https://directe.ripolletradio.cat/live?mp3
-
 87a5995d-53ca-406a-845c-811d9af49708
 Cope Yecla
 https://eu1.lhdserver.es:9169/stream
@@ -197,3 +193,7 @@ https://relay.stream.enacast-cloud.com:40045/radiomontblanc128.mp3
 e7b750ca-7c66-4483-8cb6-0f2823a339d7
 Ràdio Montornès
 https://cast4.my-control-panel.com/proxy/rmonto/stream
+
+be81f73c-e305-49de-b9a7-8e3e96fbf920
+Lancelot Medios
+https://5c0956165db0b.streamlock.net/radio/lancelot.stream_aac/playlist.m3u8

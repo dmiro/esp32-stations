@@ -178,6 +178,10 @@ https://carol.epichosts.co.uk/proxy/ndrade/stream
 Awesome 80s
 https://streaming.live365.com/a71055
 
+ba0b5e3a-825b-426e-8322-cb8949957863
+Christmas Soul & Jazz | G-Tunes
+https://radio.g-tunes.app/christmas.mp3
+
 c4b3ad37-050a-45d8-a794-0085dbba5a49
 Chérie FM Noyon
 https://streaming.nrjaudio.fm/ou3i48uizv6i
@@ -193,7 +197,3 @@ https://streaming.nrjaudio.fm/oumr4h8fnozc
 569ce1ba-8304-49b3-9842-18332d36780f
 Cave FM Southland
 https://stream.velocitynet.co.nz:8000/stream
-
-0ae89ee6-6fcd-4e87-bdde-918462fc4961
-Radio Top Resistencia
-https://live-ar1.cdnrad.com/hls/radio-2075/live.m3u8

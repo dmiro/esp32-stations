@@ -30,6 +30,10 @@ https://streaming.nrjaudio.fm/ou8vhogk7oiu
 R40
 https://ecmanager5.pro-fhi.net:2410/stream
 
+029df728-6f5f-4b20-b12f-8bd7fdc396fe
+RMN la radio (Baud/Locminé)
+https://stream.rcs.revma.com/eukewum1wepwv
+
 9a7c0d5b-120d-4388-977e-4b79f5e5f065
 NRJ Remiremont
 https://streaming.nrjaudio.fm/oujy7mnxeb5p
@@ -38,6 +42,10 @@ https://streaming.nrjaudio.fm/oujy7mnxeb5p
 Radio 6 FM 100.4
 https://radio6-calais.ice.infomaniak.ch/radio6-calais-128.mp3
 
+2f54d58a-f2c2-4215-867c-8979b278fa81
+RMN la radio (Carhaix)
+https://stream.rcs.revma.com/zn0a5zm1wepwv
+
 3c4e7505-a484-4148-8fcc-42142b928bc1
 Nostalgie La Rochelle
 https://streaming.nrjaudio.fm/ouhsk9apu6pb
@@ -45,6 +53,10 @@ https://streaming.nrjaudio.fm/ouhsk9apu6pb
 1e9023c3-9e88-4be3-acdb-e8dfa87c33c8
 Radio 70
 https://manager.conceptradio.fr:1755/stream
+
+015e3de5-af3d-4939-bea4-20c2bc5ef64a
+RMN la radio (Concarneau)
+https://stream.rcs.revma.com/8pnkv3m1wepwv
 
 caf476fb-2cc4-4e1f-83fa-06e844762411
 DZFISHRADIO
@@ -58,6 +70,10 @@ b3bed28f-306f-4eed-985b-ea79c14a0b12
 Faustine Radio
 http://boup.faustine.eu:7777/radio.mp3
 
+f80d6a8f-9ada-4610-bc19-c94e4c728d6d
+RMN la radio (Gourin)
+https://stream.rcs.revma.com/728qdsm1wepwv
+
 f4f111dc-ef78-48e9-a605-650c1c56a76a
 Chérie FM Périgueux
 https://streaming.nrjaudio.fm/oupntjbgddr9
@@ -70,9 +86,9 @@ https://streaming.nrjaudio.fm/ouagstw2dqao
 Radio A
 https://audio.playradio.pro/listen/radio_a/radioa320
 
-08363b68-c773-4ee3-9406-86a6279a6310
-Radio Alize
-https://radioalize.ice.infomaniak.ch/radioalize-128.mp3
+45fa4d03-0694-4d87-8267-17701f812087
+RMN la radio (Ploërmel)
+https://stream.rcs.revma.com/s5u8t6m1wepwv
 
 9b7d6400-748e-4bff-a158-51b50b46564e
 Chérie FM Péronne
@@ -102,6 +118,10 @@ https://icey2replayhits.weizkule.xyz/replayhits
 Radio B FM
 https://live.aurafm.org/RadioB
 
+9371dbae-2a30-4c3a-9e0e-09022320ad33
+RMN la radio (Pontivy)
+https://stream.rcs.revma.com/wd2038m1wepwv
+
 75039457-b2f7-4ca8-b328-89f2db2017ed
 NRJ Rouen
 https://streaming.nrjaudio.fm/ou62mhxp336f
@@ -113,6 +133,10 @@ https://listen.radioking.com/radio/342442/stream/391045
 2485967d-1e6e-4b54-bb3e-be87de742e4d
 Hits 1 Latina
 https://stream.latina.hits1radio.com/
+
+bead0f35-c5b6-456c-b2c6-aa5d5fb09f1c
+RMN la radio (Rostrenen)
+https://stream.rcs.revma.com/yesdman1wepwv
 
 e49eb87b-ffa2-4666-87ef-1333552bf519
 Hits 1 Electro Chillout
@@ -173,27 +197,3 @@ https://radiobrony.live/mp3
 33f26156-c72b-421d-9846-2337cc3ab821
 Hotmix BBQ
 https://streaming.hotmixradio.com/hotmix-bbq-en-mp3?provider=radiobrowser
-
-a4cfbe59-8962-4e7a-a399-94ea8294a753
-NRJ Chill
-https://streaming.nrjaudio.fm/oumrsk8fnozc
-
-8809f63c-30b8-4ff8-ab7c-4be3e6c4a6b1
-Nostalgie Menton / Monaco
-https://streaming.nrjaudio.fm/oupn6nbgddr9
-
-8f68ffa8-6196-4fd4-9d42-f91839418e4a
-Radio Camargue
-https://ice.creacast.com/radio-camargue
-
-c92ea5d8-feb0-47f9-bb11-a42ea4dcbc53
-Chérie FM Saint-Quentin
-https://streaming.nrjaudio.fm/ouquzayoeo8p
-
-b7d0e982-f8a1-4c74-97b2-d886b8833abe
-NRJ Pop Rock
-https://streaming.nrjaudio.fm/ou76jwf3s5gi
-
-a0e54c19-059e-4d6b-97ae-5a15dc2c4385
-Henri Dès
-https://radiohenrides.radiohls.infomaniak.com/radiohenrides/manifest.m3u8
