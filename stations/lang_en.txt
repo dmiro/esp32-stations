@@ -90,6 +90,14 @@ d61257fb-418e-4cde-9871-cdadeb010f47
 Level Up
 https://live.tambayan.app/levelup.mp3
 
+42e5fd7c-8083-4e30-a555-9d7bfdeb9234
+Smooth North Wales and Cheshire
+https://media-ssl.musicradio.com/SmoothNorthWalesMP3
+
+8ef066a5-0619-4aed-b129-8876a648b914
+KPAY Sports - 102.9 FM - Chico
+https://ice41.securenetsystems.net/KPAY
+
 ea59a5b2-01fe-4ea8-9a45-de4ee5a52f21
 Filadelfia Stereo Deland
 https://play8.tikast.com/proxy/filadelfiaestereo?mp=%2Fstream
@@ -105,10 +113,6 @@ https://stream.rcs.revma.com/p9qyxmfucrruv
 f9ca455c-24b8-4a37-89d7-a120d458c091
 98.7 Kiss FM
 https://stream.rcs.revma.com/v3y9hdgxu7uvv
-
-d077e5e5-65e6-4b64-9e33-8bad3261c1af
-LA CANCION DE LA TROVA
-https://stream.zeno.fm/abgvu51nerruv
 
 93bb6cb9-f5c1-4e19-8b3a-754d4cc8dd45
 KLZ The Source
@@ -182,6 +186,10 @@ ba0b5e3a-825b-426e-8322-cb8949957863
 Christmas Soul & Jazz | G-Tunes
 https://radio.g-tunes.app/christmas.mp3
 
+66822f47-60d0-46ec-addc-4742f129f379
+Smooth North West
+https://media-ssl.musicradio.com/SmoothNorthWestMP3
+
 c4b3ad37-050a-45d8-a794-0085dbba5a49
 Chérie FM Noyon
 https://streaming.nrjaudio.fm/ou3i48uizv6i
@@ -189,11 +197,3 @@ https://streaming.nrjaudio.fm/ou3i48uizv6i
 9dd27c3f-7cdf-47a7-9e12-4bdee7bc3819
 NRJ Reims
 https://streaming.nrjaudio.fm/ouvf45oarp52
-
-991e3705-318d-4b34-a9a7-960722bc85a6
-Nostalgie Grenoble
-https://streaming.nrjaudio.fm/oumr4h8fnozc
-
-569ce1ba-8304-49b3-9842-18332d36780f
-Cave FM Southland
-https://stream.velocitynet.co.nz:8000/stream

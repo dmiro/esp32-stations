@@ -50,13 +50,13 @@ https://xmas-node1.zip.wf/live.aac
 РАДИО ВАНЯ
 https://icecast-radiovanya.cdnvideo.ru/radiovanya
 
-5aaddcc0-1695-11e9-a80b-52543be04c81
-Faz
-http://www.radiofaaz.com:8000/radiofaaz
-
 960d9241-0601-11e8-ae97-52543be04c81
 RMF FM
 http://195.150.20.9/RMFFM48
+
+5aaddcc0-1695-11e9-a80b-52543be04c81
+Faz
+http://www.radiofaaz.com:8000/radiofaaz
 
 960ac54b-0601-11e8-ae97-52543be04c81
 Your Classical - Relax
@@ -73,6 +73,10 @@ http://icecast.radiofrance.fr/franceculture-hifi.aac
 165eab56-4a14-11e9-a4d7-52543be04c81
 DFM Дискач 90-х
 https://dfm-disc90.hostingradio.ru/disc9096.aacp
+
+b1201e74-2979-44d8-866e-02f74347a8d0
+Radio Armisa
+https://onair.armisa.it/listen/armisa/radio.mp3
 
 961b7325-0601-11e8-ae97-52543be04c81
 .977 80s
@@ -93,10 +97,6 @@ https://dfm-dfmrusdance.hostingradio.ru/dfmrusdance96.aacp?0.9987259013359274
 964be8b7-0601-11e8-ae97-52543be04c81
 Dance Wave Retro!
 https://dancewave.online/retrodance.mp3
-
-b1201e74-2979-44d8-866e-02f74347a8d0
-Radio Armisa
-https://onair.armisa.it/listen/armisa/radio.mp3
 
 961787d1-0601-11e8-ae97-52543be04c81
 Frisky
@@ -378,13 +378,13 @@ http://ic2326.c1261.fast-serv.com/rm128
 SomaFM Space Station Soma (128k AAC)
 https://somafm.com/spacestation130.pls
 
-8f6646dc-222a-4cbf-9f48-4bd60fea4493
-NBC News Radio
-http://stream.revma.ihrhls.com/zc6043
-
 9608eb3e-0601-11e8-ae97-52543be04c81
 Rai Radio 3
 http://icestreaming.rai.it/3.mp3
+
+8f6646dc-222a-4cbf-9f48-4bd60fea4493
+NBC News Radio
+http://stream.revma.ihrhls.com/zc6043
 
 e4a7e1e4-263c-11e9-a80b-52543be04c81
 Радио 7 на семи холмах

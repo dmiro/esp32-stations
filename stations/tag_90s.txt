@@ -74,6 +74,10 @@ d6c97536-f4b9-4787-93f1-b82a9ac78fef
 Show 90’lar
 https://listen.radyotvonline.net/hls/play/show_90lar.m3u8
 
+21ffe1a6-7787-4595-ab7c-75f930ce49d5
+Hits Radio 90s
+https://stream-al.hellorayo.co.uk/hitsradio90s.mp3?direct=true&aw_0_1st.skey=1602676850
+
 8853a631-a949-4212-9f16-ca0614d73342
 Rare Net Radio
 https://premium.streams.gr:2200/sc/rareradio/stream
@@ -89,6 +93,14 @@ https://stream.l-fm.nl:8443/;
 cdee8cce-44ed-48f7-90fc-13ac2ed90b27
 Sonora
 https://qolradio.com/live-do
+
+ebe7200f-aa40-40f2-9551-83c906bea2fa
+Virgin Radio 90s
+https://virgin.live.stream.broadcasting.news/stream-90s
+
+691d0dd3-c50a-479e-87b0-d0347f6413fc
+Greatest Hits Radio
+https://stream-mz.hellorayo.co.uk/net2national.mp3?direct=true&aw_0_1st.skey=1602676850
 
 815c41da-0e40-4a3a-bd10-71a80317aa19
 GrungIn Radio
@@ -106,6 +118,10 @@ https://live.amperwave.net/direct/wvradio-wwlwfmaac-ibc2
 FEEL GOOD Jura
 https://stream.radiofeelgood.ch/feelgood
 
+541ef6ab-245a-481c-bc35-3bb223115f9e
+Radio Cabo Verde 80s90s00s
+https://stream.zeno.fm/2ft4d84eka0uv
+
 69655e53-e918-4f19-bfa3-63a12e203f17
 Flämingradio
 https://stream.laut.fm/flaemingradio
@@ -122,10 +138,6 @@ https://streaming.live365.com/a52870
 Boss 90s Now
 https://streaming.live365.com/a52821
 
-bfb6e2d4-3b5a-4c63-9b27-5dadbfa74a60
-Metropolys Retro Session
-https://stream.rcs.revma.com/8hra0u067wnwv
-
 2bd778e0-17b5-49d8-a9a0-a802d5c627ac
 Fréquence 3+ K7 Autoreverse
 https://hls.net-radio.fr/Frequence3Plus-9/Frequence3Plus-9.m3u8
@@ -138,6 +150,10 @@ https://servidor23-3.brlogic.com:7162/live
 Metropolys Dance Classics
 https://stream.rcs.revma.com/ngcgxpaw5znwv
 
+0bb67ffc-73d7-4c2e-a137-d2364d46a95e
+Lyca Radio 90s
+https://listen-lycaradio.sharp-stream.com/lyca_radio_90s.mp3
+
 edad68fb-24de-4f6d-8943-75f06bdb7f54
 Sunny 101.5 WNSN
 https://playerservices.streamtheworld.com/api/livestream-redirect/WNSNFMAAC.aac
@@ -146,54 +162,38 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/WNSNFMAAC.aac
 WOTR.fm - On The Record
 https://radio.wotr.fm/listen/wotr_fm/radio.mp3
 
-4847c442-5b19-47d4-9329-61a8db1c8b38
-Tendance Radio
-https://live.csenet.ovh/listen/tendance/radio.mp3?t=1793112897125
+57c26e5f-8b4f-4efb-96f8-c42cde7fa1f3
+Greatest Hits Radio (Ayrshire)
+https://stream-mz.hellorayo.co.uk/westsound.mp3?direct=true&aw_0_1st.skey=1602676850
 
-d54d728a-fdca-4604-bbe6-79ded20fa4ec
-Stereo Beam
-https://a13.asurahosting.com/listen/stereo_beam/radio.mp3
+13b5693c-e8d5-4634-85a4-ab08fed2da6c
+Greatest Hits Radio (Berkshire & North Hampshire)
+https://stream-mz.hellorayo.co.uk/net2berkshire.mp3?direct=true&aw_0_1st.skey=1602676850
 
-e93c991e-e930-4531-8ade-a624b3452e5f
-Classic FM Østjylland
-https://netradio.classicfm.dk/cla8a
+0bb1bbd1-3708-4efc-9f24-eda054a53ab7
+Greatest Hits Radio (Birmingham & the West Midlands)
+https://stream-mz.hellorayo.co.uk/net2westmidlands.mp3?direct=true&aw_0_1st.skey=1602676850
 
-84910f2b-c787-4297-91af-9b8469769156
-FG RnB Legends
-https://stream.rcs.revma.com/kau7e6tbxd3vv
+8041f6dd-91a9-4812-9f0f-a33b43dc55db
+Greatest Hits Radio (Black Country & Shropshire)
+https://stream-mz.hellorayo.co.uk/net2wolverhampton.mp3?direct=true&aw_0_1st.skey=1602676850
 
-59bcd5a4-262b-463a-b2f4-c083db85a096
-FG Pop Legends
-https://stream.rcs.revma.com/hdzyzvtbxd3vv
+4b74c7b9-3a5d-4e28-a992-467fb4ad7fdc
+Greatest Hits Radio (Bristol & The South West)
+https://stream-mz.hellorayo.co.uk/net2bristol.mp3?direct=true&aw_0_1st.skey=1602676850
 
-0c6c118e-0fca-4811-baac-1d58f84ee44a
-Radio Candela Mega Classic Hits
-https://c2.radioboss.fm:8487/stream
+464c5848-2e59-4ae5-bf33-d802b5bb65c6
+Greatest Hits Radio (Bucks, Beds & Herts)
+https://stream-mz.hellorayo.co.uk/net2aylesbury.mp3?direct=true&aw_0_1st.skey=1602676850
 
-4cda08b9-f63c-41a8-97bd-538dd9d06780
-NeuwiedFM
-https://neuwiedfm.stream.laut.fm/neuwiedfm.mp3
+47745932-f77e-44e8-b184-14beee19496a
+Greatest Hits Radio (Cambridge)
+https://stream-mz.hellorayo.co.uk/net2cambridge.mp3?direct=true&aw_0_1st.skey=1602676850
 
-6a8706ad-3ef1-4c02-9d21-d4eb8645ad2c
-M80 Rádio – 90s
-https://stream-icy.rayo.pt/m8090.aac
+81692bd1-565f-4bac-a69e-de223da3fca9
+Greatest Hits Radio (Cornwall)
+https://stream-mz.hellorayo.co.uk/net2cornwall.mp3?direct=true&aw_0_1st.skey=1602676850
 
-0bfcf21e-d8c8-4128-b5ba-3ff1ef66fdfe
-90s FM
-https://eu1.fastcast4u.com/proxy/prontofm?mp=%2F1
-
-b6c0e61a-8186-4350-8b63-5c35971e93fe
-Rádio Comercial 90
-https://stream-icy.rayo.pt/rcbest90.aac
-
-684c64d4-9c62-40cf-b330-5637be5f838f
-Chat R�dio
-https://radio.chatradio.cz/chatradio
-
-b024d4fe-e2e4-446a-9e9b-755c3f57e134
-AceRadio - The 90s Pop Channel
-https://bigrradio.cdnstream1.com/5108_128
-
-3d5e5654-c127-4bcd-9d8e-d51f440019d0
-THE PARTY — Denver Internet Radio
-https://servidor36-1.brlogic.com:7182/live
+7812aa83-95f0-4ed4-ae47-af2137b132ad
+Greatest Hits Radio (Coventry & Warwickshire)
+https://stream-mz.hellorayo.co.uk/net2coventry.mp3?direct=true&aw_0_1st.skey=1602676850

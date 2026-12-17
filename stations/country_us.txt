@@ -74,6 +74,10 @@ e2cc21db-c1f4-463c-8028-51f61587d474
 '80s Mixed
 https://a3.asurahosting.com/listen/80s_mixed/radio.mp3
 
+8ef066a5-0619-4aed-b129-8876a648b914
+KPAY Sports - 102.9 FM - Chico
+https://ice41.securenetsystems.net/KPAY
+
 ea59a5b2-01fe-4ea8-9a45-de4ee5a52f21
 Filadelfia Stereo Deland
 https://play8.tikast.com/proxy/filadelfiaestereo?mp=%2Fstream
@@ -85,10 +89,6 @@ https://ssl-proxy.icastcenter.com/get.php?type=Shoutcast2&server=199.180.75.58&p
 f9ca455c-24b8-4a37-89d7-a120d458c091
 98.7 Kiss FM
 https://stream.rcs.revma.com/v3y9hdgxu7uvv
-
-d077e5e5-65e6-4b64-9e33-8bad3261c1af
-LA CANCION DE LA TROVA
-https://stream.zeno.fm/abgvu51nerruv
 
 93bb6cb9-f5c1-4e19-8b3a-754d4cc8dd45
 KLZ The Source
