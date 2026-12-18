@@ -6,6 +6,10 @@ d77b2159-2c9d-42c1-93c8-ac28c0b70952
 Alien Radio
 https://radio.alienplugins.com/stream
 
+16e25367-a2b7-432a-84f4-84b9179c1a0b
+Paul Patmore Live Radio
+https://listen.nobexradio.com/station_paulpatmoreliveradio?ref=radiobrowser
+
 e4b725ae-1f4e-4c50-810a-5662edc9f3a5
 The House Radio
 https://stm1.stmsrv.com:8066/stream
@@ -17,10 +21,6 @@ https://stream.zeno.fm/u2gdnqcwr3ktv
 b93da128-82ac-4d9a-80da-d49f2c0eba32
 Radio Margaret
 https://radiomargaret.co.uk/station/live.mp3
-
-baec52fa-ea20-4c27-bff7-d91f60670c01
-Super Hit Mix Radio -- The Perfect mix for Any Ocasion! (powered by Live365)
-http://streaming.live365.com/a91980
 
 5d6da948-182d-4b30-a3ac-9c3b713f78f7
 02 radio station 
@@ -49,6 +49,10 @@ https://ip39.ip-178-33-37.eu/listen/24_7_dance/radio.mp3
 ec18d37c-3c3a-452c-8a76-0f046d662669
 The Voice
 https://nova-radio.neterra.tv/thevoice
+
+61d30aed-e4d9-4485-b47c-91662bc01747
+Photeo Club & Deep House FM
+https://photeo.fm/api/broadcast/photeo-club/playlist.m3u8
 
 381643fd-ca6b-4d48-a995-5bb284cd5a6c
 Radio SWH Spin
@@ -142,6 +146,10 @@ b02af7b1-9948-4230-a750-2a905edd1567
 ALISE PLUS - КАЧАЕМ
 https://a1.asurahosting.com/listen/alise_plus_shake/radio.mp3
 
+279be570-9978-47b4-80d1-d7426097f98c
+Red Planet Radio
+https://stream.laut.fm/red-planet-radio
+
 102f6bb8-1415-49c1-98a1-a61969a29927
 GAMING - atomicradio
 https://listen.atomic.radio/gaming.m3u8
@@ -189,11 +197,3 @@ https://radio.sonicpanel.ro:9958/stream
 38a69520-fb61-49bf-874c-c348bd5ce256
 Radio Refrain
 https://radio.castpol.pl:8390/radio.mp3
-
-4e88b010-3869-44d2-95d8-15fa03428fc2
-ElectricFM - America's Real Dance!
-https://stream.electricfm.com/
-
-17686756-caaa-4d2d-9fd2-f4cad80a14ee
-livezwei
-https://stream.laut.fm/livezwei

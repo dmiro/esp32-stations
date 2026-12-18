@@ -26,10 +26,6 @@ d28420a4-eccf-47a2-ace1-088c7e7cb7e0
 101 SMOOTH JAZZ
 http://www.101smoothjazz.com/101-smoothjazz.m3u
 
-960c2914-0601-11e8-ae97-52543be04c81
-RFI Afrique
-http://live02.rfi.fr/rfiafrique-64.mp3
-
 9616a843-0601-11e8-ae97-52543be04c81
 Mosaique FM
 http://radio.mosaiquefm.net:8000/mosalive
@@ -66,6 +62,10 @@ http://relax.stream.publicradio.org/relax.mp3
 .977 Country
 http://playerservices.streamtheworld.com/pls/977_COUNTRY.pls
 
+b1201e74-2979-44d8-866e-02f74347a8d0
+Radio Armisa
+https://onair.armisa.it/listen/armisa/radio.mp3
+
 6a1440b2-e6f0-11e9-a96c-52543be04c81
 France Culture
 http://icecast.radiofrance.fr/franceculture-hifi.aac
@@ -73,10 +73,6 @@ http://icecast.radiofrance.fr/franceculture-hifi.aac
 165eab56-4a14-11e9-a4d7-52543be04c81
 DFM Дискач 90-х
 https://dfm-disc90.hostingradio.ru/disc9096.aacp
-
-b1201e74-2979-44d8-866e-02f74347a8d0
-Radio Armisa
-https://onair.armisa.it/listen/armisa/radio.mp3
 
 961b7325-0601-11e8-ae97-52543be04c81
 .977 80s
@@ -125,10 +121,6 @@ http://dorognoe.hostingradio.ru:8000/dorognoe
 9614bbb6-0601-11e8-ae97-52543be04c81
 LBC Radio
 http://media-sov.musicradio.com/LBC973MP3Low
-
-e3d8f94f-156e-11e9-a80b-52543be04c81
-Вести FM
-http://icecast.vgtrk.cdnvideo.ru/vestifm
 
 964807c7-0601-11e8-ae97-52543be04c81
 Iran On Air
@@ -186,13 +178,13 @@ https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323
 .977 The Mix
 http://playerservices.streamtheworld.com/pls/977_MIX.pls
 
-960b1967-0601-11e8-ae97-52543be04c81
-Nashe Radio
-http://nashe1.hostingradio.ru/nashe-128.mp3
-
 960c37c6-0601-11e8-ae97-52543be04c81
 Cadena 100
 http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3
+
+960b1967-0601-11e8-ae97-52543be04c81
+Nashe Radio
+http://nashe1.hostingradio.ru/nashe-128.mp3
 
 e928bf7b-7de2-4447-87ec-369d1be1b9f5
 Bollywood Gaane Purane
@@ -397,3 +389,11 @@ http://listen.trancebase.fm/tunein-aac-hd-pls
 961a5858-0601-11e8-ae97-52543be04c81
 Radio 9090 90.9
 http://9090streaming.mobtada.com/9090FMEGYPT
+
+81440088-0a76-11e8-ae97-52543be04c81
+France Musique
+http://direct.francemusique.fr/live/francemusique-midfi.mp3
+
+9061e051-2cc3-11e9-a35e-52543be04c81
+Rádio Flashback Fm
+http://hd.matutos.com.br:8008/;stream.mp3

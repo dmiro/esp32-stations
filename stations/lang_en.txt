@@ -118,10 +118,6 @@ https://stream.rcs.revma.com/v3y9hdgxu7uvv
 KLZ The Source
 https://ais-sa8.cdnstream1.com/pohqowwp1ku/cnctuw4o2it?us_privacy=1NYN&dnt=1
 
-65a08ec9-d0d8-417d-b432-57f91ed66eef
-KHOI Community Radio
-https://stream.pacificaservice.org:9000/khoi
-
 c732ff84-c312-49d0-aa0c-d572ba0cb5b3
 WITY 980 AM
 https://das-edge12-live365-dal02.cdnstream.com/a20952_2
@@ -197,3 +193,7 @@ https://streaming.nrjaudio.fm/ou3i48uizv6i
 9dd27c3f-7cdf-47a7-9e12-4bdee7bc3819
 NRJ Reims
 https://streaming.nrjaudio.fm/ouvf45oarp52
+
+991e3705-318d-4b34-a9a7-960722bc85a6
+Nostalgie Grenoble
+https://streaming.nrjaudio.fm/oumr4h8fnozc

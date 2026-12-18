@@ -38,6 +38,10 @@ https://stream.avrackradio.com/high
 BigR - 80s and 90s Pop Mix
 https://bigrradio.cdnstream1.com/5183_48
 
+279be570-9978-47b4-80d1-d7426097f98c
+Red Planet Radio
+https://stream.laut.fm/red-planet-radio
+
 4e01e9be-8381-4347-9fe6-9dceca22a424
 107.9 LITEFM
 https://live.amperwave.net/manifest/townsquare-kxltfmaac-hlsc3.m3u8
@@ -126,10 +130,6 @@ https://stream.zeno.fm/2ft4d84eka0uv
 Flämingradio
 https://stream.laut.fm/flaemingradio
 
-726f15bd-3603-4aa3-b78b-bf1fb533b8c3
-Avalon Studio
-https://stream.avalonstudio.tech/listen/ferrasvl/radio.mp3
-
 0bad700e-ba3e-4fb1-8311-be5606728c40
 Power88.FM
 https://streaming.live365.com/a52870
@@ -154,6 +154,14 @@ https://stream.rcs.revma.com/ngcgxpaw5znwv
 Lyca Radio 90s
 https://listen-lycaradio.sharp-stream.com/lyca_radio_90s.mp3
 
+5992f7aa-1d7b-4a3c-9c2f-1c27f4c4e7c2
+Centro Italia Radio
+https://stream.radiostationsnetwork.com/listen/centro_italia_radio/radio.mp3
+
+5a8012ec-9432-4ee5-80f4-04190d43199e
+radio-charts.com
+https://stream.zeno.fm/mgkm0sgxmrjvv
+
 edad68fb-24de-4f6d-8943-75f06bdb7f54
 Sunny 101.5 WNSN
 https://playerservices.streamtheworld.com/api/livestream-redirect/WNSNFMAAC.aac
@@ -162,6 +170,10 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/WNSNFMAAC.aac
 WOTR.fm - On The Record
 https://radio.wotr.fm/listen/wotr_fm/radio.mp3
 
+59afc15e-c58a-4cd3-bbfe-b638cb86b492
+102FM Anthology
+https://ecmanager4.pro-fhi.net/102fmanthology
+
 57c26e5f-8b4f-4efb-96f8-c42cde7fa1f3
 Greatest Hits Radio (Ayrshire)
 https://stream-mz.hellorayo.co.uk/westsound.mp3?direct=true&aw_0_1st.skey=1602676850
@@ -169,10 +181,6 @@ https://stream-mz.hellorayo.co.uk/westsound.mp3?direct=true&aw_0_1st.skey=160267
 13b5693c-e8d5-4634-85a4-ab08fed2da6c
 Greatest Hits Radio (Berkshire & North Hampshire)
 https://stream-mz.hellorayo.co.uk/net2berkshire.mp3?direct=true&aw_0_1st.skey=1602676850
-
-0bb1bbd1-3708-4efc-9f24-eda054a53ab7
-Greatest Hits Radio (Birmingham & the West Midlands)
-https://stream-mz.hellorayo.co.uk/net2westmidlands.mp3?direct=true&aw_0_1st.skey=1602676850
 
 8041f6dd-91a9-4812-9f0f-a33b43dc55db
 Greatest Hits Radio (Black Country & Shropshire)
@@ -189,11 +197,3 @@ https://stream-mz.hellorayo.co.uk/net2aylesbury.mp3?direct=true&aw_0_1st.skey=16
 47745932-f77e-44e8-b184-14beee19496a
 Greatest Hits Radio (Cambridge)
 https://stream-mz.hellorayo.co.uk/net2cambridge.mp3?direct=true&aw_0_1st.skey=1602676850
-
-81692bd1-565f-4bac-a69e-de223da3fca9
-Greatest Hits Radio (Cornwall)
-https://stream-mz.hellorayo.co.uk/net2cornwall.mp3?direct=true&aw_0_1st.skey=1602676850
-
-7812aa83-95f0-4ed4-ae47-af2137b132ad
-Greatest Hits Radio (Coventry & Warwickshire)
-https://stream-mz.hellorayo.co.uk/net2coventry.mp3?direct=true&aw_0_1st.skey=1602676850

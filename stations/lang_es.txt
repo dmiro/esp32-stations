@@ -50,6 +50,10 @@ https://nl.digitalrm.pt:8140/stream
 北海交通音乐广播 BTR FM99.1（HLS）
 https://ls-hw.qtfm.cn/live/20211621/64k.m3u8?format=aac
 
+295b42d0-0a52-40cf-84eb-58ddd325dea8
+San Sebastian 92.7 San Cristobal
+https://acp4.lorini.net:15042/stream
+
 0ae89ee6-6fcd-4e87-bdde-918462fc4961
 Radio Top Resistencia
 https://live-ar1.cdnrad.com/hls/radio-2075/live.m3u8
@@ -193,7 +197,3 @@ https://ls-hw.qtfm.cn/live/276.m3u8
 46ad3519-6939-4451-b7d5-ef0770fcd1db
 松原大众生活（HLS）
 https://ls-hw.qtfm.cn/live/5082/64k.m3u8
-
-b62df336-e1a5-4875-983a-8d3a9d158089
-Rádio Bonfim 104.9
-https://stream2.soundflux.eu/8438/stream

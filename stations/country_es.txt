@@ -130,6 +130,10 @@ https://eu1.lhdserver.es:9169/stream
 Inicio esRadio
 https://servercloudim3dia.im3dia.com:8001/esradioalbacete.mp3
 
+738d1c5b-877a-408c-aa31-5a1bbdef37f9
+Formula Fun Radio
+https://mediastreamm.com/8398/stream.mp3
+
 6da5ad20-70a1-4f49-84ed-0dfcc8dd6a9a
 Integración Radio
 https://eu1.lhdserver.es:9061/stream
@@ -193,7 +197,3 @@ https://relay.stream.enacast-cloud.com:40045/radiomontblanc128.mp3
 e7b750ca-7c66-4483-8cb6-0f2823a339d7
 Ràdio Montornès
 https://cast4.my-control-panel.com/proxy/rmonto/stream
-
-be81f73c-e305-49de-b9a7-8e3e96fbf920
-Lancelot Medios
-https://5c0956165db0b.streamlock.net/radio/lancelot.stream_aac/playlist.m3u8

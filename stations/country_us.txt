@@ -94,10 +94,6 @@ https://stream.rcs.revma.com/v3y9hdgxu7uvv
 KLZ The Source
 https://ais-sa8.cdnstream1.com/pohqowwp1ku/cnctuw4o2it?us_privacy=1NYN&dnt=1
 
-65a08ec9-d0d8-417d-b432-57f91ed66eef
-KHOI Community Radio
-https://stream.pacificaservice.org:9000/khoi
-
 c732ff84-c312-49d0-aa0c-d572ba0cb5b3
 WITY 980 AM
 https://das-edge12-live365-dal02.cdnstream.com/a20952_2
@@ -197,3 +193,7 @@ https://stream.zeno.fm/me84ns8r008uv
 64b07c2e-ba1b-47d2-96ee-2b12a52fdf17
 Amor FM
 https://stream.zeno.fm/0ixia3kotmfuv
+
+9ebc2700-32b4-4c79-972e-9e0a10016d90
+Radio Les Ouvriers De Jésus Christ
+https://studio.sitegenial.com/8010/stream

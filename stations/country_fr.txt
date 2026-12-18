@@ -86,6 +86,10 @@ https://streaming.nrjaudio.fm/ouagstw2dqao
 Radio A
 https://audio.playradio.pro/listen/radio_a/radioa320
 
+08363b68-c773-4ee3-9406-86a6279a6310
+Radio Alize
+https://radioalize.ice.infomaniak.ch/radioalize-128.mp3
+
 45fa4d03-0694-4d87-8267-17701f812087
 RMN la radio (Ploërmel)
 https://stream.rcs.revma.com/s5u8t6m1wepwv
@@ -193,7 +197,3 @@ https://streaming.nrjaudio.fm/oumrke8fnozc
 7ad1cf04-2b9a-4234-a0fa-0168dead3eaa
 Radio Brony
 https://radiobrony.live/mp3
-
-33f26156-c72b-421d-9846-2337cc3ab821
-Hotmix BBQ
-https://streaming.hotmixradio.com/hotmix-bbq-en-mp3?provider=radiobrowser
