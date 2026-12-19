@@ -58,13 +58,13 @@ http://www.radiofaaz.com:8000/radiofaaz
 Your Classical - Relax
 http://relax.stream.publicradio.org/relax.mp3
 
-961d9b63-0601-11e8-ae97-52543be04c81
-.977 Country
-http://playerservices.streamtheworld.com/pls/977_COUNTRY.pls
-
 b1201e74-2979-44d8-866e-02f74347a8d0
 Radio Armisa
 https://onair.armisa.it/listen/armisa/radio.mp3
+
+961d9b63-0601-11e8-ae97-52543be04c81
+.977 Country
+http://playerservices.streamtheworld.com/pls/977_COUNTRY.pls
 
 6a1440b2-e6f0-11e9-a96c-52543be04c81
 France Culture
@@ -94,13 +94,13 @@ https://dfm-dfmrusdance.hostingradio.ru/dfmrusdance96.aacp?0.9987259013359274
 Dance Wave Retro!
 https://dancewave.online/retrodance.mp3
 
-961787d1-0601-11e8-ae97-52543be04c81
-Frisky
-http://stream2.friskyradio.com/frisky_mp3_hi
-
 6ce8da92-859f-4f96-a5e4-503c1ddfbfbf
 Classic Vinyl HD Opus
 https://icecast.walmradio.com:8443/classic_opus
+
+961787d1-0601-11e8-ae97-52543be04c81
+Frisky
+http://stream2.friskyradio.com/frisky_mp3_hi
 
 961fa288-0601-11e8-ae97-52543be04c81
 Ambient Sleeping Pill
@@ -194,13 +194,13 @@ https://stream.zeno.fm/6n6ewddtad0uv
 Rai Radio 1
 http://icestreaming.rai.it/1.mp3
 
-9614aa8d-0601-11e8-ae97-52543be04c81
-Радио Маяк (Radio Mayak)
-http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps
-
 96274cbb-0601-11e8-ae97-52543be04c81
 Big R Radio - 80s Metal FM
 http://bigrradio.cdnstream1.com/5186_128
+
+9614aa8d-0601-11e8-ae97-52543be04c81
+Радио Маяк (Radio Mayak)
+http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps
 
 273c4a22-5a4a-11e8-b0ce-52543be04c81
 Fnf.Fm Hindi

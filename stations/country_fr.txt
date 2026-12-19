@@ -102,10 +102,6 @@ https://streaming.nrjaudio.fm/oudbue2h9r57
 NRJ Roanne
 https://streaming.nrjaudio.fm/ouhsujapu6pb
 
-793b68d7-cf09-4799-a99d-4a9a2cf46fb0
-Nostalgie Le Mans
-https://streaming.nrjaudio.fm/ouqu2nyoeo8p
-
 bc6e128c-fed1-4e71-8a4d-1968a20d3bdf
 Radio Arts-Mada
 https://listen.radioking.com/radio/218/stream/1202
@@ -197,3 +193,7 @@ https://streaming.nrjaudio.fm/oumrke8fnozc
 7ad1cf04-2b9a-4234-a0fa-0168dead3eaa
 Radio Brony
 https://radiobrony.live/mp3
+
+33f26156-c72b-421d-9846-2337cc3ab821
+Hotmix BBQ
+https://streaming.hotmixradio.com/hotmix-bbq-en-mp3?provider=radiobrowser

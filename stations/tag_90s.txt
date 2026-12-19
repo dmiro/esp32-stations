@@ -38,10 +38,6 @@ https://stream.avrackradio.com/high
 BigR - 80s and 90s Pop Mix
 https://bigrradio.cdnstream1.com/5183_48
 
-279be570-9978-47b4-80d1-d7426097f98c
-Red Planet Radio
-https://stream.laut.fm/red-planet-radio
-
 4e01e9be-8381-4347-9fe6-9dceca22a424
 107.9 LITEFM
 https://live.amperwave.net/manifest/townsquare-kxltfmaac-hlsc3.m3u8
@@ -61,6 +57,10 @@ https://radio.didaskitchen.com/stream.flac
 f5411fc2-be9f-44d7-b192-9b992efa697c
 Music FM – Just Music
 https://solid33.streamupsolutions.com/proxy/kxxuovvv/live
+
+320b2842-c0a5-4c0c-b1f9-b091f58f1064
+Rock 101 Online
+https://s3.radio.co/s2c1cebae5/listen?.mp3
 
 f47d5a02-f904-473c-997c-b88cd7bc3925
 Giant Radio
@@ -194,6 +194,6 @@ https://stream-mz.hellorayo.co.uk/net2bristol.mp3?direct=true&aw_0_1st.skey=1602
 Greatest Hits Radio (Bucks, Beds & Herts)
 https://stream-mz.hellorayo.co.uk/net2aylesbury.mp3?direct=true&aw_0_1st.skey=1602676850
 
-47745932-f77e-44e8-b184-14beee19496a
-Greatest Hits Radio (Cambridge)
-https://stream-mz.hellorayo.co.uk/net2cambridge.mp3?direct=true&aw_0_1st.skey=1602676850
+0518e32c-d808-4530-b7de-fe62c04d89f3
+Ultimix 90
+https://stream.ultimix.fr/listen/ultimix_90/stream

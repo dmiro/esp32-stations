@@ -146,10 +146,6 @@ b02af7b1-9948-4230-a750-2a905edd1567
 ALISE PLUS - КАЧАЕМ
 https://a1.asurahosting.com/listen/alise_plus_shake/radio.mp3
 
-279be570-9978-47b4-80d1-d7426097f98c
-Red Planet Radio
-https://stream.laut.fm/red-planet-radio
-
 102f6bb8-1415-49c1-98a1-a61969a29927
 GAMING - atomicradio
 https://listen.atomic.radio/gaming.m3u8
@@ -165,10 +161,6 @@ https://live.rhythm86.net:7106/stream
 4922f2f5-255e-4cab-a945-69f3b0c966f5
 Space Dance Station
 https://fpsnew1.listen2myradio.com:2199/listen.php?ip=82.145.63.6&port=4095&type=s1
-
-d07e291a-f9c5-42a6-8989-c34877b1f712
-Radio wierzchlas
-https://stream.radiowierzchlas.pl/live
 
 c55ef318-aebf-490f-845a-6b59568653a5
 Indy Dancers - DanceCast
@@ -194,6 +186,14 @@ b0fae953-da15-4501-9972-ae7fd0358cd0
 Radio Atomic Romania
 https://radio.sonicpanel.ro:9958/stream
 
-38a69520-fb61-49bf-874c-c348bd5ce256
-Radio Refrain
-https://radio.castpol.pl:8390/radio.mp3
+4e88b010-3869-44d2-95d8-15fa03428fc2
+ElectricFM - America's Real Dance!
+https://stream.electricfm.com/
+
+61b029ae-11d6-4fae-9724-11437dbf2368
+Aspasia P Music
+https://stream.laut.fm/aspasia-p-music
+
+7424d4b4-b19f-4e3d-96b6-53006125cd06
+Absolut Top ClubNight Mp3
+https://edge68.live-sm.absolutradio.de/absolut-clubnight/stream/mp3

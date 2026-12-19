@@ -70,10 +70,6 @@ e375473c-43ad-4d70-b8f5-3695837a4f6d
 CYBERGROKR AI RADIO
 https://cybergrokr-stream.cybergrokr.workers.dev/stream.mp3
 
-e2cc21db-c1f4-463c-8028-51f61587d474
-'80s Mixed
-https://a3.asurahosting.com/listen/80s_mixed/radio.mp3
-
 8ef066a5-0619-4aed-b129-8876a648b914
 KPAY Sports - 102.9 FM - Chico
 https://ice41.securenetsystems.net/KPAY
@@ -197,3 +193,7 @@ https://stream.zeno.fm/0ixia3kotmfuv
 9ebc2700-32b4-4c79-972e-9e0a10016d90
 Radio Les Ouvriers De Jésus Christ
 https://studio.sitegenial.com/8010/stream
+
+5d363a57-8962-4f32-9048-f29319f119ba
+King of Kings Radio
+https://streaming.live365.com/a74005
