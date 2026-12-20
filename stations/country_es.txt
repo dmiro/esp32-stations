@@ -1,199 +1,199 @@
-3e83be41-6ea1-422f-8d3b-75b7286b5de8
-EsRadio Extremadura
-https://radio.esradioextremadura.com/;stream.mp3
+882cdd67-b619-4ff6-8ecc-7a6f92a9ae6c
+Radio Redondela
+https://stream.visualtec.host:8000/redondela.mp3
 
-0dd2c05e-4fcc-401e-a208-1cccc5e2b904
-radio5 Castilla -La Mancha
-https://dispatcher.rndfnk.com/crtve/rne5/tol/mp3/high
+9ba0bf2c-6572-4c0a-b0c8-75525c5a2ae4
+Onda Cero Vigo
+https://atres-live.ondacero.es/live/delegaciones/oc/vigo/master.m3u8
 
-c1d1307e-e908-4a72-969e-acbd90441a67
-esRadio Málaga 98.5 FM
-https://azura.abcorp.es/listen/esradio_malaga/radio.mp3
+0cdcd06a-b1e1-4c98-ad1d-da446de681b0
+Xtra FM (North)
+https://hls1.eu.peppermindmedia.com/xtrafm/north/XtraFMNorth.m3u8
 
-f273687e-b8b6-4a9b-ab18-33a531dfe393
-radio5 Castilla y León
-https://dispatcher.rndfnk.com/crtve/rne5/vll/mp3/high
+3000ba3e-9f6f-4a96-9013-143d598554d0
+80s Radio
+https://stream-178.surfernetwork.com/441fkks8ya0uv?infpo-256mp3-ufre
 
-2ceef15f-4585-4baa-9741-4d43b8fa183a
-radio5 Ceuta
-https://dispatcher.rndfnk.com/crtve/rne5/ceu/mp3/high
+e894547d-b9bb-411f-926b-463c0f1261d5
+SER Ibiza
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_IBIZA.mp3
 
-89aef036-3a94-4ca9-94f4-77ab9ac907b6
-esRadio Soria 88.1 FM
-https://srv6021.dns-lcinternet.com:10256/stream
+f86e9a4b-71e4-43f5-8d3a-2b57f5162803
+Imagina Radio
+https://relay.stream.enacast-cloud.com:30286/imaginaradioHD.mp3
 
-3b3d17dd-7978-475b-8b5a-ad30a9147fb4
-radio5 Comunidad Valenciana
-https://dispatcher.rndfnk.com/crtve/rne5/vlc/mp3/high
+9b3327dc-fdfb-4247-88c4-cd7e609fda78
+Xtra FM (South)
+https://hls1.eu.peppermindmedia.com/xtrafm/south/XtraFMSouth.m3u8
 
-2c240fea-a667-4dbd-84d5-48cf776ffd68
-radio5 Extremadura
-https://dispatcher.rndfnk.com/crtve/rne5/cce/mp3/high
+cb2d8296-5d40-4419-96b8-4996aada9cde
+MDT Radio 2000
+https://mdtradio.emitironline.com/MDTradio2000
 
-156336e4-3979-40f9-8ec6-9637280e87cc
-Estacion Andorra FM-Stereo Teruel
-https://topradio.one/proxy/andorra/stream
+4b932e35-2eaf-4cf0-8cf9-f15ea0be4c62
+SER Irun
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_IRUN.mp3
 
-041aa0ef-3ab2-4727-a2a0-a15674c7497f
-radio5 Islas Baleares
-https://dispatcher.rndfnk.com/crtve/rne5/pmi/mp3/high
+c3a72fa2-e046-4a02-850e-ea739d5d5f7d
+Radio Compañia
+https://sonic.mediatelekom.net/8276/stream
 
-41e58f4b-edc5-444b-85b2-c09a1bc3daa3
-radio5 La Rioja
-https://dispatcher.rndfnk.com/crtve/rne5/rio/mp3/high
+96448ef7-0601-11e8-ae97-52543be04c81
+Exito Radio
+http://5.135.183.124:9252/stream
 
-2f716b6b-dd9d-43a1-8eaa-27b0ddbf63d1
-radio5 Melilla
-https://rnelivestream.rtve.es/rne5/mel/master.m3u8
+e77d2145-86c0-4dc2-99ca-dad48ee3bb0e
+MDT Radio 80s
+https://mdtradio.emitironline.com/MDTradio80
 
-ad90669f-b87a-4457-855e-a81775d5d926
-radio5 Murcia
-https://dispatcher.rndfnk.com/crtve/rne5/mur/mp3/high
+0c44b501-0263-49a9-8e69-53a8407dd31a
+SER La Janda
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_LA_JANDA.mp3
 
-e6b9cb43-d82d-4cdb-a711-db9aa1c979f8
-radio5 Navarra
-https://dispatcher.rndfnk.com/crtve/rne5/nav/mp3/high
+0b0e07d4-5401-44c5-ac51-a530b7cb6ea6
+Chanquete FM 102.5
+http://185.23.192.118:8014/;
 
-d1764857-316b-40d7-a4f1-39dbd744175a
-Radio Festa
-https://server8.emitironline.com:18743/
+e7cbff08-77d2-4705-af4e-3ebdcb3c65e1
+PlayFM
+http://radioplaneta.emitironline.com:8000/
 
-61d6bba1-8cd4-446c-a62d-b648452586d5
-Fabulosa FM 94.1
-https://sonic2.sistemahost.es:8010/stream
+b11e885d-e303-44ae-9db6-5ed3d6ec2947
+Radio Malva 104.9FM
+http://radiomalva.ddns.net:8000/rmbc.ogg
 
-41f7e13f-9a02-4e7e-850e-6de159e9df03
-FM Bierzo 107.3
-https://streaming12.elitecomunicacion.es/proxy/bierzofm/stream
+dd264a2a-936f-4a6f-84f0-dcea8bcc139b
+La Indie
+https://stream.emisorasmusicales.net/listen/la_indie/laindie.mp3
 
-d0d0c3b9-2448-4864-a25b-ea764a2809af
-Radiogolex
-https://streaming12.elitecomunicacion.es:8218/stream
+b173db3b-9d59-476d-b19e-6c3c9978141f
+Xerez DFC Radio
+https://streaming2.elitecomunicacion.es:8618/stream
 
-d5ddf3f0-ab7a-4f31-ae8d-1338c2943ab4
-Formentera Ràdio
-https://relay.stream.enacast-cloud.com:30400/formenteraradioHD.mp3
+91d0ec84-51e6-46a2-9f99-b6ce2626a2da
+MDT Radio 90s
+https://mdtradio.emitironline.com/MDTradio90
 
-7a062faf-f9b5-48e2-8a9e-e20ac79a73a6
-Radiolé Almería
-https://streaming.indalteco.net/proxy/radiole?mp=/radiole.mp3
+a789231b-9ab6-44ec-b45f-1c00d2bbd497
+SER La Palma
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_LA_PALMA.mp3
 
-83a04a8a-b41e-4d8f-987a-cd872dca281b
-Frecuencia Murcia Económica
-https://eu1.lhdserver.es:9153/stream
+b81484f2-72ab-11e9-af37-52543be04c81
+EITB Irratia
+http://mp3-eitb.stream.flumotion.com/eitb/eitbmusika.mp3
 
-8c69e982-26ff-439d-8821-f52b4f630d3a
-Radiolé Costa de la Luz
-https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOLE_ASO_COSTA_LUZ.mp3
+09e78cd8-255a-4b7e-a55d-f95e0d7051db
+Radio Maktub NJ
+http://str1.mediatelekom.net:8077/live
 
-0336896f-314d-45ea-bda3-9af408dde304
-RAP107
-https://relay.stream.enacast-cloud.com:40048/rapradio128.mp3
+37e31012-ccaa-11e9-8502-52543be04c81
+Radio Despi
+https://streaming12.elitecomunicacion.es:8228/stream?type=.mp3
 
-491a1bf0-b9e5-4694-8333-4e584b56720c
-Granada Fm Radio
-https://streaming2.elitecomunicacion.es:8028/stream
+e1e2d67c-2430-461c-9206-7d095d952412
+esRadio Castilla y León
+https://libertaddigital-radio-live4.flumotion.com/libertaddigital/ld-live4-med.aac
 
-e8a8073c-250c-417a-89ec-ff3f8a0cb209
-RCE 106.9 FM
-https://c688s1.kapitalproductions.net/listen/rce/radio.mp3
+51de6033-5738-4866-aac5-cf6ab79aeac8
+Elite Fm
+http://stream.zeno.fm/atsvz45arm0uv
 
-10693096-cbef-4960-8ad9-870514c94448
-GRUPO LIKE COMUNICACIONES
-https://broadcast.radioponiente.org:8066/;.mp3
+556523a9-0b09-4d9d-9b54-d16d17293301
+Elite fm new
+http://stream.zeno.fm/atsvz45arm0uv.m3u
 
-0e710132-0908-4f54-86de-51c85497d39e
-Rdio Sant Pere i Sant Pau 101.0 FM
-http://212.83.151.18:36686/;stream/1?1552499879263.mp3
+962e0e57-0601-11e8-ae97-52543be04c81
+MegaStarFM
+http://megastar.cope.stream.flumotion.com/cope/megastar.mp3.m3u
 
-4132cd33-abea-437f-bb0f-83f3b6e7b118
-GUM FM
-https://hello.citrus3.com:8706/stream
+d759327f-56db-41a9-acbf-d19d24db07e4
+MDT Radio Pop Stars
+https://mdtradio.emitironline.com/PopStarsFm
 
-ccf66642-1b69-4d1c-9e33-3534a6bfb8fb
-Habla Radio
-https://s33.myradiostream.com/15294/;stream.mp3
+77759df8-388c-4af9-a865-3c5bbe3a10b9
+SER La Vall d'Uixó
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_VALLDUIXO.mp3
 
-5c1aece1-37a5-4eea-9baf-23703044db48
-REC Radio
-https://server9.emitironline.com:19488/stream
+d04c5afd-1cb7-4ca5-aac7-877e058f4bfc
+HKM Radio
+https://stream.zenolive.com/rhf9cqkz3yzuv.aac
 
-e16d4add-2cbf-4c2b-bece-793c023ab905
-Hit Radio FM Huesca 107.1
-https://s37.derstream.net/hit_pirineos.mp3
+8e901364-493e-4693-9620-3eb41d7860a1
+Radio Valencia
+https://listen.radiovalencia.fm/live
 
-87a5995d-53ca-406a-845c-811d9af49708
-Cope Yecla
-https://eu1.lhdserver.es:9169/stream
+963c9e2a-0601-11e8-ae97-52543be04c81
+Tarragona Ràdio
+https://enacast.com/tarragonaradio/streams/SD
 
-86fb1249-8092-4248-9d12-dfe651192c81
-Inicio esRadio
-https://servercloudim3dia.im3dia.com:8001/esradioalbacete.mp3
+0751ad84-51d7-4999-abec-9935e9cd49db
+Radio ConnectFm
+https://live.radioconnect.ro/8052/stream
 
-738d1c5b-877a-408c-aa31-5a1bbdef37f9
-Formula Fun Radio
-https://mediastreamm.com/8398/stream.mp3
+5b4a2408-2c90-4ce4-9265-926c6b79263a
+MetrofmFerrol
+https://metrofm01.arsenet.com/stream
 
-6da5ad20-70a1-4f49-84ed-0dfcc8dd6a9a
-Integración Radio
-https://eu1.lhdserver.es:9061/stream
+4549da35-1830-4161-b11d-20ad3a6d9d4d
+SER Lanzarote
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_LANZAROTE.mp3
 
-06958df6-d217-4005-bc4f-3a51ab752132
-RTV Miajadas
-https://srv7031.dns-lcinternet.com/8044/stream
+b89a6141-a713-4c24-affb-a71e7f9cfb5b
+BeachGrooves Radio
+http://stream.beachgrooves.com:8000/stream
 
-6c1e6e15-81d0-4e79-a07c-5e44833db3f2
-kick!fm
-https://icecast.kickfm.eu/mp3-high
+963d4df6-0601-11e8-ae97-52543be04c81
+Cugat Ràdio
+http://directe.cugat.cat/directeHQ.mp3
 
-9bd68379-f036-4c1c-8cba-9dd61b49f33c
-Ràdio Caldes
-https://relay.stream.enacast-cloud.com:40062/radiocaldes128.mp3
+d556c34b-95fb-4592-975d-8702f2fd1462
+Metropólitan Radio
+https://sonic.mediatelekom.net/8012/stream
 
-30217d7e-3dcc-40ca-863f-0ff654eb1e04
-Radio SanSongs(Sansons).
-http://icy.aweradio.app/radiosansongssa/music
+58d9a46d-e3d4-47a3-9011-0aff3806a3cf
+SER Levante
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_LEVANTE.mp3
 
-bd4497ad-f65a-4ccc-a0d2-175b74124453
-Ràdio Calp 106.8 FM
-https://stream.emisorasmusicales.net/listen/radio-calp/radio-calp.mp3
+9628e3c0-0601-11e8-ae97-52543be04c81
+Cadena Ser Mallorca
+http://provisioning.streamtheworld.com/pls/SER_MALLORCA.pls
 
-caf214fb-ef3d-4692-9f4a-4f86e3ae3040
-Ràdio Cubelles
-https://streaming.enacast.com/cubelles128.mp3
+963d8505-0601-11e8-ae97-52543be04c81
+Ràdio Capital
+http://streaming.martiproduccions.com:8000/capitalhd
 
-4ca266b6-2e71-474d-8e2b-3695677b717b
-La Mega FM Asturias
-https://broadcast.radioponiente.org:8032/;.mp3
+6133410a-90d5-4b66-9923-7a18b5e53389
+RADIO ZAFIRO
+https://stream.zeno.fm/k5hwh3uuanxtv
 
-23c5c24e-d0e4-45cd-aa62-628c38c03de5
-Ràdio Cunit
-https://streaming.enacast.com/radiocunitHD.mp3
+4cb5a683-6208-455c-9197-227b56c91e2d
+Formula Hit Galicia
+https://s18.myradiostream.com/:8074/stream/1/
 
-e246a6b2-9a4b-45d6-ac9e-fa46d0b14e6f
-La Mega FM Costa Tropical
-https://streaming12.elitecomunicacion.es:8638/stream
+49b0fc20-1781-4f88-b623-7afbfbab14bc
+IdòFM
+https://ido.omedia.cat/listen/idofm/idofm.mp3
 
-5ccf931d-5168-4e1d-b144-4640a3abc21b
-Ràdio Granollers
-https://relay.stream.enacast-cloud.com:30324/radiogranollersHD.mp3
+498349e9-dae8-440c-9acb-7045fc687da0
+Perfect Kizomba
+https://stream.radiojar.com/2fhqye2ez2hvv
 
-f1c476c5-e3a6-4f6a-ba11-6dacf10ab13c
-La Mueve Radio
-https://sunaer-stream.com:7113/LA_MUEVE_CADENA_HD
+4f2553a3-962f-4e83-955d-1e2495032de9
+MuyBuena
+https://stream.emisorasmusicales.net/radio/8010/muybuena.mp3
 
-410d5732-0a9b-4ea9-825a-097fd22f4720
-Ràdio Igualada
-https://srv7031.dns-lcinternet.com/8024/stream
+29ebce7f-76e9-47cd-9d3c-f9cbade1f039
+SER Linares
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_LINARES.mp3
 
-4d10ae6a-5dd9-4452-9c6b-5a6934f58c46
-Onda Cero Tierras de Medina
-http://server6.20comunicacion.com:8100/?utm_source=chatgpt.com
+89feab45-c8db-47c2-93e2-394e09526673
+Cadena Mix FM
+https://ns6.emisionlocal.com/proxy/radiomix?mp=/stream
 
-751b0893-1aea-4e4e-afe6-66148b7a1065
-Ràdio Montblanc
-https://relay.stream.enacast-cloud.com:40045/radiomontblanc128.mp3
+26f01c0d-3390-424e-8ceb-a689a45f1f8d
+Talk Radio Europe
+https://playerservices.streamtheworld.com/api/livestream-redirect/TALK_RADIO_EUROPE.mp3?DIST=TuneIn
 
-e7b750ca-7c66-4483-8cb6-0f2823a339d7
-Ràdio Montornès
-https://cast4.my-control-panel.com/proxy/rmonto/stream
+ffc8f3c2-327c-4772-803c-0f7ab3bdc6ca
+Radio Marca Coruña
+https://27873.live.streamtheworld.com/RADIOMARCA_CORUNA.mp3?dist=radiomarcaweb

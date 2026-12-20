@@ -94,6 +94,10 @@ https://media-ssl.musicradio.com/SmoothNorthWalesMP3
 KPAY Sports - 102.9 FM - Chico
 https://ice41.securenetsystems.net/KPAY
 
+a857b4d8-668e-44dd-b288-c6d98d939440
+Ibiza PlayAbout Radio
+https://streams.radio.co/s489162ca0/listen
+
 ea59a5b2-01fe-4ea8-9a45-de4ee5a52f21
 Filadelfia Stereo Deland
 https://play8.tikast.com/proxy/filadelfiaestereo?mp=%2Fstream
@@ -177,10 +181,6 @@ https://streaming.live365.com/a71055
 66822f47-60d0-46ec-addc-4742f129f379
 Smooth North West
 https://media-ssl.musicradio.com/SmoothNorthWestMP3
-
-d8ef084b-2fc7-4abc-808e-77eac44c119d
-PopJoulu (Jouluradio)
-https://aud-stream-jouluradio05.nm-elemental.nelonenmedia.fi/master.m3u8
 
 c4b3ad37-050a-45d8-a794-0085dbba5a49
 Chérie FM Noyon
