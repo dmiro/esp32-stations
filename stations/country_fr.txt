@@ -1,199 +1,199 @@
-d438233f-c86a-483b-b0c7-5cd9164f7027
-Promodiles Radio
-https://radio2.pro-fhi.net:19065/stream.mp3
+e6fe915e-db25-11e9-a8ba-52543be04c81
+Allzic Jazz Lounge
+http://allzic03.ice.infomaniak.ch/allzic03.mp3
 
-7fde4b2c-1e67-44b2-88c8-d582aa00bc6a
-Prysm Radio 1
-https://stream.rcs.revma.com/p9qyxmfucrruv
+383f938c-b127-494d-aa8b-d2d861b6bb6a
+Rupteur FM
+https://rupteur-fm.pages.dev/flux.mp3
 
-c4b3ad37-050a-45d8-a794-0085dbba5a49
-Chérie FM Noyon
-https://streaming.nrjaudio.fm/ou3i48uizv6i
+88c42d8f-b008-41fc-b5ad-548f3aea95a2
+Kizrock Rock
+https://go.2stream.net/kizrock
 
-9dd27c3f-7cdf-47a7-9e12-4bdee7bc3819
-NRJ Reims
-https://streaming.nrjaudio.fm/ouvf45oarp52
+4d717d77-35bf-4d25-8cd0-32e3288ee0d0
+Chante France 70's
+https://chantefrance70s.ice.infomaniak.ch/chantefrance70s-128.mp3
 
-991e3705-318d-4b34-a9a7-960722bc85a6
-Nostalgie Grenoble
-https://streaming.nrjaudio.fm/oumr4h8fnozc
+cddd4b29-e0cf-455a-acc6-579967cb7cd1
+Active radio 100.6 FM
+http://manager.streaming-ingenierie.fr:8028/
 
-d1dc3c47-c83a-464a-b7cb-f5112c4221b1
-Pure ElectroRadio
-https://str0.creacast.com/purelectro
+961773f4-0601-11e8-ae97-52543be04c81
+Generations Rap U.S
+http://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.aac
 
-b44712fc-b501-45d8-94bd-0fcf0d6a57e4
-Chérie FM Poitiers
-https://streaming.nrjaudio.fm/ou8vhogk7oiu
+0bbf8dd9-2837-499f-b1a2-b5caf95d2792
+Fip Bordeaux
+http://icecast.radiofrance.fr/fipbordeaux-midfi.mp3?ID=76zqey582k
 
-320adf42-dbe5-4a85-90c1-9e5c5b3a7d39
-R40
-https://ecmanager5.pro-fhi.net:2410/stream
+0b198130-9669-4816-8ffc-41dc72db77a8
+La Pop’ulaire FLAC
+http://hyperion.lapopulai.re:8000/radio.flac
 
-029df728-6f5f-4b20-b12f-8bd7fdc396fe
-RMN la radio (Baud/Locminé)
-https://stream.rcs.revma.com/eukewum1wepwv
+664a381a-d8ea-4774-b254-687267da6ea1
+NRJ Nouveautés
+https://streaming.nrjaudio.fm/ou7x5rf3s5gi
 
-9a7c0d5b-120d-4388-977e-4b79f5e5f065
-NRJ Remiremont
-https://streaming.nrjaudio.fm/oujy7mnxeb5p
+03718e2e-77f5-4bb6-ad58-f207e325b818
+Radio BouiBoui
+https://radio.independancebouiboui.fr/listen/radio_boui_boui/radio.mp3?refresh=1792332999483
 
-1ee65743-a81b-4d3b-889a-669123febfbf
-Radio 6 FM 100.4
-https://radio6-calais.ice.infomaniak.ch/radio6-calais-128.mp3
+234e4629-6ae1-4fd4-a676-a3c173613bb5
+Demoiselle FM
+https://stream.demoisellefm.com/rochefort-192.mp3
 
-2f54d58a-f2c2-4215-867c-8979b278fa81
-RMN la radio (Carhaix)
-https://stream.rcs.revma.com/zn0a5zm1wepwv
+e77a483e-6954-11ea-b1cf-52543be04c81
+Radio salut c'est cool
+http://www.salutcestcool.com/radio/playlist.m3u
 
-3c4e7505-a484-4148-8fcc-42142b928bc1
-Nostalgie La Rochelle
-https://streaming.nrjaudio.fm/ouhsk9apu6pb
+7e27dacb-0faf-4213-a633-71e39c3bf395
+Jazz Radio Jazz Fusion
+https://jazz-radio-fusion.ice.infomaniak.ch/jazz-radio-fusion.mp3
 
-1e9023c3-9e88-4be3-acdb-e8dfa87c33c8
-Radio 70
-https://manager.conceptradio.fr:1755/stream
+70f16fcd-ef05-410e-816c-10dd0319e83b
+ABC-Loungr
+http://streaming.radionomy.com/ABC-Lounge
 
-015e3de5-af3d-4939-bea4-20c2bc5ef64a
-RMN la radio (Concarneau)
-https://stream.rcs.revma.com/8pnkv3m1wepwv
+9612ece9-0601-11e8-ae97-52543be04c81
+Forum
+http://start-forum.ice.infomaniak.ch/start-forum-high.mp3
 
-caf476fb-2cc4-4e1f-83fa-06e844762411
-DZFISHRADIO
-https://radio.dzfishradio.com/listen/dzfishradio/radio.mp3
+9612ef7e-0601-11e8-ae97-52543be04c81
+Radio Bonheur
+http://radiobonheur.ice.infomaniak.ch/radiobonheur-128-1.mp3
 
-88e37e83-18e5-4c19-b839-83385898e58d
-Chérie FM Quimper
-https://streaming.nrjaudio.fm/ouamerw2dqao
+00478c80-05d8-4b22-880e-d1dc22719e65
+NRJ Nouveautés du Moment
+https://streaming.nrjaudio.fm/ou4m55htd2ko
 
-b3bed28f-306f-4eed-985b-ea79c14a0b12
-Faustine Radio
-http://boup.faustine.eu:7777/radio.mp3
+749f7df2-82c0-49e2-81b4-d38d8ad2f705
+rvm
+http://stream.rcs.revma.com/pz66me32fchvv
 
-f80d6a8f-9ada-4610-bc19-c94e4c728d6d
-RMN la radio (Gourin)
-https://stream.rcs.revma.com/728qdsm1wepwv
+e956e584-4cca-4e05-90bc-189725756ac8
+Diva FM
+https://stream.vestaradio.com/DivaFm
 
-f4f111dc-ef78-48e9-a605-650c1c56a76a
-Chérie FM Périgueux
-https://streaming.nrjaudio.fm/oupntjbgddr9
+4cded4cf-15d1-479f-8819-668d56b4b025
+COTE SUD FM
+https://sd-151888.dedibox.fr/proxy/cotesud/csfm
 
-43f5b94e-12fa-4b30-934c-c9e1097dbfd9
-Nostalgie Laval
-https://streaming.nrjaudio.fm/ouagstw2dqao
+70f341d9-6b5b-41ec-8b1c-df2039f61ac1
+Jazzradio.fr Jazz Manouche
+https://jazz-wr02.ice.infomaniak.ch/jazz-wr02-128.mp3
 
-681e50f4-cd4f-4c97-9ec3-451ad1117682
-Radio A
-https://audio.playradio.pro/listen/radio_a/radioa320
+96134356-0601-11e8-ae97-52543be04c81
+Generations Rap FR
+http://generationfm-rap.ice.infomaniak.ch/generationfm-rap-high.mp3
 
-08363b68-c773-4ee3-9406-86a6279a6310
-Radio Alize
-https://radioalize.ice.infomaniak.ch/radioalize-128.mp3
+961319d4-0601-11e8-ae97-52543be04c81
+France Bleu Roussillon
+http://direct.francebleu.fr/live/fbroussillon-midfi.mp3
 
-45fa4d03-0694-4d87-8267-17701f812087
-RMN la radio (Ploërmel)
-https://stream.rcs.revma.com/s5u8t6m1wepwv
+41db1f02-7898-4c9e-8ef2-0e73ae308662
+NRJ Extra Vadance France
+https://streaming.nrjaudio.fm/ousrnpm4z85f?origine=fluxradios&aw_0_1st.station=NRJ-Extravadance
 
-9b7d6400-748e-4bff-a158-51b50b46564e
-Chérie FM Péronne
-https://streaming.nrjaudio.fm/oudbue2h9r57
+fa16ab16-5df3-4205-a4ca-1eb3fc84cb74
+NRJ Nouveautés Françaises
+https://streaming.nrjaudio.fm/ou76qmf3s5gi
 
-923405d9-1705-47b5-bf70-830c54a5f507
-NRJ Roanne
-https://streaming.nrjaudio.fm/ouhsujapu6pb
+85dc69ab-e431-4e33-8cd1-b93a66b0d81b
+DRAGOSTE
+http://37.59.37.23:8000/;stream.mp3
 
-bc6e128c-fed1-4e71-8a4d-1968a20d3bdf
-Radio Arts-Mada
-https://listen.radioking.com/radio/218/stream/1202
+4f01bc75-fc5d-4a82-bb20-264278d389bd
+Diversité FM
+https://diversitefm2.ice.infomaniak.ch/diversitefm2-192.mp3
 
-82b0c6b5-2075-47c9-b576-b55a718fa45f
-Chérie FM Roanne
-https://streaming.nrjaudio.fm/ouotm27nfibk
+ba1f8ea6-171a-4a00-85b6-2548285256d3
+VIRGIN FRANCE  ROCK FR
+http://vir-wr02.ice.infomaniak.ch/vir-wr02.mp3
 
-78690261-2d2d-4258-b05a-932f354351e9
-Replay Hits
-https://icey2replayhits.weizkule.xyz/replayhits
+4fac0b5b-799e-11ea-8a3b-52543be04c81
+Radio Nova La Nuit
+http://nova-ln.ice.infomaniak.ch/nova-ln-128.mp3
 
-138bec5a-cff9-4f6d-8b67-917db3d34f38
-Radio B FM
-https://live.aurafm.org/RadioB
+53d9ba48-ff38-45f7-9cb8-4838c9de2fd4
+France Musique
+https://stream.radiofrance.fr/francemusique/francemusique.m3u8
 
-9371dbae-2a30-4c3a-9e0e-09022320ad33
-RMN la radio (Pontivy)
-https://stream.rcs.revma.com/wd2038m1wepwv
+96131ce4-0601-11e8-ae97-52543be04c81
+France Bleu Touraine
+http://direct.francebleu.fr/live/fbtouraine-midfi.mp3
 
-75039457-b2f7-4ca8-b328-89f2db2017ed
-NRJ Rouen
-https://streaming.nrjaudio.fm/ou62mhxp336f
+d83ce439-2e19-11ea-aa0c-52543be04c81
+Fréquence 3 Xmas
+http://ice.stream.frequence3.net/xmas-128.mp3
 
-276171ac-7cba-4c13-bed1-2f2c41c8b396
-Radio B.L.C
-https://listen.radioking.com/radio/342442/stream/391045
+49f0b2d7-deb7-40bb-a3c5-8140d7e4ce53
+Veronica 60's & 70's
+https://eu1.fastcast4u.com/proxy/veronica?mp=/1
 
-2485967d-1e6e-4b54-bb3e-be87de742e4d
-Hits 1 Latina
-https://stream.latina.hits1radio.com/
+7067cc2a-e46a-46a6-b180-20408e4f2bbd
+Heroes style
+https://play.radioking.io/heroes-style
 
-bead0f35-c5b6-456c-b2c6-aa5d5fb09f1c
-RMN la radio (Rostrenen)
-https://stream.rcs.revma.com/yesdman1wepwv
+6aed5044-30dd-443c-81af-8c827d508d97
+NRJ Happy Hits
+https://streaming.nrjaudio.fm/ousgsfm4z85f
 
-e49eb87b-ffa2-4666-87ef-1333552bf519
-Hits 1 Electro Chillout
-https://hits1chillout-audiomediaradio.radioca.st/chillout
+5f8f58e7-fe69-4779-8bb7-97355a6e9e30
+DJMIXRADIO
+https://radio4.pro-fhi.net/live/DJMIXRADIO
 
-c094048f-7ae5-418a-9180-ada89bf10243
-Chérie FM Rouen
-https://streaming.nrjaudio.fm/ou2jf5pw5hs7
+71e5f2b6-5db6-48dc-9854-6133e07c0a1e
+Crooner Radio Barbra Streisand
+http://croonerradio_barbrastreisand.ice.infomaniak.ch/croonerradio-barbrastreisand-midfi.mp3
 
-7de29be9-8d74-4520-9e0d-a7d809e0d9d7
-NRJ Saint-Brieuc
-https://streaming.nrjaudio.fm/our79kvukkaq
+80405cc1-ce77-482a-bf81-6ef1f7e4476d
+radio libertaire
+http://media.radio-libertaire.org:8080/radiolib.mp3
 
-8d775289-084d-480e-9175-fe347e162825
-Radio BeeJazzy
-https://puma.streemlion.com:5525/stream
+f54c5979-1408-4a8d-8eae-dc1082fbad7e
+Journal Des Femmes Radio
+https://play.radioking.io/jdf-radio
 
-aca9ef09-9449-4838-a157-148c6115deed
-NRJ Boost Matinal
-https://streaming.nrjaudio.fm/ouv6ipoarp52
+f296532b-9569-4218-b849-37431c2eeb2e
+NRJ Nouveautés Rap Français
+https://streaming.nrjaudio.fm/ouvfg4oarp52
 
-e6644875-37f6-459d-a340-fa2b2249afc4
-Nostalgie Mâcon
-https://streaming.nrjaudio.fm/oudb7d2h9r57
+2c1f87b2-525d-4e30-8279-7889f5d4a94a
+LA GRANDE MUSIQUE 100% Piano
+https://stream.rcs.revma.com/1qbk39fsyp3vv
 
-742f9369-e06c-4df5-affd-93ab5799cd94
-Radio Bellevue Web
-https://radio-bellevue.ice.infomaniak.ch/radio-bellevue.mp3?hash=1500400316435
+43323e71-a0fa-4e0d-ab87-e1b8912004bd
+EAGLE COUNTRY RADIO
+https://eaglecountryradio.ice.infomaniak.ch/eaglecountryradio.mp3
 
-5ac7da80-cfef-4a83-a69c-bf614f8f3b0d
-Chérie FM Sablé-sur-Sarthe
-https://streaming.nrjaudio.fm/ouucja5n3nje
+b78399af-f6b5-462c-9fae-5742062904bb
+Sanef 107.7 - Île-de-France
+http://sanef.ice.infomaniak.ch/sanef1077-idf.mp3
 
-087991be-9b85-4e1e-b249-dbb7e2c587f8
-NRJ Saint-Etienne
-https://streaming.nrjaudio.fm/oubqooj25zuw
+0f1b6f6b-16c8-4821-b971-24d7743236b4
+Yellow Radio
+https://yellowradio.ice.infomaniak.ch/yellowradio.mp3
 
-8f6861e6-4ced-45d8-a532-ede3d1e89405
-Radio Bonne Humeur
-https://s36.myradiostream.com:9147/listen.mp3
+9f34a575-30a9-4609-978f-72e21bd15919
+AllZic Radio Gothique
+http://allzic27.ice.infomaniak.ch/allzic27.mp3
 
-37a89ccb-de41-43ca-8fb8-015b044da8e8
-NRJ C'est Marseille Bébé
-https://streaming.nrjaudio.fm/oupqwvbgddr9
+9614a279-0601-11e8-ae97-52543be04c81
+Radio Scoop Bourg
+http://radioscoopbourg-en-bresse.ice.infomaniak.ch/radioscoop-bourg-128.mp3
 
-3865ec61-0ae8-416a-a812-234231cbc8c2
-Radio Bresse
-https://stream3.vestaradio.com/RadioBresse
+aca299dd-d28d-43e4-a731-beed1a532fec
+Hotmix meal
+https://streaming.hotmixradio.com/hotmix-metal-en-mp3
 
-4de1cca3-dca6-4d02-941f-527228043fd7
-NRJ Saint-Nazaire
-https://streaming.nrjaudio.fm/oumrke8fnozc
+9613fce2-0601-11e8-ae97-52543be04c81
+M Radio 100% Céline Dion
+http://mfmwr-023.ice.infomaniak.ch/mfmwr-023.mp3
 
-7ad1cf04-2b9a-4234-a0fa-0168dead3eaa
-Radio Brony
-https://radiobrony.live/mp3
+dfdadf43-07e3-4209-a4c5-d77d0d0a31c9
+Radio Zig Zag - Pays de Romans
+https://zig.syndicastream.fr:8443/stream
 
-33f26156-c72b-421d-9846-2337cc3ab821
-Hotmix BBQ
-https://streaming.hotmixradio.com/hotmix-bbq-en-mp3?provider=radiobrowser
+a7182bf3-7cf4-4986-a475-91b6bc497f73
+Radio CORSAIRE
+https://manager8.streamradio.fr/corsaire320

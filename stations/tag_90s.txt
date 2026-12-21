@@ -106,10 +106,6 @@ http://onair15.xdevel.com:9250/;stream.mp3
 FlashBack Radio Lebanon
 https://stream.zeno.fm/p84ztwx4ynhvv
 
-3a732f11-95fc-401c-bbb4-63e791652da1
-DrGnu - Gothic
-http://streams.radiobob.de/gothic/mp3-192/mediaplayer
-
 9615a41f-0601-11e8-ae97-52543be04c81
 RauteMusik Goldies
 http://goldies-high.rautemusik.fm/
@@ -149,10 +145,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/GEORGEFM_CC_S0
 957004db-38bc-4424-aff1-372e526e2fff
 Antenne Mainz 
 https://stream.antenne-mainz.de/antennemainz-live/mp3-192?ref=radio-browser
-
-74753dec-d95a-41ce-8c92-f1f16477c8c2
-HOT Impuls
-https://stream.sepia.sk:8000/hot128.mp3
 
 7b016d2c-f1e4-456d-8925-f3730ea5fe7b
 AvRack Radio :: Mixed Music
@@ -197,3 +189,11 @@ https://stream-mz.hellorayo.co.uk/westsound.mp3?direct=true&aw_0_1st.skey=160267
 c606eb70-801c-420a-aa4e-ccaccd2505a1
 rock and pop 89.7 FM
 https://streamlky.alsolnet.com/rockandpop_128k
+
+f7bf8aec-1b08-4bf1-bb29-a84e750cca67
+MAX.RETRO
+https://maxretro.stream.laut.fm/maxretro
+
+b721d3fd-d4ea-4598-8256-0e59c242df33
+Radio G-FM Nederland
+https://stream.radiogfm.nl:8200/high.aac

@@ -22,6 +22,10 @@ https://ls-hw.qtfm.cn/live/15318429/64k.m3u8?format=aac
 Rádio Torre de Moncorvo 95.9
 https://centova.radio.com.pt/proxy/534?mp=/stream
 
+981f7aa5-31f4-4b98-baf3-0febed8a8c20
+Rádio Simplício Mendes Gospel
+https://radiosnet.site/stream/radiosimpliciomendesgospel
+
 5a6508e5-10d9-452e-8006-e608cc5c81ba
 Pa ti Pati cumbia
 https://stream.zeno.fm/7cm28ptuhxhvv
@@ -130,6 +134,10 @@ de6a226b-e59f-4c0f-91b1-5a0edbc3f8ea
 Rádio Voz da Raia 87.7
 https://centova.radio.com.pt/proxy/557?mp=/stream
 
+fa6ae67f-5cc3-4305-8b77-f324aa6f66ee
+Rádio SJ Gospel
+https://radiosnet.site/stream/radiosjgospel
+
 05256b33-9938-49fd-8f31-01a10317e7e4
 Romántica 101.9 Tepic
 https://stream.zeno.fm/wfz2auypu98uv
@@ -189,11 +197,3 @@ https://streamconex.com:8038/stream
 aebecdf8-0893-4505-9dcf-37e9867ffa4a
 Reflexão Gospel
 https://radiosnet.site/stream/radioreflexaogospel
-
-b397caa7-810a-4b5b-bafc-0509dd79575d
-P5 Hits
-https://ec5.yesstreaming.net:1155/stream
-
-9b915f38-a612-467f-9572-5057cdf1ea87
-Abdallah FM
-https://server3.webradios.com.br:19338/9338

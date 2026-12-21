@@ -178,10 +178,6 @@ https://carol.epichosts.co.uk/proxy/ndrade/stream
 Awesome 80s
 https://streaming.live365.com/a71055
 
-66822f47-60d0-46ec-addc-4742f129f379
-Smooth North West
-https://media-ssl.musicradio.com/SmoothNorthWestMP3
-
 c4b3ad37-050a-45d8-a794-0085dbba5a49
 Chérie FM Noyon
 https://streaming.nrjaudio.fm/ou3i48uizv6i
@@ -197,3 +193,7 @@ https://streaming.nrjaudio.fm/oumr4h8fnozc
 569ce1ba-8304-49b3-9842-18332d36780f
 Cave FM Southland
 https://stream.velocitynet.co.nz:8000/stream
+
+0ae89ee6-6fcd-4e87-bdde-918462fc4961
+Radio Top Resistencia
+https://live-ar1.cdnrad.com/hls/radio-2075/live.m3u8

@@ -90,10 +90,6 @@ http://str1.mediatelekom.net:8077/live
 Radio Despi
 https://streaming12.elitecomunicacion.es:8228/stream?type=.mp3
 
-e1e2d67c-2430-461c-9206-7d095d952412
-esRadio Castilla y León
-https://libertaddigital-radio-live4.flumotion.com/libertaddigital/ld-live4-med.aac
-
 51de6033-5738-4866-aac5-cf6ab79aeac8
 Elite Fm
 http://stream.zeno.fm/atsvz45arm0uv
@@ -190,10 +186,14 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/SER_LINARES.mp
 Cadena Mix FM
 https://ns6.emisionlocal.com/proxy/radiomix?mp=/stream
 
-26f01c0d-3390-424e-8ceb-a689a45f1f8d
-Talk Radio Europe
-https://playerservices.streamtheworld.com/api/livestream-redirect/TALK_RADIO_EUROPE.mp3?DIST=TuneIn
-
 ffc8f3c2-327c-4772-803c-0f7ab3bdc6ca
 Radio Marca Coruña
 https://27873.live.streamtheworld.com/RADIOMARCA_CORUNA.mp3?dist=radiomarcaweb
+
+734998bc-08c7-4508-8c4a-31e81c302702
+Costa Blanca FM
+https://costablancafm.stream:18106/
+
+6c02a6e3-1f26-4cd5-8814-56c89c1e331a
+Canal Metropol 102.6 FM
+https://radioserver11.profesionalhosting.com/proxy/pkg78607?mp=/stream

@@ -98,10 +98,6 @@ https://stream.sunshine-live.de/live/mp3-192/stream.sunshine-live.de/
 Elite Fm
 http://stream.zeno.fm/atsvz45arm0uv
 
-4ff249e9-131b-4fae-88f0-d93c744240ee
-Metro 95.1
-https://playerservices.streamtheworld.com/api/livestream-redirect/METRO.mp3
-
 556523a9-0b09-4d9d-9b54-d16d17293301
 Elite fm new
 http://stream.zeno.fm/atsvz45arm0uv.m3u
@@ -182,10 +178,6 @@ c1bbd6a5-71ed-452b-a755-b10501afdde8
 Radio TEV Dance
 https://streams.radiotev.lv:8443/dance
 
-27bc1246-af93-43ec-b315-f54986cd0ca5
-After Hours – Melodic House & DnB
-https://r.bgp.rodeo/listen/after_hours/radio.mp3
-
 fc6adc0b-04c6-4520-a4ca-e6c603cd2f5d
 NRG Rádio Energia
 https://ec5.yesstreaming.net:1370/hls/stream_7_aac.m3u8
@@ -197,3 +189,11 @@ https://stream.zeno.fm/72xsfrg0bfhvv
 2167760a-2993-4ca3-a7f7-d703e5ca1463
 RADIO WARTA
 http://s1.slotex.pl:7446/;
+
+b08d1dda-53f3-11e8-a4d1-52543be04c81
+Radio Pasja - Dance 128kb/s
+http://91.232.4.33:9466/stream2
+
+c0798004-0b59-4d7f-8c09-b9f65faadc33
+Australian Digital Radio Network - Pop Chr Remix Dance (MP3)
+http://abm22.com.au:8000/CONTAINER46
