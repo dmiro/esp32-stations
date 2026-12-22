@@ -10,10 +10,6 @@ https://rupteur-fm.pages.dev/flux.mp3
 Kizrock Rock
 https://go.2stream.net/kizrock
 
-4d717d77-35bf-4d25-8cd0-32e3288ee0d0
-Chante France 70's
-https://chantefrance70s.ice.infomaniak.ch/chantefrance70s-128.mp3
-
 cddd4b29-e0cf-455a-acc6-579967cb7cd1
 Active radio 100.6 FM
 http://manager.streaming-ingenierie.fr:8028/
@@ -54,10 +50,6 @@ https://jazz-radio-fusion.ice.infomaniak.ch/jazz-radio-fusion.mp3
 ABC-Loungr
 http://streaming.radionomy.com/ABC-Lounge
 
-9612ece9-0601-11e8-ae97-52543be04c81
-Forum
-http://start-forum.ice.infomaniak.ch/start-forum-high.mp3
-
 9612ef7e-0601-11e8-ae97-52543be04c81
 Radio Bonheur
 http://radiobonheur.ice.infomaniak.ch/radiobonheur-128-1.mp3
@@ -66,13 +58,13 @@ http://radiobonheur.ice.infomaniak.ch/radiobonheur-128-1.mp3
 NRJ Nouveautés du Moment
 https://streaming.nrjaudio.fm/ou4m55htd2ko
 
+aa563a15-b644-4850-805e-763cba22f506
+Radio Studio 20
+https://manager2.conceptradio.fr:1130/stream?27499=
+
 749f7df2-82c0-49e2-81b4-d38d8ad2f705
 rvm
 http://stream.rcs.revma.com/pz66me32fchvv
-
-e956e584-4cca-4e05-90bc-189725756ac8
-Diva FM
-https://stream.vestaradio.com/DivaFm
 
 4cded4cf-15d1-479f-8819-668d56b4b025
 COTE SUD FM
@@ -106,9 +98,9 @@ http://37.59.37.23:8000/;stream.mp3
 Diversité FM
 https://diversitefm2.ice.infomaniak.ch/diversitefm2-192.mp3
 
-ba1f8ea6-171a-4a00-85b6-2548285256d3
-VIRGIN FRANCE  ROCK FR
-http://vir-wr02.ice.infomaniak.ch/vir-wr02.mp3
+80c011dc-b984-4036-8801-df3e074eb9da
+King Dub Radio
+https://stream.rcast.net/66555
 
 4fac0b5b-799e-11ea-8a3b-52543be04c81
 Radio Nova La Nuit
@@ -145,6 +137,10 @@ https://radio4.pro-fhi.net/live/DJMIXRADIO
 71e5f2b6-5db6-48dc-9854-6133e07c0a1e
 Crooner Radio Barbra Streisand
 http://croonerradio_barbrastreisand.ice.infomaniak.ch/croonerradio-barbrastreisand-midfi.mp3
+
+96131e7f-0601-11e8-ae97-52543be04c81
+France Bleu Paris
+http://direct.francebleu.fr/live/fb1071-midfi.mp3
 
 80405cc1-ce77-482a-bf81-6ef1f7e4476d
 radio libertaire
@@ -190,10 +186,14 @@ https://streaming.hotmixradio.com/hotmix-metal-en-mp3
 M Radio 100% Céline Dion
 http://mfmwr-023.ice.infomaniak.ch/mfmwr-023.mp3
 
-dfdadf43-07e3-4209-a4c5-d77d0d0a31c9
-Radio Zig Zag - Pays de Romans
-https://zig.syndicastream.fr:8443/stream
-
 a7182bf3-7cf4-4986-a475-91b6bc497f73
 Radio CORSAIRE
 https://manager8.streamradio.fr/corsaire320
+
+889d84ae-cefb-4cb0-a025-6018bf416fc1
+Maxstation 
+https://rocket.streamradio.fr/stream/maxstation
+
+4c9db6ee-6e87-46e2-baf3-9757c00acfa4
+NRJ Hardstyle
+https://streaming.nrjaudio.fm/oug75vrb92oc

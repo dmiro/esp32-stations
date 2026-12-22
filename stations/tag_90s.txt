@@ -1,11 +1,3 @@
-8383c13f-1dd5-4f33-a2dc-33e911b17048
-100hitz The Mix - 80s 90s & Today's Hits
-http://pureplay.cdnstream1.com/6038_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1Nzc4NCwiaXNzIjoidGlzcnYifQ.pcgS3hF5YBvvbD9rJO3OMBWPgEGE037nPVwPu4hamPY%22
-
-543cb1e3-9856-482a-8337-c200c8cb8da5
-DivingRadio (laut.fm/diving)
-http://stream.laut.fm/diving
-
 5ccfa446-f84e-4705-872f-ee0a6aadd65a
 SFM
 http://eagle.streemlion.com:4313/stream
@@ -22,13 +14,13 @@ https://relay.stream.enacast-cloud.com:30286/imaginaradioHD.mp3
 La Zeta (Navojoa) - 88.9 FM - XHENS-FM - Uniradio - Navojoa, SO
 https://streamingcwsradio30.com:7032/stream
 
+e73254fa-6601-4cef-8b62-4aec024634bb
+__GOLDIES__ by rautemusik (rm.fm)
+https://goldies-high.rautemusik.fm/?ref=radiobrowser
+
 7847d39d-9610-408d-bf41-d5ff89a5d437
 SFM
 http://eagle.streemlion.com:4313/1
-
-3be3c4dc-b41b-11e8-afe1-52543be04c81
-90s90s Dance
-http://streams.90s90s.de/eurodance/mp3-128/radiode/
 
 dca27db4-05db-4fc6-91fe-5d55992c2339
 Flashback Radio
@@ -106,6 +98,10 @@ http://onair15.xdevel.com:9250/;stream.mp3
 FlashBack Radio Lebanon
 https://stream.zeno.fm/p84ztwx4ynhvv
 
+3a732f11-95fc-401c-bbb4-63e791652da1
+DrGnu - Gothic
+http://streams.radiobob.de/gothic/mp3-192/mediaplayer
+
 9615a41f-0601-11e8-ae97-52543be04c81
 RauteMusik Goldies
 http://goldies-high.rautemusik.fm/
@@ -114,9 +110,21 @@ http://goldies-high.rautemusik.fm/
 Radio Eurodance Classic - Pure and Addictive
 https://www.radio-eurodance-classic.eu/stream/128mp3.m3u
 
+43f3f332-d3eb-4dae-b89b-a13148e9a513
+PartyFM
+http://stream.partyfm.dk/Party320/
+
+8f270605-2295-4d21-9b54-5a50cc8be853
+ MIX 92.7 (Puerto Vallarta) - 92.7 FM - XHVAY-FM - Grupo ACIR - Puerto Vallarta, Jalisco
+https://playerservices.streamtheworld.com/api/livestream-redirect/XHVAYFMAAC.aac
+
 ec4e6546-df1a-4bba-a326-551e6e1a5616
 European Hit Radio - SuperHits Gold
 https://29053.live.streamtheworld.com/EHR_SUPERHITS_GOLDAAC.aac
+
+e94afa1a-0f96-4a57-8b97-112bb5cd348d
+# Aktuelle HITS - 24H NON-STOP MUSIC - DANCE & DJ MIX RADIO @ TikTok Hits, Ibiza House, Sunset Lounge, Melodic Music, EDM, Deep House, Dance Music, Techno & Hypertechno, Rave Charts, Top 40 Charts, Latin, Reggaeton Music, Moombahton, Urban Hits, HipHop, Party & Clubbing Radio, Trending Chartmusic, R&B, Urban, Mixtape - & LIVE DJ SET
+https://breakz-2012-high.rautemusik.fm/?ref=radiobrowser-akthits
 
 aeffa3ef-80c7-42f6-a7cd-0d12ed905e18
 Radio Gamma Magic
@@ -125,6 +133,10 @@ http://95.110.186.253:8020/magic.mp3
 0bad700e-ba3e-4fb1-8311-be5606728c40
 Power88.FM
 https://streaming.live365.com/a52870
+
+b7ba8c86-2dff-49a3-94ea-ed1eaea9e9bf
+ STEREO CIEN 1000 (CDMX) - 1000 AM - XEOY-AM - NRM Comunicaciones - Ciudad de México
+https://playerservices.streamtheworld.com/api/livestream-redirect/XHMMFMAAC.aac
 
 544cd304-d23a-4bc7-9ab2-7576e55dcc49
 Easy 90s
@@ -146,21 +158,29 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/GEORGEFM_CC_S0
 Antenne Mainz 
 https://stream.antenne-mainz.de/antennemainz-live/mp3-192?ref=radio-browser
 
+74753dec-d95a-41ce-8c92-f1f16477c8c2
+HOT Impuls
+https://stream.sepia.sk:8000/hot128.mp3
+
 7b016d2c-f1e4-456d-8925-f3730ea5fe7b
 AvRack Radio :: Mixed Music
 https://stream.avrackradio.com/high
 
-0d7bc09c-4f39-43cd-8a5a-decae9ca5cb9
-DrGnu - Metal 1
-http://streams.radiobob.de/bob-metal/mp3-192/mediaplayer
+ee568b2a-ac9c-4fea-8d58-01b8524f2ce0
+Woody's Radio
+https://streaming.live365.com/a60658
 
-5c300571-e688-4e58-89b7-aba261f8cdc3
-RADIO DANCE anni 90
-https://radiodance.streamingmedia.it/it.aac
+f3ecef5a-d342-42a1-a59f-c2ba4a5a1394
+- 0 N - Classic Rock on Radio
+https://0n-classicrock.radionetz.de/0n-classicrock.mp3
 
 a5cabe73-b627-469c-a768-ce92977465da
 AceRadio - 90s Alternative Rock
 https://bigrradio.cdnstream1.com/5107_128
+
+30210eb3-6b39-40c5-9820-b9281cbb21ac
+MAX MUSIC RADIO Kolárovo
+https://max-music-radio.djmacikak.workers.dev/stream
 
 6f5573d8-fbfa-41dc-a32d-1eb05a97c692
 Onda Torrente Radio 
@@ -177,23 +197,3 @@ https://streaming.atlanticoradio.es/atlanticoradio
 2bd778e0-17b5-49d8-a9a0-a802d5c627ac
 Fréquence 3+ K7 Autoreverse
 https://hls.net-radio.fr/Frequence3Plus-9/Frequence3Plus-9.m3u8
-
-b024d4fe-e2e4-446a-9e9b-755c3f57e134
-AceRadio - The 90s Pop Channel
-https://bigrradio.cdnstream1.com/5108_128
-
-57c26e5f-8b4f-4efb-96f8-c42cde7fa1f3
-Greatest Hits Radio (Ayrshire)
-https://stream-mz.hellorayo.co.uk/westsound.mp3?direct=true&aw_0_1st.skey=1602676850
-
-c606eb70-801c-420a-aa4e-ccaccd2505a1
-rock and pop 89.7 FM
-https://streamlky.alsolnet.com/rockandpop_128k
-
-f7bf8aec-1b08-4bf1-bb29-a84e750cca67
-MAX.RETRO
-https://maxretro.stream.laut.fm/maxretro
-
-b721d3fd-d4ea-4598-8256-0e59c242df33
-Radio G-FM Nederland
-https://stream.radiogfm.nl:8200/high.aac

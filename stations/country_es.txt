@@ -14,9 +14,9 @@ https://hls1.eu.peppermindmedia.com/xtrafm/north/XtraFMNorth.m3u8
 80s Radio
 https://stream-178.surfernetwork.com/441fkks8ya0uv?infpo-256mp3-ufre
 
-e894547d-b9bb-411f-926b-463c0f1261d5
-SER Ibiza
-https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_IBIZA.mp3
+ad1592a9-bafc-4992-8de4-e7abc0f76ddf
+MDT RADIO
+https://mdtradio.emitironline.com/mdtwebMaster
 
 f86e9a4b-71e4-43f5-8d3a-2b57f5162803
 Imagina Radio
@@ -50,10 +50,6 @@ https://mdtradio.emitironline.com/MDTradio80
 SER La Janda
 https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_LA_JANDA.mp3
 
-0b0e07d4-5401-44c5-ac51-a530b7cb6ea6
-Chanquete FM 102.5
-http://185.23.192.118:8014/;
-
 e7cbff08-77d2-4705-af4e-3ebdcb3c65e1
 PlayFM
 http://radioplaneta.emitironline.com:8000/
@@ -86,9 +82,17 @@ http://mp3-eitb.stream.flumotion.com/eitb/eitbmusika.mp3
 Radio Maktub NJ
 http://str1.mediatelekom.net:8077/live
 
+e7a74b6f-9947-48f2-8735-87fc434c1902
+Ondacero Granada
+https://atres-live.ondacero.es/live/delegaciones/oc/granada/bitrate_1.m3u8
+
 37e31012-ccaa-11e9-8502-52543be04c81
 Radio Despi
 https://streaming12.elitecomunicacion.es:8228/stream?type=.mp3
+
+e1e2d67c-2430-461c-9206-7d095d952412
+esRadio Castilla y León
+https://libertaddigital-radio-live4.flumotion.com/libertaddigital/ld-live4-med.aac
 
 51de6033-5738-4866-aac5-cf6ab79aeac8
 Elite Fm
@@ -97,10 +101,6 @@ http://stream.zeno.fm/atsvz45arm0uv
 556523a9-0b09-4d9d-9b54-d16d17293301
 Elite fm new
 http://stream.zeno.fm/atsvz45arm0uv.m3u
-
-962e0e57-0601-11e8-ae97-52543be04c81
-MegaStarFM
-http://megastar.cope.stream.flumotion.com/cope/megastar.mp3.m3u
 
 d759327f-56db-41a9-acbf-d19d24db07e4
 MDT Radio Pop Stars
@@ -174,10 +174,6 @@ https://ido.omedia.cat/listen/idofm/idofm.mp3
 Perfect Kizomba
 https://stream.radiojar.com/2fhqye2ez2hvv
 
-4f2553a3-962f-4e83-955d-1e2495032de9
-MuyBuena
-https://stream.emisorasmusicales.net/radio/8010/muybuena.mp3
-
 29ebce7f-76e9-47cd-9d3c-f9cbade1f039
 SER Linares
 https://playerservices.streamtheworld.com/api/livestream-redirect/SER_LINARES.mp3
@@ -185,6 +181,10 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/SER_LINARES.mp
 89feab45-c8db-47c2-93e2-394e09526673
 Cadena Mix FM
 https://ns6.emisionlocal.com/proxy/radiomix?mp=/stream
+
+26f01c0d-3390-424e-8ceb-a689a45f1f8d
+Talk Radio Europe
+https://playerservices.streamtheworld.com/api/livestream-redirect/TALK_RADIO_EUROPE.mp3?DIST=TuneIn
 
 ffc8f3c2-327c-4772-803c-0f7ab3bdc6ca
 Radio Marca Coruña
