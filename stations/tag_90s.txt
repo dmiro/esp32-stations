@@ -46,17 +46,9 @@ https://stream.rcast.net/68024
 KXBX-FM 98.3
 https://us7.maindigitalstream.com/4220/?pl=vlc&c=KXBX%2098.3
 
-59afc15e-c58a-4cd3-bbfe-b638cb86b492
-102FM Anthology
-https://ecmanager4.pro-fhi.net/102fmanthology
-
 26d8baeb-0f30-4844-821f-e4a731578995
 Radio BOB! 90er Rock
 https://streams.radiobob.de/bob-90srock/mp3-192/streams.radiobob.de/
-
-1ff1cd8c-dbdf-4903-a85a-33d71d2b227e
-91Dat (FM 90.9)
-http://stream.radiorama.mx/xhqrt.mp3
 
 ec8d1483-029a-4c9b-aef8-988dad905782
 Omroep Land van Cuijk
@@ -109,10 +101,6 @@ http://goldies-high.rautemusik.fm/
 75aa2f24-1f06-45d1-a6ba-e5337592e707
 Radio Eurodance Classic - Pure and Addictive
 https://www.radio-eurodance-classic.eu/stream/128mp3.m3u
-
-43f3f332-d3eb-4dae-b89b-a13148e9a513
-PartyFM
-http://stream.partyfm.dk/Party320/
 
 8f270605-2295-4d21-9b54-5a50cc8be853
  MIX 92.7 (Puerto Vallarta) - 92.7 FM - XHVAY-FM - Grupo ACIR - Puerto Vallarta, Jalisco
@@ -170,14 +158,6 @@ ee568b2a-ac9c-4fea-8d58-01b8524f2ce0
 Woody's Radio
 https://streaming.live365.com/a60658
 
-f3ecef5a-d342-42a1-a59f-c2ba4a5a1394
-- 0 N - Classic Rock on Radio
-https://0n-classicrock.radionetz.de/0n-classicrock.mp3
-
-a5cabe73-b627-469c-a768-ce92977465da
-AceRadio - 90s Alternative Rock
-https://bigrradio.cdnstream1.com/5107_128
-
 30210eb3-6b39-40c5-9820-b9281cbb21ac
 MAX MUSIC RADIO Kolárovo
 https://max-music-radio.djmacikak.workers.dev/stream
@@ -197,3 +177,23 @@ https://streaming.atlanticoradio.es/atlanticoradio
 2bd778e0-17b5-49d8-a9a0-a802d5c627ac
 Fréquence 3+ K7 Autoreverse
 https://hls.net-radio.fr/Frequence3Plus-9/Frequence3Plus-9.m3u8
+
+b024d4fe-e2e4-446a-9e9b-755c3f57e134
+AceRadio - The 90s Pop Channel
+https://bigrradio.cdnstream1.com/5108_128
+
+57c26e5f-8b4f-4efb-96f8-c42cde7fa1f3
+Greatest Hits Radio (Ayrshire)
+https://stream-mz.hellorayo.co.uk/westsound.mp3?direct=true&aw_0_1st.skey=1602676850
+
+c606eb70-801c-420a-aa4e-ccaccd2505a1
+rock and pop 89.7 FM
+https://streamlky.alsolnet.com/rockandpop_128k
+
+f7bf8aec-1b08-4bf1-bb29-a84e750cca67
+MAX.RETRO
+https://maxretro.stream.laut.fm/maxretro
+
+b721d3fd-d4ea-4598-8256-0e59c242df33
+Radio G-FM Nederland
+https://stream.radiogfm.nl:8200/high.aac

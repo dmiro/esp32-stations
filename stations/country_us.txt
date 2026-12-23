@@ -1,199 +1,199 @@
-707ffa7f-6878-4c10-8615-ae966582d57d
-WEZH-DB
-https://listen.nobexradio.com/station_wezhdb?ref=radiobrowser
+2e872a7f-cab3-4f79-8cdf-ec688c5ebf51
+iLounge 24x7
+https://ilounge.hgoor.duckdns.org/listen/ilounge24x7/radio.mp3
 
-367391f7-e5cd-41e7-ab52-e76054ffd653
-v4k7c7
-https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?u=v4k7c7
+9bb29268-6a49-4304-8bc1-cf576545682a
+octave radio
+https://octaverecords.out.airtime.pro/octaverecords_a
 
-c83c8580-fa3e-4320-abbe-ebb68896af8e
-LF Radio
-https://www.rtndev.com/streams/lfradio.aac?lat=&lon=&rand=77341
+00b7a7ff-5651-467d-90ac-277c86d9b52b
+Daybreak Star Radio
+https://ice9.securenetsystems.net/DSR
 
-e3889160-4d0e-4a51-8384-8bb70e35cc43
-KJAZZ 88.1
-https://streaming.live365.com/a49833
+1c0caa2e-84aa-4fbc-8ca5-cb96ff3c33ef
+KWCL-FM 96.7 Mix 96
+https://ice41.securenetsystems.net/KWCL
 
-ab534ac4-79c4-4b1d-beaa-890ee994bcdf
-The Radio Storm
-http://listen.theradiostorm.com:8242/stream
+2eeb32fa-106b-49a8-a6aa-83bb63242d53
+WSMR Classical
+https://streaming.floridaclassicalstation.fm/wsmr
 
-9a8705ec-99bd-4f43-ba16-bb55ce3a68cc
-WKSU-HD3 All Classical AAC 64
-https://live.ideastream.org/wksu3-64.aac
+80c2932d-122d-49eb-a65b-dd41aad520a5
+Infowars
+http://stream-mp3.infowars.com/
 
-2d57c0e8-7ad8-493e-b6b7-e4063785ff9b
-100hitz - 90's Hitz
-http://pureplay.cdnstream1.com/6056_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1ODgyMywiaXNzIjoidGlzcnYifQ.p0ux4zgs6Xj7dhIr3EqVlXAiEOTKtY7snGxgD55apOM
+3b31b05b-38e0-4a8f-966a-3eae6f6cadc4
+The Midnight Exchange: Suspense Radio | Stupid Potato
+https://stupidpotato.com/midnight-exchange/live
 
-e705f85d-2938-483d-8ed1-d4146d3c3238
-KNES Texas 99.1
-http://ice5.securenetsystems.net/KNES
+ae3cbf2a-d326-4764-adf6-9a80cd3001dc
+Tiger 91.7 WAVM
+https://ice66.securenetsystems.net/WAVM
 
-960a804b-0601-11e8-ae97-52543be04c81
-KUVO 89.3 Denver, CO (MP3)
-http://kuvo-ice.streamguys.org/kuvo-mp3-64
+eca683a4-3029-11e9-8f31-52543be04c81
+WTOB
+http://ice23.securenetsystems.net/WTOB.m3u
 
-963253a4-0601-11e8-ae97-52543be04c81
-WQZY-FM 95.9 MHz Dublin, Georgia "Y96"
-http://ice64.securenetsystems.net/WQZY
+9558e33e-a37b-444a-89a8-523e0beced09
+Our Miss Brooks (radio) | Stupid Potato
+https://stupidpotato.com/our-miss-brooks/live
 
-4e6a2979-f2b2-4045-911a-cc4c94c1f5f8
-106.1 The Breeze
-https://stream.revma.ihrhls.com/zc2001
+960b7447-0601-11e8-ae97-52543be04c81
+WLML-FM - Legends Radio 100.3 FM Lake Park, FL
+http://ice2.securenetsystems.net/WLML.m3u
 
-962321ad-0601-11e8-ae97-52543be04c81
-WBAL "News Radio1090"  Baltimore, MD
-http://provisioning.streamtheworld.com/pls/WBALAMAAC.pls
+6de2f7f6-d727-4456-9622-2f0da416f9c1
+FHR Radio Entertainment
+https://streaming.live365.com/a64935
 
-96350d40-0601-11e8-ae97-52543be04c81
-181.FM - Christmas Highway
-http://www.181.fm/stream/pls/181-xhighway.pls
+556e5123-a9c1-48f1-94ec-c3e83411a532
+Suga WSGD-LD 95.7 FM
+https://media.streambrothers.com:7828/stream
 
-49584cf9-3628-455f-b56d-bceaf2b7516f
-WTOR 770 AM
-http://s23.myradiostream.com:7764/;
+562ca858-9967-4ca2-b5de-e99bc39c9e40
+98.1 The Beat
+https://live.amperwave.net/manifest/southernstone-wloraac-hlsc1.m3u8?gpp=DBAA
 
-96259f78-0601-11e8-ae97-52543be04c81
-WSHU Classical Stream - Fairfield, CT
-http://wshu.streamguys.org/wshu-classical
+ec1de59f-eb39-48d4-8a30-3a2673668a7e
+Thunder 98.1
+https://live.amperwave.net/manifest/townsquare-ktanamaac-hlsc3.m3u8
 
-eedecbdb-e258-481f-86bf-c162e2d9ea6b
-WURD Radio
-https://wurd.streamguys1.com/live
+df6147e7-f11a-4edb-9d98-33ad633ecb82
+KLTT 670 AM
+https://ais-sa8.cdnstream1.com/p56c0aeabim/ccw6g26tn8g
 
-c16ffe2f-a305-4f11-9d85-0aa615b9ed04
-Q 103.3 - Rockin' the Temecula Valley!
-https://stream.revma.ihrhls.com/zc5130/hls.m3u8
+319001a5-dedc-42b3-8537-25c82ef689b3
+Yes.fm (Toledo,oh) 89.7
+http://ice24.securenetsystems.net/YESFM
 
-f65eb633-a79f-4149-a8f0-e84e8673b2ce
-Soma FM Bossa Beyond
-https://somafm.com/nossl/bossa130.pls
+84c7ec2a-fa11-43c6-9ce6-da6a18538267
+98.7FM & AM1340 Fox News
+https://oom-cmg.streamguys1.com/ath1340/ath1340-sgplayer-aac
 
-959724a6-4be0-486d-a8fa-7b1176b9e1a6
-Sonshine 800
-https://s8.yesstreaming.net:7093/stream
+8f7a80c2-054a-443b-8eb6-4a4087beaea5
+KCTN
+https://crystalout.surfernetwork.com:8001/KCTN_MP3
 
-4fe60e23-bf5c-4cce-8ff6-43ed195efb78
-Don't Touch That Dial | Stupid Potato
-https://stupidpotato.com/dont-touch-that-dial/live
+94a89693-a11b-4bc8-b512-2188f6b7aaaf
+The Rock 106.7 FM and 1450 AM
+https://playerservices.streamtheworld.com/api/livestream-redirect/WTCOAM_SC
 
-cc380c29-b853-496f-af88-f418f7dba8c4
-WIRQ 90.9FM - Irondequoit's Home for New Music and Great Classics
-http://westirondequoiths.ss8.sharpschool.com/UserFiles/Servers/Server_229633/File/WIRQ/LiveStream/WIRQ.m3u
+b325f23f-332e-44fa-a6f7-9012ee3f9ff4
+The Big Dawg
+https://live.amperwave.net/manifest/wvradio-wiclfmaac-ibc2
 
-ccedcbd3-9e30-43b6-a0ae-0a90a0693b1a
-Anchor Broadcasting Network - Preaching Channel - Pisgah Forest/Asheville, North Carolina
-https://anchor1.mtcstream.com:8500/wgcr2a
+99c59cc0-2a03-43ff-9eb4-dc9c5b8c3972
+KASM Radio
+https://live.amperwave.net/manifest/milestoneradio-kasmamaac-hlsc1.m3u8
 
-fa4399cd-75ab-402d-9fb1-6b29cbec82d4
-KDRY 1100 AM - San Antonio, Texas
-https://streaming.live365.com/a01991
+abead4a4-7726-46e1-9fa7-abc9bb93f795
+A1R Psychic Radio
+https://radiostation.audio/a1r/
 
-368e57f6-b967-43b8-bad4-e07e98f20bf5
-Radio Alléluia Ministries
-https://radioalleluia.radioca.st/stream
+80394110-e1b9-4f07-bcda-120c969554ea
+Amomundo
+https://sonica.cloudstreaming.eu/8046/stream
 
-9614f26b-0601-11e8-ae97-52543be04c81
-SomaFM Black Rock FM
-http://somafm.com/brfm.pls
+fa1b5693-fa65-4fdd-bf66-e6705f3edc87
+Radio La Voix De La Sentinelle
+https://stream.zeno.fm/eygsx127m1ytv
 
-79de454c-e6eb-4bab-8964-492d5f00629e
-Latin Radio @ Zeta Tech Studios
-https://radio.zetatechstudios.com/listen/latin_radio__zeta_tech_studios/radio.mp3
+66e77ef7-d2c3-4283-ba62-21b5e805a5c9
+The Peak 104.1 FM
+https://live.amperwave.net/direct/horizonbroadcasting-kwpkfmaac-ibc1
 
-9976bb16-7c29-42a3-a195-5a9c643c420f
-Pura Palabra Radio
-https://sp.unoredcdn.net/8018/stream
+cea775a7-4e93-42a6-b1f3-e303dc17b60b
+Gospel Chalet Radio
+https://a12.asurahosting.com/listen/gospel_chalet/radio.mp3
 
-f0d85b0a-44f8-4396-b4f7-4c188be07bcb
-96.5 The Crab
-https://centova.rockhost.com/proxy/dotcompl?mp=%2Flocals
+fa0cde28-45f6-442d-8f2e-599be559f2da
+106.5 Jack FM
+https://live.amperwave.net/direct/alphacorporate-kooifmaac-ibc4
 
-f7bb26f8-0bfd-49d2-8c54-c2e06bfa7521
-93.3 KZOZ
-https://live.amperwave.net/direct/agmedia28-kzozfmaac-ibc3
+e2f257e6-359f-4db2-8ba5-0e761f27dcd2
+Rejoice 1110
+https://s2.radio.co/s1185f385e/listen
 
-18dc5324-e86c-4996-a003-6ea8e8c4f5a5
-Radio La Luz De Cristo
-https://dj91.hostingnuclear.com/8004/stream
+06bd7161-3158-43af-a9e3-b86e1f8531d4
+WMRA - WMRY 103.5 FM
+https://media.wmra.org:8001/wmra
 
-8cb71a1d-8825-4e8a-b682-2a64e2e01bb3
-ClubCloud9
-https://listen.radioking.com/radio/706391/stream/771833
+0b03d691-9e34-4944-b612-92f17d006759
+WKTY
+https://playerservices.streamtheworld.com/api/livestream-redirect/WKTYAMAAC_SC
 
-09d459a1-a5ce-45e3-b925-1b8cc956e974
-WPNT-DB / Panther 95.7
-https://streaming.live365.com/a15513
+6dbcf88e-c7b5-4cde-93ad-66d0782f98f7
+WNRV The Ridge AM 990/FM 97.3
+http://stream.wnrvbluegrassradio.com/live-mp3
 
-561a6e57-c716-4dc7-808f-1e1eac689e46
-Polskie Radio
-https://secure1.reliastream.com/polskieradio/
+e375473c-43ad-4d70-b8f5-3695837a4f6d
+CYBERGROKR AI RADIO
+https://cybergrokr-stream.cybergrokr.workers.dev/stream.mp3
 
-5f387c48-8c23-4ff1-af2b-5e7599d4237b
-Lite 98.7
-https://playerservices.streamtheworld.com/api/livestream-redirect/WHOPFM_SC
+aee84a80-f2a6-11e8-a471-52543be04c81
+King FM 98.1
+http://classicalking.streamguys1.com/king-fm-mp3
 
-b4f9fed4-8735-4f7b-ad9b-5f3a644b099a
-Mix 107.9 FM - WFMX
-https://playerservices.streamtheworld.com/api/livestream-redirect/WFMXFMAAC_SC
+8ef066a5-0619-4aed-b129-8876a648b914
+KPAY Sports - 102.9 FM - Chico
+https://ice41.securenetsystems.net/KPAY
 
-59366a98-709a-4c84-9d45-f94a4208524b
-Z99 FM
-https://playerservices.streamtheworld.com/api/livestream-redirect/KXRZFMAAC_SC
+0dbb21ae-0fb5-4ffc-8492-f9127cd6771e
+181.FM - Classical Guitar
+http://listen.livestreamingservice.com:8020/
 
-24d708c1-d2d4-4407-a95b-04694dc80ae6
-WTZQ
-https://ais-sa1.streamon.fm/7070_24k.aac
+cef2a001-234a-4f58-8e79-9178c155d395
+CompuFM
+http://icecast.yayponies.no/listen.ogg
 
-e72b4bd3-4d94-4245-9441-76354d7f8e8e
-Mix 107.5
-https://streaming.live365.com/a90519
+8914ff8f-708e-41a3-ae64-d3a6d985f907
+VMFM 91.7
+https://wvmw.streamguys1.com/live
 
-ef33bf09-9eaa-4f24-b245-89159d6e1e17
-Latinurbano Radio
-https://s2.reliastream.com/proxy/latinurb/stream
+cdd26513-3893-49f1-a5fc-2fd89f9ea625
+87.7 Right On Radio
+https://securenetg.com/listen/right_on_radio_/stream.aac
 
-99257e10-57ed-4f18-a6ad-fe1eb4df1b07
-91.5 Freedom FM
-https://streaming.live365.com/a69978
+9ea349b7-06eb-4b05-99d2-5f0bd5ec4098
+WCQC
+https://us2.maindigitalstream.com/ssl/WCQC
 
-4c377113-14d4-4bb0-9688-46495ed0c949
-PINK SKY Oregon
-https://stream.zeno.fm/yvy6qwynxrhvv
+d9c9b4ba-7201-44ba-a934-b13e2caf54f8
+SomaFM Underground 80s (128k AAC)
+https://somafm.com/u80s130.pls
 
-940a2591-a7a0-46dd-b3fe-f310a03df341
-WHCR 1029
-https://streaming.live365.com/a26310
+59c63e2d-52cb-4368-a983-6f23e2ce3041
+Rumba iHeart
+https://stream.revma.ihrhls.com/zc4451/hls.m3u8
 
-fefb4afe-e6e6-4180-b902-64f61d80e544
-Hou 610 FM
-https://streaming.thevolumecontrol.com/listen/houston_610_fm/radio.mp3
+02a795f3-fd02-40cd-972f-b0efe45226b2
+The Moose 94.7 KMMS-FM
+https://live.amperwave.net/manifest/townsquare-kmmsfmaac-hlsc3.m3u8
 
-8eadcc3a-0496-4169-8806-73d97df1f535
-Bible Online Radio
-https://c28.radioboss.fm:8335/stream
+a7dd3696-f1b5-46e8-87a0-e073943768d7
+Mostly Sinatra
+https://listen.openstream.co/6972.m3u
 
-cf001050-f067-4d59-89f6-df3d0eceffcb
-Country Z-93.3
-https://live.amperwave.net/manifest/heartlandcom-wbszfmaac-ibc4
+7babe57d-9353-4f1b-91d6-5199ff50e1b7
+Radio Hairenik
+https://streaming.radio.co/sb64369622/listen
 
-34d2d824-2d58-4980-8f37-1379627eae5b
-La Pegadera Digital
-https://s4.radio.co/s1d29c8a13/low
+39d6d2fc-7695-47ec-a1c6-39019603426b
+Barefoot Radio
+https://ice9.securenetsystems.net/WXKW
 
-428496b4-78a1-4b93-b7a6-b95150619092
-Empire Radio
-https://empireradio.duckdns.org/stream.mp3
+0e082dd6-b0f2-47c7-a692-c84fed99f209
+WKU Public Radio
+https://dal-wku-stream-1.neighborhoodca.com/stream?uuid=j21qhd5su
 
-ce127fec-49d9-4d9a-b99d-eb591ca1fd42
-RHYTHM 86
-https://live.rhythm86.net:7106/stream
+818f802a-f305-412b-b84c-5beb81faf05d
+Montana Public Radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/KUFMFM.mp3?uuid=j285sajjp
 
-96b0531d-0e2f-4cc6-8fb5-0ccaa28b4fca
-v4k7c8
-https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?u=v4k7c8
+e4de7e26-ec83-455e-a4d5-34ff71429f21
+Signal From Tomorrow: Sci-Fi Radio | Stupid Potato
+https://stupidpotato.com/signal-from-tomorrow/live
 
-46df3fc4-dfed-4765-9a40-0c2551c542fe
-930 KOGA
-https://stream.revma.ihrhls.com/zc1317/hls.m3u8?streamid=1317
+c73f143e-3306-4eb7-8d9d-5d59aec4c82b
+GotRadio - The 60s
+https://pureplay.cdnstream1.com/6032_128.mp3

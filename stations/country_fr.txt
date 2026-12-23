@@ -50,17 +50,9 @@ https://jazz-radio-fusion.ice.infomaniak.ch/jazz-radio-fusion.mp3
 ABC-Loungr
 http://streaming.radionomy.com/ABC-Lounge
 
-9612ef7e-0601-11e8-ae97-52543be04c81
-Radio Bonheur
-http://radiobonheur.ice.infomaniak.ch/radiobonheur-128-1.mp3
-
 00478c80-05d8-4b22-880e-d1dc22719e65
 NRJ Nouveautés du Moment
 https://streaming.nrjaudio.fm/ou4m55htd2ko
-
-aa563a15-b644-4850-805e-763cba22f506
-Radio Studio 20
-https://manager2.conceptradio.fr:1130/stream?27499=
 
 749f7df2-82c0-49e2-81b4-d38d8ad2f705
 rvm
@@ -77,10 +69,6 @@ https://jazz-wr02.ice.infomaniak.ch/jazz-wr02-128.mp3
 96134356-0601-11e8-ae97-52543be04c81
 Generations Rap FR
 http://generationfm-rap.ice.infomaniak.ch/generationfm-rap-high.mp3
-
-961319d4-0601-11e8-ae97-52543be04c81
-France Bleu Roussillon
-http://direct.francebleu.fr/live/fbroussillon-midfi.mp3
 
 41db1f02-7898-4c9e-8ef2-0e73ae308662
 NRJ Extra Vadance France
@@ -110,10 +98,6 @@ http://nova-ln.ice.infomaniak.ch/nova-ln-128.mp3
 France Musique
 https://stream.radiofrance.fr/francemusique/francemusique.m3u8
 
-96131ce4-0601-11e8-ae97-52543be04c81
-France Bleu Touraine
-http://direct.francebleu.fr/live/fbtouraine-midfi.mp3
-
 d83ce439-2e19-11ea-aa0c-52543be04c81
 Fréquence 3 Xmas
 http://ice.stream.frequence3.net/xmas-128.mp3
@@ -138,10 +122,6 @@ https://radio4.pro-fhi.net/live/DJMIXRADIO
 Crooner Radio Barbra Streisand
 http://croonerradio_barbrastreisand.ice.infomaniak.ch/croonerradio-barbrastreisand-midfi.mp3
 
-96131e7f-0601-11e8-ae97-52543be04c81
-France Bleu Paris
-http://direct.francebleu.fr/live/fb1071-midfi.mp3
-
 80405cc1-ce77-482a-bf81-6ef1f7e4476d
 radio libertaire
 http://media.radio-libertaire.org:8080/radiolib.mp3
@@ -149,10 +129,6 @@ http://media.radio-libertaire.org:8080/radiolib.mp3
 f54c5979-1408-4a8d-8eae-dc1082fbad7e
 Journal Des Femmes Radio
 https://play.radioking.io/jdf-radio
-
-f296532b-9569-4218-b849-37431c2eeb2e
-NRJ Nouveautés Rap Français
-https://streaming.nrjaudio.fm/ouvfg4oarp52
 
 2c1f87b2-525d-4e30-8279-7889f5d4a94a
 LA GRANDE MUSIQUE 100% Piano
@@ -169,10 +145,6 @@ http://sanef.ice.infomaniak.ch/sanef1077-idf.mp3
 0f1b6f6b-16c8-4821-b971-24d7743236b4
 Yellow Radio
 https://yellowradio.ice.infomaniak.ch/yellowradio.mp3
-
-9f34a575-30a9-4609-978f-72e21bd15919
-AllZic Radio Gothique
-http://allzic27.ice.infomaniak.ch/allzic27.mp3
 
 9614a279-0601-11e8-ae97-52543be04c81
 Radio Scoop Bourg
@@ -197,3 +169,31 @@ https://rocket.streamradio.fr/stream/maxstation
 4c9db6ee-6e87-46e2-baf3-9757c00acfa4
 NRJ Hardstyle
 https://streaming.nrjaudio.fm/oug75vrb92oc
+
+6928caa6-ed86-4dc9-85b9-2bcb3e6398a1
+Ecclesia FM
+https://radioecclesia.ice.infomaniak.ch/radioecclesia-64.mp3
+
+1d3f3033-fbc0-441a-87b7-675b0752de92
+COB' FM Saint-Brieuc
+https://myradiostream.com/embed/assets/mp3/test.mp3
+
+0633c410-d623-4b40-a913-a32717222afe
+Forum @Work
+http://forumwork.ice.infomaniak.ch/forumwork.mp3
+
+96141b6a-0601-11e8-ae97-52543be04c81
+100% Radio Castres
+http://100radio-castres.ice.infomaniak.ch/100radio-castres-128.mp3
+
+43a6a243-3830-48a8-81d9-629657667f49
+Hotmix 2000
+https://streaming.hotmixradio.com/hotmix-2000-fr-mp3
+
+c73cd9e2-e5a3-4ea4-8e2c-ecb24d442dac
+NRJ Nouveaux Hits 2026
+https://streaming.nrjaudio.fm/ouucqs5n3nje
+
+6f99e607-70ca-42c0-96d0-acdf3100ef98
+LA GRANDE MUSIQUE pour travailler et étudier
+https://stream.rcs.revma.com/yw6n9fgsyp3vv
