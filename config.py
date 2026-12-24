@@ -10,7 +10,7 @@ common_params = {
     "hidebroken": "true",
     #"codec": "MP3",
     #"limit": 5000,
-    "limit": 50,
+    "limit": 2000,
 }
 
 
@@ -18,14 +18,12 @@ stations_list = {
     "top_votes": {
         "API_URL": API_TOPVOTE_URL,
         "hidebroken": "true",
-        #"limit": 1000
-        "limit": 100
+        "limit": 1000
     },
     "top_click": {
         "API_URL": API_TOPCLICK_URL,
         "hidebroken": "true",
-        #"limit": 1000
-        "limit": 100
+        "limit": 1000
     },
     "country_es": {
         "countrycode": "ES",
