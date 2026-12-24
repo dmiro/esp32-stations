@@ -246,10 +246,6 @@ f80d6a8f-9ada-4610-bc19-c94e4c728d6d
 RMN la radio (Gourin)
 https://stream.rcs.revma.com/728qdsm1wepwv
 
-70f341d9-6b5b-41ec-8b1c-df2039f61ac1
-Jazzradio.fr Jazz Manouche
-https://jazz-wr02.ice.infomaniak.ch/jazz-wr02-128.mp3
-
 3ca291c7-8b0d-4a20-8044-df6f45e1f434
 Crooner Radio Michael Buble
 http://croonerradio_michaelbuble.ice.infomaniak.ch/croonerradio-michaelbuble-midfi.mp3
@@ -317,10 +313,6 @@ http://37.59.104.28:8020/radiocalvicitadelle
 191345ea-44ea-44f9-8fc8-00429a539c7d
 NRJ POP
 https://streaming.nrjaudio.fm/oumrai8fnozc?origine=fluxurlradio&aw_0_1st.station=NRJ-Best-Hits-Ever
-
-c231a961-7c5d-403c-a4c0-61325da96d76
-RTL2 Mulhouse
-http://icecast.rtl2.fr/rtl2-1-44-128
 
 8ff1a022-24c2-44b0-9ae6-f377b74bda61
 Chérie FM Rennes
@@ -830,10 +822,6 @@ b2d960e0-c643-4472-9429-ff02a5925372
 Hotmix Blues
 https://streaming.hotmixradio.com/hotmix-blues-en-mp3?provider=radiobrowser
 
-3e54be22-2783-41d7-942b-2e51a6ae6b8c
-Nostalgie
-https://streaming.nrjaudio.fm/oug7girb92oc?origine=fluxradios
-
 06cf0835-3b69-4625-b607-58a8c8697a9f
 FIP Rock
 https://stream.radiofrance.fr/fiprock/fiprock_hifi.m3u8?id=radiofrance
@@ -845,10 +833,6 @@ https://streaming.nrjaudio.fm/ouquzayoeo8p
 887b660f-eae4-45be-8de0-4e606d0a2d51
 NRJ Classic Dance
 https://streaming.nrjaudio.fm/outpzv6ubafg
-
-b7d0e982-f8a1-4c74-97b2-d886b8833abe
-NRJ Pop Rock
-https://streaming.nrjaudio.fm/ou76jwf3s5gi
 
 11e04d24-3d53-4be1-9d2a-46d3277c9980
 Europe 2 Pays de la Loire
@@ -1213,10 +1197,6 @@ https://streaming.nrjaudio.fm/oumrha8fnozc
 36db0642-ae25-4475-bb39-fe4dc407b123
 Music Radio UK Garage
 https://radio.musicradio.ai/listen/music_radio_uk_garage/radio.mp3
-
-d20048b4-7058-452a-be7b-39f5e688acf8
-🕺 Générations Funk
-https://gene-wr05.ice.infomaniak.ch/gene-wr05.aac
 
 c6f50828-73ca-417e-a7e9-acfeafabcf32
 RADIO CLUB 105.7FM
@@ -2030,10 +2010,6 @@ https://radio.shadowfr69.eu/mp3
 Hotmix Electro Dance
 https://streaming.hotmixradio.com/hotmix-electro-dance-en-mp3?provider=radiobrowser
 
-aefcbe21-f203-4678-ad89-3fa6a22a5461
-Nostalgie Disco Fever
-https://streaming.nrjaudio.fm/ou4swshtd2ko
-
 62574eef-971d-41f6-b160-ee7fabc7102f
 NRJ Valenciennes
 https://streaming.nrjaudio.fm/ou8ve8gk7oiu
@@ -2077,10 +2053,6 @@ https://streaming.nrjaudio.fm/ouhseuapu6pb
 0b3d3cee-849e-4d7e-99df-f32b2ba98e8d
 NRJ Relax
 https://streaming.nrjaudio.fm/ougo8irb92oc
-
-7a695b8a-437d-4db5-8389-3347eff277c2
-Playlist Radio
-https://playlist.ice.infomaniak.ch/playlist-192.mp3
 
 e604c36c-7757-40cc-8c35-b9bb9d36a4a8
 NRJ - Taylor Swift
@@ -2586,10 +2558,6 @@ https://europe2.lmn.fm/vr-wr1.mp3?aw_0_1st.playerid=lagardereappVirgin
 Jazz Radio Sunset
 http://jzr-sunset.ice.infomaniak.ch/jzr-sunset.mp3
 
-43a188fd-2459-11e8-91bf-52543be04c81
-Allzic Radio Disney
-http://allzic52.ice.infomaniak.ch/allzic52.mp3
-
 086b5f7d-9c71-4135-8c45-ba7b3a1744c4
 Reggae Arte radio
 https://listen.radioking.com/radio/269104/stream/314461
@@ -2678,10 +2646,6 @@ http://stream.radios-arra.fr:8000/deltafm
 Generations R&B Gold
 http://generations-rnb-gold.ice.infomaniak.ch/generations-rnb-gold.mp3
 
-78f153c2-13d0-4b5b-b51f-d22e5f63ff34
-RFM - La Radio Couleur
-https://stream.rfm.fr/rfm-wr3.aac
-
 79ec7eae-9623-4397-bd62-2926d31d3148
 Hit53
 https://azura.hit53.fr/hit128.mp3
@@ -2689,10 +2653,6 @@ https://azura.hit53.fr/hit128.mp3
 36cd3aa5-11c0-432b-b10a-d5c2939039d4
 ici Armorique
 https://icecast.radiofrance.fr/fbarmorique-midfi.mp3
-
-f5ee613b-e63a-4b0c-8049-3d2d896ea982
-Tonic radio
-http://hit-sport.ice.infomaniak.ch/hit-sport-high.mp3
 
 556bb7f3-ee0c-4bd0-b6a3-ca732951bdcd
 Maritima Radio
@@ -3042,10 +3002,6 @@ b5c3c88f-cef2-43cb-87f6-2c57d81c1827
 Fréquence 3 Urban FLAC
 https://frequence3.net-radio.fr/frequence3urban.flac
 
-4562517b-b092-461f-8878-4e35cd981de9
-France Inter
-https://stream.radiofrance.fr/franceinter/franceinter_hifi.m3u8?id=radiofrance
-
 23f65ff8-5400-4c59-8812-e6614f3766d9
 RDC RADIO COUSERANS
 https://stream.rcs.revma.com/w6u9tk4a6nhvv
@@ -3065,10 +3021,6 @@ https://listen.openstream.co/7148/audio
 9614dca8-0601-11e8-ae97-52543be04c81
 Delta FM Saint-Omer
 http://deltafmsaintomer.ice.infomaniak.ch/deltafmsaintomer-high.mp3
-
-961c8b8a-0601-11e8-ae97-52543be04c81
-France Musique | Concerts Radio France
-http://direct.francemusique.fr/live/francemusiqueconcertsradiofrance-hifi.mp3
 
 39c8120e-021e-4ae3-95f3-be0afb190629
 Nouvo Nova
@@ -3145,10 +3097,6 @@ https://streaming.nrjaudio.fm/ouotrj7nfibk
 4ce3facf-f2e6-455b-832b-77155ab8ee23
 ALOUETTE MAINE ET LOIRE
 https://alouette-angers.ice.infomaniak.ch/alouette-angers-128.mp3
-
-03c97140-ba60-4f41-8b98-b560ca0927cc
-RMC
-https://hls-rmc.nextradiotv.com/no_ssai/128k/media.m3u8
 
 378e44cb-c6be-445e-bcd9-dd6c4fdbd0eb
 #1 Splash Jazz
@@ -3746,10 +3694,6 @@ https://rcbradio.ice.infomaniak.ch/rcbradio.aac
 Mistral FM Toulon
 https://stream.rcs.revma.com/8qmbm350bxcwv
 
-10f3df65-ae00-450d-9a71-4a0a29387f37
-4U Christmas
-https://live.4uradios.com/4uchristmas.mp3?provider=radiobrowser
-
 bf88c37e-d6a9-4ad5-9ae8-e709c027412a
 Music Radio Zumba
 https://radio.musicradio.ai/listen/music_radio_zumba/radio.mp3
@@ -4002,10 +3946,6 @@ https://stream.laut.fm/mathis-fm-le-meilleur-radio
 FG Chic
 http://radiofg.impek.com/fgc.mp3
 
-dfa34222-9b33-43a3-823f-0bfe4a730085
-NRJ Dance
-https://streaming.nrjaudio.fm/ouou7nfibkyn?origine=fluxurlradio&aw_0_1st.station=NRJ-Dance
-
 9d40c483-af16-441c-b496-98e68c77c0e0
 NRJ Techno Story
 https://streaming.nrjaudio.fm/ouvfmzoarp52
@@ -4045,10 +3985,6 @@ http://www.bide-et-musique.com/playlist-hq.m3u
 350e042d-4430-43f1-b820-6a95d5dadfa6
 Up Extra
 http://upextra.ovh:8054/up-extra
-
-be6048be-ebf3-49df-a054-d9bf66cd03e2
-Paroles et Musique
-http://www.pprb.fr:9505/mpd
 
 d397ac76-c69d-4d71-9117-af97435e2196
 FG Disco Funk
@@ -4878,10 +4814,6 @@ a6715751-a078-4e31-9f4f-2d3e90c86e41
 SunKiss
 https://streaming.broadcast.radio/sunkiss
 
-0af72e12-050b-477e-bec9-ed7b5bcb56c6
-Alouette
-https://alouette.ice.infomaniak.ch/alouette-high.mp3
-
 92e9088e-892e-4c1f-9353-d52efa1090bf
 ZENO FM - HYPNOtissimo
 https://stream.zeno.fm/m7rg3ynt9k0uv
@@ -5041,10 +4973,6 @@ https://manager11.streamradio.fr:3315/stream
 993bdc51-a2e4-45c3-8ee5-439cd54413c7
 Tendance Ouest FM Manche
 https://tendanceouest-centremanche.ice.infomaniak.ch/saintlo.mp3
-
-bab3cd1e-cbd2-4ad7-98da-d14e98ae7031
-432hz Radio
-http://stream.zeno.fm/er3nkny6fd0uv
 
 960f27f9-0601-11e8-ae97-52543be04c81
 Radio 6 Dunkerque
@@ -5254,10 +5182,6 @@ d958072c-332c-43b4-a7e2-e47c604274af
 Chérie FM Latino
 https://streaming.nrjaudio.fm/ouq5r7yoeo8p
 
-3d935b47-9e1f-41bc-8755-6599fa118deb
-RFM 80
-http://stream.rfm.fr/rfm-wr4.mp3
-
 33fa8ea6-1e46-433e-b304-34b481384f09
 RADIO VANNES
 https://radio8.pro-fhi.net/radio/9019/stream
@@ -5422,10 +5346,6 @@ fe86154b-6eef-4568-882c-f1524af0555f
 Ultimate World
 https://stream.zeno.fm/f530355g9k8uv
 
-1769df12-0f89-4ffd-9167-6e39b86c852d
-🕺Générations G-Funk
-https://generationsgfunk.ice.infomaniak.ch/generations-g-funk.aac
-
 f48b94f1-c109-4b42-9313-fe393c7dc8a6
 Radionote
 https://s18.myradiostream.com:9948/listen.mp3
@@ -5538,10 +5458,6 @@ https://streaming.nrjaudio.fm/oun374qn5eyc
 Nostalgie Mix 80
 https://streaming.nrjaudio.fm/ouagk2w2dqao
 
-bfa6b0d4-c2bf-4775-8c09-15db34bc8fad
-RADIO PRIMITIVE
-https://streaming.radioprimitive.fr:8443/live.mp3
-
 799f0e27-0310-407f-baa6-5b2ceddb3121
 Voltingradio
 https://stream.zenolive.com/rde7bmy5v2quv
@@ -5581,10 +5497,6 @@ https://streaming.nrjaudio.fm/oumvyy8fnozc
 35110751-10b9-4bd3-988b-6b0c1670482a
 VOLUBILIS (radio)
 https://play.radioking.io/volubilis-radio
-
-960b2feb-0601-11e8-ae97-52543be04c81
-Collines La Radio
-http://collineslaradio.ice.infomaniak.ch/collineslaradio-128.mp3
 
 96145a4e-0601-11e8-ae97-52543be04c81
 Radio VFM
@@ -5662,10 +5574,6 @@ https://manager8.streamradio.fr:2110/stream
 Chérie FM Rap 2000
 https://streaming.nrjaudio.fm/ouv6enoarp52
 
-06c5506c-c532-4913-a928-b7935c3d6a68
-Radio Courtoisie
-https://ice.creacast.com/radio-courtoisie
-
 ff43f946-9bab-4265-9738-3795f138bae6
 NRJ Latino 2026
 https://streaming.nrjaudio.fm/oubqppj25zuw
@@ -5693,10 +5601,6 @@ http://direct.radiopresence.com/radio-presence-figeac
 fdda8d22-9789-40da-a94a-d3edd47621ad
 France Bleu Azur
 https://stream.radiofrance.fr/fbazur/fbazur.m3u8?id=radiofrance
-
-0cae1367-0bdf-4da2-92f2-f755e101f6d7
-NRJ Biarritz
-https://streaming.nrjaudio.fm/oumrcj8fnozc
 
 31a0e5cd-c5f1-49c7-b3c3-d6ef2359d387
 WaveRadio
@@ -5769,10 +5673,6 @@ http://hosting.studioradiomedia.fr:1700/stream
 8620a36e-6d62-40d3-b3af-3b59124845af
 Virage Radio Rock 2000
 http://virage-rock-2000.ice.infomaniak.ch/virage-rock-2000.mp3
-
-a9183d95-50d6-11ea-b877-52543be04c81
-B4B Deep House
-http://www.b4bradio.com/flux/deep-house.m3u
 
 c747f09b-4eb3-40c5-9649-3adab5eef049
 Vertige Radio Gold
@@ -6190,10 +6090,6 @@ https://jzr-saxo.ice.infomaniak.ch/jzr-saxo.mp3
 Fréquence 3+ Reveil 80
 https://hls.net-radio.fr/Frequence3Plus-6/Frequence3Plus-6.m3u8
 
-960e2fdb-0601-11e8-ae97-52543be04c81
-Radio Espérance Louange
-https://esperance.streamakaci.com/louange.mp3
-
 9613c002-0601-11e8-ae97-52543be04c81
 Blackbox @Work
 http://blackboxwork.ice.infomaniak.ch/blackboxwork-128.mp3
@@ -6585,10 +6481,6 @@ http://stream.levillage.org/canalb
 7a52fec5-03eb-4284-8ff0-8d213a6db091
 Jazzradio Soul&Funk
 http://jazzradio.ice.infomaniak.ch/jazzradio-high.mp3?1
-
-f0637b3d-c6ed-4b1a-9719-7bc84752ad9a
-Metropolys Disco Funk
-https://stream.rcs.revma.com/u1atky067wnwv
 
 f5481400-edb1-4c32-8069-8c86f325cb76
 Swing FM
@@ -7302,10 +7194,6 @@ f59905d6-553f-4901-a337-8a5652d2b392
 DC Radio Love
 https://www.dc-radio-love.com/direct.mp3
 
-0ad35804-770d-11e9-8b97-52543be04c81
-RADIO MARIA FRANCE
-http://dreamsiteradiocp2.com:8110/stream
-
 a7f8c3ac-ac95-461a-a14b-f996af505e31
 Mon tout petit France Inter
 https://stream.radiofrance.fr/monpetitfranceinter/monpetitfranceinter_hifi.m3u8?id=radiofrance
@@ -7598,10 +7486,6 @@ http://allzic14.ice.infomaniak.ch/allzic14.mp3
 Radios Libres en Perigord - RLP102.3 - AAC+ 64
 https://direct.radioslibresenperigord.com/rlp.64.aac
 
-4586deba-e8e0-4c7a-a1d0-c8ca4ed4d203
-Lithium radio
-https://a13.my-control-panel.com/listen/lithium_radio/radio.mp3
-
 2ce6131d-b2f1-4ae8-b4f5-1af309cc47bd
 Size
 http://n01.radiojar.com/atr1e8aswa5tv?rj-ttl=5&rj-tok=AAABhBPPq2QAgtFa9ZK1B4aqYA
@@ -7721,10 +7605,6 @@ https://radiola.me/listen/kiss_pop_rock/radio.mp3
 9613a1be-0601-11e8-ae97-52543be04c81
 RCF Nord de France
 http://rcf.streamakaci.com/rcf59.mp3
-
-7da7c343-fdfa-4177-86fb-6278d1f6cccc
-Christmas hits 1
-https://hits1christmas-audiomediaradio.radioca.st/christmas
 
 4a1bbe28-0675-43bb-98dc-fae037b0b026
 Radio FG 98.2
@@ -7997,3 +7877,123 @@ https://radio3.pro-fhi.net/radio/9023/stream.mp3
 9606779e-0601-11e8-ae97-52543be04c81
 RVE
 http://str0.creacast.com/rve
+
+96142496-0601-11e8-ae97-52543be04c81
+100% Radio Souvenirs
+http://100radio-souvenirs.ice.infomaniak.ch/100radio-souvenirs-128.mp3
+
+71e5f2b6-5db6-48dc-9854-6133e07c0a1e
+Crooner Radio Barbra Streisand
+http://croonerradio_barbrastreisand.ice.infomaniak.ch/croonerradio-barbrastreisand-midfi.mp3
+
+94ef185f-4728-4491-92fc-6c692bc3ec69
+Chérie FM Albi
+https://streaming.nrjaudio.fm/ou3i2yuizv6i
+
+12521ebf-65df-4470-ab2f-0134b2e00f86
+RMN
+https://bretagnetv.bzh/concarneau
+
+b4ace4af-6521-430a-aafe-af725da27664
+Rire & Chansons Nouveautés
+https://streaming.nrjaudio.fm/ou3isouizv6i
+
+de83be3e-cbf3-4648-98ec-e47be8be4c9c
+Fun Hits
+https://radio5.pro-fhi.net/radio/9050/stream.mp3
+
+fcad42bb-df4c-4152-8cf8-65104004d94d
+FIP Nouveautés
+https://stream.radiofrance.fr/fipnouveautes/fipnouveautes.m3u8
+
+ff2f925e-2e17-11ea-aa0c-52543be04c81
+Le Mouv'
+http://direct.mouv.fr/live/mouv-midfi.mp3
+
+23a0da86-22d9-4d53-a45e-710974c0c398
+Jazzradio.fr Jazz & Cinema
+https://jzr-wr20.ice.infomaniak.ch/jzr-wr20.mp3
+
+93bd081c-73f2-4e41-8fd9-5521dc7c9f5d
+freetekno.club
+https://stream.freetekno.club/live.aac
+
+961d62cf-0601-11e8-ae97-52543be04c81
+Allzic Radio 4/7 ans
+http://allzic014.ice.infomaniak.ch/allzic15.mp3
+
+b6d5c725-fc13-4d35-8eb6-9e02bd0eb504
+IAradio
+https://iaradio.ice.infomaniak.ch/iaradio-128.mp3
+
+eb69d898-7091-4c54-9eae-b9a9b67b25da
+Ici Drome Ardecche
+http://direct.francebleu.fr/live/fbdromeardeche-midfi.mp3
+
+38dfcfb2-489d-11e9-80ab-52543be04c81
+hitfm reunion 974
+http://hitfm.ice.infomaniak.ch/hitfm-192.mp3
+
+a6274eec-0d41-473f-9a21-15be12f0bfc4
+Chérie FM Alès
+https://streaming.nrjaudio.fm/oupn7pbgddr9
+
+9640407e-3a9d-48fe-922d-ce871426c72c
+NRJ Nîmes
+https://streaming.nrjaudio.fm/ouw8itsk6j4d
+
+8ab1fd95-32e5-4e98-97e0-bc74cedec878
+rire et chansons nouveautés
+http://opml.radiotime.com/Tune.ashx?id=s309197
+
+8a2b1155-d168-454f-a371-b28de13d3ac7
+Flash FM
+https://flashfm2.ice.infomaniak.ch/flashfm2-128.mp3
+
+961d88e9-0601-11e8-ae97-52543be04c81
+Allzic Radio 7-12 ans
+http://allzic16.ice.infomaniak.ch/allzic16.mp3
+
+1c1fd562-6537-4217-b2c1-3f24d90e6a96
+Radio Disney Village
+http://webradio.ice.infomaniak.ch/webradio-128.mp3
+
+8ec13608-23b5-4981-af3f-8683ad6e4062
+ДИКС
+http://95.154.196.37:30861/
+
+a8f85187-1292-4da9-ac1d-86a51301147f
+SWIGG FM
+https://start-adofm.ice.infomaniak.ch/start-adofm-high.mp3
+
+ec2c81db-4a29-4a7f-a7da-47608d0f0c45
+Chérie FM Amiens
+https://streaming.nrjaudio.fm/ou2jmbpw5hs7
+
+5b2928bd-7374-433d-95c5-60a756cfde74
+Rire & Chansons Nouvelle Génération
+https://streaming.nrjaudio.fm/out2kr6ubafg
+
+6dfa3796-9a8d-4dce-85df-d16271ecb650
+Radio Tempête
+https://listen.radioking.com/radio/372772/stream/422929
+
+f7da4ec3-b8df-42fa-a153-b0e0219f8c90
+Frequence tropicale
+https://ecmanager2.pro-fhi.net:1640/stream
+
+4a67190b-0b2b-42d4-ae8e-39338760c459
+ICI 80
+http://icecast.radiofrance.fr/fb100pour100annees80-hifi.aac
+
+88c164a0-9e72-40c6-9b5c-e60f1da7a465
+France Bleu
+https://icecast.radiofrance.fr/fb1071-midfi.mp3
+
+9617b21a-0601-11e8-ae97-52543be04c81
+Generations 2015
+http://generations-thema.ice.infomaniak.ch/generations-thema.aac
+
+a7d3f6fb-9b43-44dd-96cd-f8035d647e50
+France Bleu Alsace
+https://icecast.radiofrance.fr/fbalsace-midfi.mp3
