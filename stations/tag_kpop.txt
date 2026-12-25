@@ -1,0 +1,143 @@
+9898fc31-2d22-4d64-b2f6-d2349edbf9be
+ADBT Radio
+http://217.79.181.61:8000/listen.pls
+
+4959a641-845d-4ceb-9bd5-af58f20e012c
+Photeo Global Beats FM
+https://photeo.fm/api/broadcast/photeo-global/playlist.m3u8
+
+270be28f-9cf6-4b12-8498-e374e7337b3f
+Yggdrasil Radio
+https://yggdrasilradio.com/yggdrasil_ca.pls
+
+1748f193-6d40-4a9e-acbc-e284984c00d0
+K-Pop 24
+https://lux.radio.tvstitch.com/k-pop-sd
+
+37e6f36a-992d-4fd6-b97c-fabf2bc8406a
+Yggdrasil Radio
+https://yggdrasilradio.com/yggdrasil_us.pls
+
+517d1b65-91f6-47be-9832-25862f6e0d7e
+- 0 N - K-Pop on Radio
+https://0n-kpop.radionetz.de/0n-kpop.mp3
+
+7ad3b3f3-802d-4ae4-bc62-dc82881c3a43
+REYFM - #kpop
+https://listen.reyfm.de/kpop_320kbps.mp3
+
+63711d03-a521-4d8f-9b9b-b8576c7ff3f3
+K-Wave Radio
+https://panel-eu-2.radiocast.net/listen/k-wave-radio-359/radio.mp3
+
+0ebbadd2-0a95-4bde-9868-883f21523ae0
+Hotmix K-Pop
+https://streaming.hotmixradio.com/hotmix-k-pop-en-mp3?provider=radiobrowser
+
+80e86ed2-df7c-4378-bda7-4ba5e5aae1bb
+Soshi-Subs
+https://092007.xyz/radio/soshisubs
+
+902fd7d4-bc83-4714-81a7-5e85fe717e1d
+RGMA Asian Pop 101.9 - DWAP
+http://22283.live.streamtheworld.com/MYXFM_SC
+
+57b61666-0387-4732-a99b-0609dc1d36f6
+DFM K-POP
+https://dfm-kpop.hostingradio.ru/kpop96.aacp
+
+aa7c28fc-d0be-47f3-89df-4ed54c8f020d
+Only Hits K-Pop
+https://cdn.onlyhitsradio.net/kpop
+
+8495c4a7-0c66-47b3-acd6-4b957017f610
+KPOP - atomicradio
+https://listen.atomic.radio/kpop.m3u8
+
+5d80c474-9fcb-47dc-87cf-b5bc36862755
+Nexohits radio
+https://azuracast01.sonicpanelradio.com/listen/nexohits_radio/radio.mp3
+
+30afaa67-5f0d-4edb-9661-074b19098dfe
+Asian World Radio Latina
+http://stream.zeno.fm/37hmxgfgzs8uv
+
+e271c4d7-be49-4a65-b025-d13397e17ac0
+Radio Anime Nexus
+http://radio.animenexus.mx:8000/animenexus
+
+74aeee22-8186-4e4f-b1d7-36b635dad886
+Radios 100FM - 100% K-pop
+https://gb25.streamgates.net/radios-audio/100kpop/icecast.audio
+
+0c208882-559e-4a27-80c0-6b0d66464bc5
+96 KOOL FM 
+https://stream.zeno.fm/97qzdqafuqzuv
+
+71769df1-3225-47f9-901c-1e4f7c1f3334
+Radio Anime Nexus
+https://cast.animenexusla.com/radio/8000/animenexus
+
+87b2d880-4792-4fe6-a5c4-4aba7bc79040
+City K-Pop
+https://play.global.audio/citykpophi.aac
+
+b931cfd0-ce31-4bd8-891e-04e40550f3be
+Generacion Kpop
+http://stream9.mexiserver.com:8242/stream
+
+0fc7173f-5106-4c47-9156-621124fb0803
+SBS Love FM
+http://serpent0.duckdns.org:8088/sbs2fm.pls
+
+406b6273-5994-41e2-b130-8014230873db
+_MX2✨
+https://stream.zeno.fm/66gp9qukxaquv
+
+7078d270-62b8-49c3-a729-ad325d60d29c
+SBS PopAsia
+https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web
+
+2973ff08-fb80-4281-8b7a-33bd213b06d4
+juka radio kpop
+https://juka-kpop.stream.laut.fm/juka-kpop?t302=2021-04-01_09-03-35&uuid=6aa06ca0-9a01-407d-91af-155d24c5c405
+
+3e5bf26f-970b-48df-a378-13fbc53d7024
+Conexion Kpop Girls groups
+https://stream.laut.fm/conexiongirlsgroups
+
+03750ff6-6222-4672-8817-864830fac0eb
+Arirang Radio
+http://amdlive-ch03-ctnd-com.akamaized.net/arirang_3ch/arirang_3ch_audio/chunklist_b128000.m3u8
+
+adcea298-ca05-4c19-98ae-ecdf9d855d03
+Happy Radio Chile
+https://a6.asurahosting.com:8840/radio.mp3
+
+1ade2300-f75f-4dcd-aa77-06d276537c0e
+AFN GO HUMPHREYS The Eagle
+http://playerservices.streamtheworld.com/m3u/AFNP_OSNAAC.m3u
+
+721b8f32-8071-4cca-a10f-c999d3b65346
+Exclusively BTS
+https://streaming.exclusive.radio/er/bts/icecast.audio
+
+0ea480ed-bd7a-469e-b050-00c258b65772
+- 0 N - K-Pop on Radio
+https://0n-kpop.radionetz.de/0n-kpop.aac
+
+5d4453e5-d21f-4ab8-8ae5-9d9683162ec2
+Conexion  kpop
+https://stream.laut.fm/conexionkpop
+
+5619972c-f11c-441f-a818-8411d7f0f124
+Kpop Radio
+https://s5.radio.co/s078df1838/listen
+
+7e0188a0-b332-405d-af8f-57da3223369b
+Listen.moe Kpop (MP3)
+https://listen.moe/kpop/fallback
+
+2e53ff8e-1d21-4e04-b0e9-f68257c4e7e9
+Only Hits K-Pop
+https://kpop.onlyhit.us/play

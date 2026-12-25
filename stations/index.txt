@@ -14,7 +14,7 @@ tag_dance.txt
 2000
 
 tag_90s.txt
-1285
+1286
 
 country_us.txt
 2000
@@ -27,3 +27,6 @@ country_fr.txt
 
 country_kr.txt
 101
+
+tag_kpop.txt
+36
