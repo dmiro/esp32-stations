@@ -56,6 +56,9 @@ stations_list = {
     "country_kr": {
         "countrycode": "KR",
         **common_params,
+    },
+    "tag_kpop": {
+        "tag": "kpop",
+        **common_params,
     }
-    
 }
