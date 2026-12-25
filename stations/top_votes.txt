@@ -126,13 +126,13 @@ https://webradio3.tda.dz:8001/ElBahdja_64K.mp3
 100% Radio 80
 http://100radio-80.ice.infomaniak.ch/100radio-80-128.mp3
 
-22f064ab-be27-4e6e-8f34-8d6509c97007
-Chaine 1 القناة الأولى
-https://webradio1.tda.dz:8001/Chaine1_64K.mp3
-
 c6c669a7-6db3-42e2-a38d-02405e882699
 Chillhouse Live
 https://stream.chillhouse-live.com/live
+
+22f064ab-be27-4e6e-8f34-8d6509c97007
+Chaine 1 القناة الأولى
+https://webradio1.tda.dz:8001/Chaine1_64K.mp3
 
 598c4d0e-6b06-43fb-bff4-717c591213a9
 BBC World Service
@@ -338,6 +338,10 @@ https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.we
 KnOOz FM
 http://streaming.knoozfm.net:8000/knoozfm
 
+342a0e53-ab9b-11e9-88f4-52543be04c81
+TranceBase.FM - AAC HD 256k
+http://listen.trancebase.fm/tunein-aac-hd-pls
+
 961a414c-0601-11e8-ae97-52543be04c81
 Cadena SER Radio MADRID
 http://server7.20comunicacion.com:8040/
@@ -345,10 +349,6 @@ http://server7.20comunicacion.com:8040/
 f2d01650-b84f-4d85-aa3f-4c085bf211ff
 Hits 1 Algérie
 https://radio12.pro-fhi.net/listen/whmnrlow/stream
-
-342a0e53-ab9b-11e9-88f4-52543be04c81
-TranceBase.FM - AAC HD 256k
-http://listen.trancebase.fm/tunein-aac-hd-pls
 
 960dc513-0601-11e8-ae97-52543be04c81
 RMF Classic
@@ -426,13 +426,13 @@ http://91.218.212.84:8000/radionv.mp3
 Christmas Vinyl HD
 https://icecast.walmradio.com:8443/christmas
 
-96147fcb-0601-11e8-ae97-52543be04c81
-Chante France 80's
-http://stream1.chantefrance.com/cf-80
-
 d45dff01-bb08-4703-992d-a679a0ba0b05
 Antenne Bayern
 https://stream.antenne.de/antenne/stream/mp3
+
+96147fcb-0601-11e8-ae97-52543be04c81
+Chante France 80's
+http://stream1.chantefrance.com/cf-80
 
 96185693-0601-11e8-ae97-52543be04c81
 Rai Radio 1
@@ -522,6 +522,10 @@ ac15c045-6f16-4021-b35c-00b265b7201d
 Kameme FM
 https://kamemefm-atunwadigital.streamguys1.com/kamemefm
 
+064734c4-5ca8-4b17-b1ad-587e1c2896d6
+Mosaique FM Tarab
+https://radio.mosaiquefm.net/mosatarab
+
 960d031f-0601-11e8-ae97-52543be04c81
 Antenne Bayern - Weihnachtshits
 http://mp3channels.webradio.antenne.de/weihnachts-hits
@@ -533,10 +537,6 @@ http://kpradio.hostingradio.ru:8000/russia.radiokp128.mp3
 c12d8e4d-8b61-41a3-9699-5fdba4554aad
 Huna Aden FM
 https://c30.radioboss.fm:18267/stream
-
-064734c4-5ca8-4b17-b1ad-587e1c2896d6
-Mosaique FM Tarab
-https://radio.mosaiquefm.net/mosatarab
 
 9619f126-0601-11e8-ae97-52543be04c81
 Virgin Radio Classic Rock
@@ -654,6 +654,10 @@ http://jazz-wr10.ice.infomaniak.ch/jazz-wr10-128.mp3
 Diverse FM
 https://carol.epichosts.co.uk:8570/;
 
+0bb1d938-2f1e-4ff5-8c43-2fa25ae65f68
+U RADIO
+https://uradio-aac.ice.infomaniak.ch/uradio.aac
+
 79282606-a5a9-467b-88dc-7a63fc642f80
 On Sport FM
 https://carina.streamerr.co:2020/stream/OnSportFM
@@ -685,10 +689,6 @@ http://dorognoe.hostingradio.ru:8000/dorognoe
 d1dd8875-3a1f-479a-ab5f-8bf37cf3d26b
 BBC World Service (128k)
 http://as-hls-ww-live.akamaized.net/pool_87948813/live/ww/bbc_world_service/bbc_world_service.isml/bbc_world_service-audio%3d128000.norewind.m3u8
-
-0bb1d938-2f1e-4ff5-8c43-2fa25ae65f68
-U RADIO
-https://uradio-aac.ice.infomaniak.ch/uradio.aac
 
 6325b56f-42b9-45d4-8e21-4a3b03791bbf
 WEOW FM 92.7
@@ -798,6 +798,10 @@ https://cast1.torontocast.com:4450/;?type=http&nocache=1745625391
 Radio 9090
 https://9090streaming.mobtada.com/9090FMEGYPT
 
+23c0b3e2-63f0-40a3-9fa1-ff6750c0f216
+Radio Bollerwagen
+http://player.ffn.de/radiobollerwagen.mp3
+
 033fe547-b71c-4ea0-8274-e6522444629c
 Русское Радио
 https://rusradio.hostingradio.ru/rusradio96.aacp
@@ -846,9 +850,9 @@ b6240170-f81f-4fc7-9183-5f9ebbe8b8d8
 NDR 1 Niedersachsen
 https://icecast.ndr.de/ndr/ndr1niedersachsen/hannover/mp3/128/stream.mp3?1728424471708&aggregator=web
 
-23c0b3e2-63f0-40a3-9fa1-ff6750c0f216
-Radio Bollerwagen
-http://player.ffn.de/radiobollerwagen.mp3
+1f900b9a-ea3b-4eac-9505-1df5bef175be
+Люкс FМ 103.1
+http://icecastdc.luxnet.ua/lux_mp3_128
 
 3e225e5d-bc1e-11e8-aaf2-52543be04c81
 Sunshine LIve - Trance (64kbps)
@@ -894,10 +898,6 @@ e5a0255c-1a28-4e9c-8ece-466ed39be2af
 RDS relax
 http://icstream.rds.radio/rdsrelax
 
-1f900b9a-ea3b-4eac-9505-1df5bef175be
-Люкс FМ 103.1
-http://icecastdc.luxnet.ua/lux_mp3_128
-
 9619e894-0601-11e8-ae97-52543be04c81
 TMM 2
 https://listen-msmn.sharp-stream.com/nme2.mp3
@@ -905,6 +905,14 @@ https://listen-msmn.sharp-stream.com/nme2.mp3
 96163b46-0601-11e8-ae97-52543be04c81
 комерсант (Kommersant FM) 93.6 Moscow
 http://kommersant77.hostingradio.ru:8016/kommersant64.mp3
+
+ac0180a1-25fb-4ea6-a8ae-8f1bc5688b49
+Mosaique FM
+https://radio.mosaiquefm.net/mosalive
+
+766a0b33-3936-458b-ab92-db8500dccaf9
+Radio Swiss Jazz (AAC 192)
+https://stream.srg-ssr.ch/srgssr/rsj/aac/192
 
 aea643fa-255a-461d-8a77-d00ddac9036d
 radio złote przeboje
@@ -954,17 +962,9 @@ http://wijayafm.onlivestreaming.net:9880/stream?
 Polskie Radio 24
 http://stream3.polskieradio.pl:8080/;.mp3
 
-ac0180a1-25fb-4ea6-a8ae-8f1bc5688b49
-Mosaique FM
-https://radio.mosaiquefm.net/mosalive
-
 5bd9316b-101d-47d7-9cfe-2b40c687ca00
 shabro
 http://sptt.ir:8000/radio.ogg.
-
-766a0b33-3936-458b-ab92-db8500dccaf9
-Radio Swiss Jazz (AAC 192)
-https://stream.srg-ssr.ch/srgssr/rsj/aac/192
 
 24b4b919-ea81-4e48-8682-ba0fdf9e3a46
 Goldy Mukesh
@@ -989,6 +989,10 @@ https://webradio2.tda.dz:8001/Oran_64K.mp3
 96150c6c-0601-11e8-ae97-52543be04c81
 Chante France Emotion
 http://stream.chantefrance.com/cf-emotion
+
+6058ff93-ee55-407e-9221-c6ad07fd2531
+TechnoBase.FM
+https://listener3.mp3.tb-group.fm/tb.mp3
 
 7c53ff0d-1fd7-49f5-9a63-1c6594de4677
 صوت المقاومة
@@ -1033,10 +1037,6 @@ https://hub.radiostream.pl/stream.pls?radio=8400&type=none&dist=zet&app=none&cod
 964da270-0601-11e8-ae97-52543be04c81
 Радио Русские Песни
 http://listen.rusongs.ru/ru-mp3-128
-
-6058ff93-ee55-407e-9221-c6ad07fd2531
-TechnoBase.FM
-https://listener3.mp3.tb-group.fm/tb.mp3
 
 961f1bea-0601-11e8-ae97-52543be04c81
 Sky Radio Christmas
@@ -1402,6 +1402,10 @@ http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
 1.FM - Always-Christmas Radio
 http://strm112.1.fm/christmas_mobile_mp3
 
+4e84e0ca-3f2b-4376-9448-16124ca2c732
+NPO 2
+http://icecast.omroep.nl/radio2-bb-mp3
+
 9444224b-57a8-4ff4-822d-fadb7fcb14c2
 Antenne niedersachsen
 https://stream.antenne.com/reg01/mp3-192/Web/
@@ -1429,6 +1433,10 @@ http://stream.radioparadise.com/mellow-320
 0e5fd15c-6bfd-407c-b6e9-b54262dba6fb
 Antyradio
 https://n-4-4.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx
+
+2ca459a9-367a-4184-a14b-9a0f67f7ad5c
+Mosaique FM Gold
+https://radio.mosaiquefm.net/mosagold
 
 53a94da3-c8e9-4754-95d8-979b8c5bd7a3
 WDR 5
@@ -1482,10 +1490,6 @@ https://stream.zeno.fm/hiut6cwfoneuv
 RFI Tiếng Việt
 https://rfienvietnamien64k.ice.infomaniak.ch/rfienvietnamien-64.mp3
 
-4e84e0ca-3f2b-4376-9448-16124ca2c732
-NPO 2
-http://icecast.omroep.nl/radio2-bb-mp3
-
 960daa01-0601-11e8-ae97-52543be04c81
 Radioparty.pl Trance Party
 http://trance.radioparty.pl:8015/
@@ -1509,10 +1513,6 @@ http://stream3.polskieradio.pl:8950/;.mp3
 f742a0f3-7bf9-4731-8148-6a16cbe4489e
 Radio Masrawy - مصراوي
 https://9090streaming.mobtada.com/9090FMEGYPT?type=.mp3%2F%3Bstream.mp3
-
-2ca459a9-367a-4184-a14b-9a0f67f7ad5c
-Mosaique FM Gold
-https://radio.mosaiquefm.net/mosagold
 
 d6d379f0-dae0-4827-bdd8-d823bb0fafaa
 Radioactiva 99.7 FM
@@ -1590,6 +1590,10 @@ ffd351fe-219e-4c6e-b14f-9c2e02fbe45e
 Klassik Radio - Live
 https://live.streams.klassikradio.de/klassikradio-deutschland/stream/mp3
 
+c86eed65-a2e3-45fa-a67f-62d98bd91e3a
+Radio Paloma - 100% Deutscher Schlager!
+https://stream.silvacast.com/RPLive/mp3-128/RadioPaloma_Homepage
+
 6f46ab47-2919-4ed5-a70a-9ea0cd739cc2
 FM 100 Pakistan Karachi
 http://162.244.80.118:3024/stream.mp3?ver=349829
@@ -1605,6 +1609,10 @@ http://jazzblues.ice.infomaniak.ch/jazzblues-high.mp3
 4b96ce1a-bb77-4bcc-be59-be493608631e
 BFM Radio (128.mp3)
 https://audio.bfmtv.com/bfmradio_128.mp3
+
+961b7325-0601-11e8-ae97-52543be04c81
+.977 80s
+http://playerservices.streamtheworld.com/pls/977_80.pls
 
 6ad3f6e9-eac9-11e9-a96c-52543be04c81
 Радыё Relax
@@ -1669,10 +1677,6 @@ https://rr-russkijrok.hostingradio.ru/russkijrok96.aacp
 97b1aec1-dad3-4551-8cc5-07965bbcb93f
 Radio RMF FM
 http://www.rmfon.pl/n/rmffm.pls
-
-c86eed65-a2e3-45fa-a67f-62d98bd91e3a
-Radio Paloma - 100% Deutscher Schlager!
-https://stream.silvacast.com/RPLive/mp3-128/RadioPaloma_Homepage
 
 963fa65f-0601-11e8-ae97-52543be04c81
 Antena 1 São Paulo, SP (ZYD823 94,7 MHz FM) [aac]
@@ -1741,10 +1745,6 @@ https://stream.zeno.fm/5bxh2nh0x1zuv
 0d7bc09c-4f39-43cd-8a5a-decae9ca5cb9
 DrGnu - Metal 1
 http://streams.radiobob.de/bob-metal/mp3-192/mediaplayer
-
-961b7325-0601-11e8-ae97-52543be04c81
-.977 80s
-http://playerservices.streamtheworld.com/pls/977_80.pls
 
 283402b5-dc2e-11e9-a8ba-52543be04c81
 Heart UK
@@ -2258,6 +2258,10 @@ https://server1.stweb.tv/rcvos/live/playlist.m3u8
 Araz fm 103.3
 http://s39.myradiostream.com/5458/listen.mp3
 
+f0a47ae7-b935-42ea-87f9-a97873fb584a
+CNR-1 中国之声
+http://ngcdn002.cnr.cn/live/zgzs/index.m3u8
+
 961cc45e-0601-11e8-ae97-52543be04c81
 Radio Love Live New York
 https://streaming.radiostreamlive.com/radiolovelive_devices
@@ -2374,6 +2378,10 @@ https://mdstrm.com/audio/6598b62dded1380470f4e539/icecast.audio
  إذاعة مشاري العفاسي
 https://qurango.net/radio/mishary_alafasi
 
+a09db942-832d-4932-8c05-494e17dc37e0
+CNR-3 音乐之声
+https://ngcdn001.cnr.cn/live/yyzs/index.m3u8
+
 d00d02b5-16cc-11e9-a80b-52543be04c81
 Chocolate FM [calidad móvil-low bandwidth]
 http://streaming5.elitecomunicacion.es:8082/live32.aac
@@ -2466,6 +2474,10 @@ f7986bb3-8584-4aae-933b-2d6ccf8369e1
 Smooth Radio (London, UK) 48k aac+
 http://media-the.musicradio.com/SmoothLondon
 
+1249399d-55fd-4b63-9f78-c7f2b4fbc743
+Hit Radio FFH (105,9)
+https://mp3.ffh.de/radioffh/hqlivestream.mp3
+
 a740cc4c-9563-4fbe-a13f-e7f9e89b7441
 BBC Radio 1 (128k)
 http://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d128000.norewind.m3u8
@@ -2473,6 +2485,10 @@ http://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radi
 f0d6b0a0-a6b7-4574-8921-f581357ea998
 Fairuz فيروز
 https://stream.zeno.fm/xkhnk4vee18uv
+
+1c0f423c-5403-4cf4-9e37-57010ed28b0d
+RMF Disco polo
+http://www.rmfon.pl/n/discopolo.pls
 
 33128b7d-e1b9-46e3-be4d-8515b186a9a2
 90lar turkey
@@ -2489,10 +2505,6 @@ http://gene-wr05.ice.infomaniak.ch/gene-wr05.mp3
 460d2683-8054-4845-9690-05962167c9c7
 OLDSCHOOL HIPHOP
 http://stream.laut.fm/oldschool-hiphop
-
-f0a47ae7-b935-42ea-87f9-a97873fb584a
-CNR-1 中国之声
-http://ngcdn002.cnr.cn/live/zgzs/index.m3u8
 
 717e3749-b9e8-4497-bd6a-61ccec935922
 Deutschlandfunk | DLF | AAC 192k
@@ -2594,6 +2606,10 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_CARTAGENAA
 Радіо Максимум 94.2
 http://icecastdc.luxnet.ua/maximum_mp3_128
 
+98578df5-be42-4583-8dfa-124ab0c8710f
+La FM Bogotá
+https://mdstrm.com/audio/632c9b23d1dcd7027f32f7fe/live.m3u8
+
 960f36b5-0601-11e8-ae97-52543be04c81
 100% NL
 http://stream.100p.nl/100pctnl.mp3
@@ -2649,10 +2665,6 @@ https://smoothjazz.cdnstream1.com/2585_128.mp3
 9e3b0f8e-95d3-11e9-a605-52543be04c81
 NDR 2
 https://www.ndr.de/resources/metadaten/audio_ssl/m3u/ndr2.m3u
-
-a09db942-832d-4932-8c05-494e17dc37e0
-CNR-3 音乐之声
-https://ngcdn001.cnr.cn/live/yyzs/index.m3u8
 
 3098a58b-5e2d-4ed4-8eb9-a38791bcec64
 Yoga Chill
@@ -2734,6 +2746,10 @@ http://stream.sunshine-live.de/live/mp3-192/stream.sunshine-live.de/
 Country 108
 http://tuner.country108.com/;
 
+9612ee33-0601-11e8-ae97-52543be04c81
+Generations R&B
+http://generationfm-slowjam.ice.infomaniak.ch/generationfm-slowjam-high.mp3
+
 7b6aca3d-dfa3-47dd-9f57-820b04c3f339
 FIP
 https://stream.radiofrance.fr/fip/fip.m3u8
@@ -2754,17 +2770,9 @@ https://stream.zeno.fm/88thk459f0hvv
 Onda Cero Malaga
 https://atres-live.ondacero.es/live/delegaciones/oc/malaga/master.m3u8
 
-1249399d-55fd-4b63-9f78-c7f2b4fbc743
-Hit Radio FFH (105,9)
-https://mp3.ffh.de/radioffh/hqlivestream.mp3
-
 6560f39b-7a31-4f77-abf1-8cb9528c51c0
 Radio Retro Bollywood 90s
 https://stream-143.zeno.fm/fdgs82xkzhhvv
-
-1c0f423c-5403-4cf4-9e37-57010ed28b0d
-RMF Disco polo
-http://www.rmfon.pl/n/discopolo.pls
 
 961d7b4f-0601-11e8-ae97-52543be04c81
 HRT HR 2 - Drugi program
@@ -2877,10 +2885,6 @@ http://radioeins.de/stream
 3d3ce0e1-c717-4de0-9059-1e56ea923f6e
 Hawaha Betary - راديو هواها بيطري
 https://s44.myradiostream.com/9204/listen.mp3
-
-98578df5-be42-4583-8dfa-124ab0c8710f
-La FM Bogotá
-https://mdstrm.com/audio/632c9b23d1dcd7027f32f7fe/live.m3u8
 
 39a2f38b-71e5-4687-ad13-7855476af4b1
 102.9 Radio Astral
@@ -3009,10 +3013,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/LOVE972FM_PREM
 835070cd-bf45-4e48-88a4-e9f9a0d7dd9e
 CNR-1 中国之声
 https://lhttp.qtfm.cn/live/15318317/64k.mp3
-
-9612ee33-0601-11e8-ae97-52543be04c81
-Generations R&B
-http://generationfm-slowjam.ice.infomaniak.ch/generationfm-slowjam-high.mp3
 
 9628205d-0601-11e8-ae97-52543be04c81
 Poptarisznya
