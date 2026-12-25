@@ -52,5 +52,10 @@ stations_list = {
     "country_fr": {
         "countrycode": "FR",
         **common_params,
+    },
+    "country_kr": {
+        "countrycode": "KR",
+        **common_params,
     }
+    
 }
