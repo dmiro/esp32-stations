@@ -42,10 +42,6 @@ http://www.shoutcastitalia.com:8016/listen.pls
 Pure Hits RETRO
 https://listen10.as.amplifystreaming.com/listen/pure_hits_retro/retro_128.aac
 
-ab6c05ae-059b-40cd-9ae6-dc0e5eb51dc6
-Saturday Mornings | Stupid Potato
-https://stupidpotato.com/saturday-mornings/live
-
 cd4d298b-92f2-4e69-b267-e1ee2366f7e8
 SFM
 https://stream.rcast.net/68024
@@ -141,10 +137,6 @@ http://95.110.186.253:8020/magic.mp3
 0bad700e-ba3e-4fb1-8311-be5606728c40
 Power88.FM
 https://streaming.live365.com/a52870
-
-b7ba8c86-2dff-49a3-94ea-ed1eaea9e9bf
- STEREO CIEN 1000 (CDMX) - 1000 AM - XEOY-AM - NRM Comunicaciones - Ciudad de México
-https://playerservices.streamtheworld.com/api/livestream-redirect/XHMMFMAAC.aac
 
 9637b894-0601-11e8-ae97-52543be04c81
 Shout-FM Nightclub Stream
@@ -394,10 +386,6 @@ https://streams.paradiso.de/Para-NRW/aac-64/Web/?aw_0_req.userConsentV2=CPw9PgAP
 Box UK (danceradiouk.com) 128k MP3
 http://boxstream.danceradiouk.com/stream/
 
-418a8af7-4b87-4fcd-b772-a5b98f72dd3f
-Jaus90
-https://stream.zeno.fm/e1th9vchbvxuv
-
 b001322c-6797-4b3e-8591-0c30e4a7a66a
 Greatest Hits Radio (East Midlands)
 https://stream-mz.hellorayo.co.uk/net2eastmidlands.mp3?direct=true&aw_0_1st.skey=1602676850
@@ -454,10 +442,6 @@ https://audiostreaming.luz.network/stream/2/;
 antenne Thüringen 90er
 http://stream.antennethueringen.de/90er/mp3-192/
 
-6a26ca98-58b4-4127-8c3d-869564bc672c
-Star 90's
-http://wr12-ice.stream.khz.se/wr12_mp3
-
 6178568a-4b5c-4680-963f-870ca211e43a
 Dave FM
 http://davefmradio.no-ip.org:8000/stream
@@ -493,10 +477,6 @@ https://servidor36-1.brlogic.com:7182/live
 3de4a8df-42bb-4958-bef0-0a73e87d9479
 Greatest Hits Radio (Glasgow & the West)
 https://stream-al.hellorayo.co.uk/clyde2.mp3?direct=true&aw_0_1st.skey=1602676850
-
-02734cfa-5c5b-46f2-85c6-a5a654be7a24
-#TOP 200 DJ CHARTS - JUST MUSIC - DJ REMIX & CHARTS RADIO @ TikTok Charts, Electronic Music, EDM, House, Deep House, Dance Music, Techno & Hypertechno, Top40, Latin Charts, Reggaeton, Urban, HipHop, Club & Party Radio - & LIVE DJ SETS @ Festival Melodic House, Melodic Techno. Best 100 Lounge, Mixed Radio Station @ PartyHits / Schlager Remix Top 50
-https://breakz-high.rautemusik.fm/stream.mp3?ref=DJCHARTSRB
 
 f3ce8da3-a36c-4bc0-88ca-eda21e340871
 Match Guadalajara - 90.3 FM - XHEMIA-FM - Grupo ACIR - Guadalajara, JC
@@ -630,10 +610,6 @@ http://streams.rsa-sachsen.de/90er1000/mp3-192/streams.rsa-sachsen.de/play.m3u
 RadioFunAndMore,RadioFunAndMore
 https://radiofunandmore.sp.radio.fm/stream
 
-e091b911-d18c-4c00-a00e-7d657b47c2d4
-FluxFM 90s Radio
-http://channels.fluxfm.de/90s/externalembedflxhp/stream.aac
-
 310805f2-e352-4972-b82b-9c4003f9204d
 Greatest Hits Radio (Liverpool & the North West)
 https://stream-mz.hellorayo.co.uk/magic1548.mp3?direct=true&aw_0_1st.skey=1602676850
@@ -693,10 +669,6 @@ https://radio.wowzahosting.com/listen/my_oldies_station_today/radio.mp3
 34975b12-c845-4a2f-b39d-5acb25b10855
 Big Beat Radio
 http://s4.citrus3.com:8366/stream
-
-1c01b68c-91a0-44fe-a79d-0c48d301d1d5
-Radio S Rock Ballads
-https://stream.radios.rs:9058/stream
 
 b113dd2f-1ce7-4ee9-a97f-f5e37d3e0864
 Greatest Hits Radio (Norfolk and North Suffolk)
@@ -866,10 +838,6 @@ https://stream.radiofeelgood.ch/feelgood
 Rádio Expres - Best Of 90s
 https://stream.bauermedia.sk/best-of-90s-hi.aac
 
-b6961120-35a8-42fd-a34a-b064a08b28d0
-Radio Rehab
-https://radiorehab.duckdns.org/radio.mp3
-
 af41359d-a763-4e7c-a7b5-dcddde7ef44f
 Greatest Hits Radio (Plymouth)
 https://stream-mz.hellorayo.co.uk/net2plymouth.mp3?direct=true&aw_0_1st.skey=1602676850
@@ -894,14 +862,6 @@ ce59f72c-acc6-4a04-a3ca-cb1d668b7ed5
 Rádio Best FM
 https://stream3.bestfm.sk:8000/aac
 
-962892f6-0601-11e8-ae97-52543be04c81
-Big R Radio - 90s Alternative Rock
-http://bigrradio.cdnstream1.com/5187_128
-
-a3f29375-b2cf-49b1-9241-2a9a9178e1f7
-Greatest Hits Radio (Somerset)
-https://stream-mz.hellorayo.co.uk/net2somerset.mp3?direct=true&aw_0_1st.skey=1602676850
-
 41532bb0-bad7-4375-93db-1f19d4c698cf
 Greatest Hits Radio (South Coast)
 https://stream-mz.hellorayo.co.uk/wave105.mp3?direct=true&aw_0_1st.skey=1602676850
@@ -909,10 +869,6 @@ https://stream-mz.hellorayo.co.uk/wave105.mp3?direct=true&aw_0_1st.skey=16026768
 e2eba979-a5ea-47e1-934d-71436d5f8247
 Rádio Rio Preto Internet
 http://stm3.painelcast.com:7006/
-
-96499a6c-0601-11e8-ae97-52543be04c81
-94 SU FM 94.1 Tegucigalpa
-http://ice42.securenetsystems.net/94SUFM
 
 fd63371f-2620-49ee-88ef-6e2ddfe5b86f
 Radio Energy Cugir
@@ -929,6 +885,10 @@ https://mixiafm.floot.app/_cdn/senal/mixia-fm-es.m3u8
 ae8c9afa-aa64-4d1b-a751-475c9914a43d
 Greatest Hits Radio (South Wales)
 https://stream-mz.hellorayo.co.uk/net2southwales.mp3?direct=true&aw_0_1st.skey=1602676850
+
+2a35cd5e-6340-44f9-99b0-83953b1e25f8
+Rádio Mais Music
+https://srv.radiomaismusic.com.br/listen/radio_recordar/radio.mp3
 
 9638a3a5-0601-11e8-ae97-52543be04c81
 181.FM - 90's Country
@@ -1005,10 +965,6 @@ https://stream-mz.hellorayo.co.uk/net2sussex.mp3?direct=true&aw_0_1st.skey=16026
 1378d991-a369-43a9-a6c9-db52dc055f66
 Radio Amiga 93.3 FM
 http://radiolatina.live:8072/;
-
-78363b80-d1dd-4a4c-9087-6ed976878360
-DrGnu - 80th Rock II
-https://fluxfm.streamabc.net/flx-80er-mp3-320-9596107?sABC=6202qrr6%230%23sorr1p583723p06268o324o2ps5n399q%23fgernzf.syhksz.qr&amsparams=playerid:streams.fluxfm.de;skey:1644355302
 
 962afe61-0601-11e8-ae97-52543be04c81
 Radio Sotenäs
@@ -1342,10 +1298,6 @@ https://live.amperwave.net/manifest/townsquare-kzmkfmaac-hlsc3.m3u8
 - 0 N - Relax on Radio
 https://0n-relax.radionetz.de/0n-relax.mp3
 
-01cdc5fe-19e2-40e7-b51b-f192fffbff1d
-100hitz - 90's Alternative
-http://pureplay.cdnstream1.com/6040_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1OTE4NiwiaXNzIjoidGlzcnYifQ.MLF0T_JezQR4rG8wAnSmznCEsw4KL1TECaKnS2rV2fw%22
-
 a21473af-0d70-4fce-acba-a56c5e6ea249
 Retro Hit Radio
 https://riphel02.radioca.st/stream
@@ -1374,10 +1326,6 @@ http://stream.laut.fm/cocoundjambo.m3u
 Laut.fm/radioparty
 http://stream.laut.fm/radioparty
 
-0206f5d4-90d3-4cdf-9d04-a3ff0ec1a5da
-RadioNev (24x Hits Music Station)
-https://a7.asurahosting.com:8140/radio.mp3
-
 9815961b-c3f7-4fca-b911-bd4ee63c2dfe
 NONSTOPRADIO CZ
 http://stream.nonstopradio.cz:8080/
@@ -1385,10 +1333,6 @@ http://stream.nonstopradio.cz:8080/
 4ba93bae-0658-411c-b070-9931e6d6b0c9
 MAX RADIO STATION
 https://stream.zeno.fm/m2wa8jwb9yivv
-
-d0c489b3-b696-40f5-8e2f-6cee95fa0c3a
-Générations 90
-https://generations-90.ice.infomaniak.ch/generations-90.aac
 
 0a20e557-6861-48e4-b263-a7e7d48aff8b
 RADIO PSR Supermix Nonstop
@@ -1405,10 +1349,6 @@ http://149.13.0.80/energy-90s
 73a9d959-bed2-4a78-907c-19132bb93fb6
 Classique FM 106.5 FM
 https://radio.solumedia.com.ar:8562/;
-
-9638a4fb-0601-11e8-ae97-52543be04c81
-181.FM - 90's Alternative
-http://www.181.fm/stream/pls/181-90salt.pls
 
 6e10ee10-263d-4233-b432-50cc3517f3fe
 Radio Regenbogen Flashback
@@ -1466,10 +1406,6 @@ http://live.radioromance21.ro:9950/stream
 Frühlingsradio
 http://stream.laut.fm/fruehling
 
-0fe6552a-4ff2-4f97-aa40-edf8ca015fc0
-Radio Pig
-https://securenetg.com/listen/station_877/radio.aac
-
 d0e249c5-acee-4e85-a52e-a779303df77c
 Discosound-Radio
 https://stream.laut.fm/discosound-radio
@@ -1497,10 +1433,6 @@ https://solid9.streamupsolutions.com/proxy/wpgqrttp/stream
 88690410-2bda-4759-8111-fabc45c08c22
 Radio Leipzig
 https://edge84.radio.radioleipzig.de/radioleipzig-live/stream/mp3?aggregator=direktlink
-
-6e8c5b86-706f-492b-8de5-63377d775f34
-Barcelona Old Hits - PlexusRadio.com
-https://stream.zeno.fm/c68hx27g22quv
 
 e58e609b-3712-4136-86cf-5ac872192918
 Eurodance-X-Press
@@ -1557,10 +1489,6 @@ https://eu1.fastcast4u.com/proxy/prontofm?mp=%2F1
 963973d1-0601-11e8-ae97-52543be04c81
 1A 90er Hits
 http://stream.1a-webradio.de/saw-90er/mp3-128/radio-browser-1A/stream.mp3
-
-1cc2f669-e64b-4ac5-ac6e-944ccf4be460
-Радио Забытая Кассета
-https://casseta-disco.ru:6275/stream?x=1711899723831
 
 dbc5790a-4b55-4b71-97d9-7751e32b16af
 XERS Radio
@@ -1662,6 +1590,10 @@ aa96c45d-3e1f-4048-90ae-c93f316a0b13
 __MAIN__ by rautemusik (rm.fm)
 https://main-high.rautemusik.fm/?ref=radiobrowser
 
+b9338783-cf79-411e-a79f-377f750afc53
+Classic Country Radio
+http://67.249.184.45:8013/listen.pls
+
 c87b0955-b8a4-4b94-90ff-688b0c1d6d82
 Dare-FM
 http://hydra.cdnstream.com/1552_128?listenerId=874e5aaea897e6a11bc60184f95f9946&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1689285807
@@ -1673,10 +1605,6 @@ https://stream.zeno.fm/axxxe1rs2nhvv
 ac8b0eda-c69b-4f3e-acb7-71666085dc33
 OUI FM ROCK 90's
 https://ouifmrock90s.ice.infomaniak.ch/ouifmnineties.mp3
-
-575c08a2-4325-4173-8373-b922c7438436
-+Radioactivo 98 1/2 (CDMX) - Online - zeno.fm/radio/radioactivo-98-5/ - Ciudad de México
-http://stream-56.zeno.fm/0dede0adz4zuv
 
 a482c901-0de5-410d-892e-395b24e55c97
 95.5 Buzz HD2
@@ -1709,10 +1637,6 @@ https://stream.zeno.fm/pewavgmncv8uv
 846d8d2e-9a5a-4cba-8ea7-fd62bcfeb708
 Fomix
 https://stream.radiofomix.nl/listen/fomix/stream.mp3
-
-b394b97a-bf9c-11e9-8502-52543be04c81
-- 1 A - Classic Rock von 1A Radio
-https://1a-classicrock.radionetz.de/1a-classicrock.aac
 
 d887e8d7-bbe6-4dd2-b9be-f8fe112fc04a
 Sven Braam
@@ -1922,10 +1846,6 @@ https://radiodd.cloud/radio/8000/radio.mp3
 R.SA LIVE Dresden
 http://streams.rsa-sachsen.de/rsa-live-sn-ddn/mp3-192/streams.rsa-sachsen.de/play.m3u
 
-77a5daaf-966e-4bf4-8eaa-cfd10a695394
-NOW 90s00s
-https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
-
 fe49a52e-8985-44cd-bbce-745fe0ee2874
 Radio Capital TiVù
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
@@ -1977,10 +1897,6 @@ https://radyodejavu.80.yayin.com.tr/stream
 b5cf3dc7-88ce-4fec-b49b-b3512537fb74
 Shuffle Radio
 https://artemis.streamerr.co/listen/shuffleradio/radio.mp3
-
-6c8eb60f-bbda-487e-a173-ed919c263ed6
-Radio Sauerland
-https://edge65.streamonkey.net/wf-radiosauerland/stream/mp3
 
 aa2c5630-a5b6-41f8-8a13-a0193fcfbd8f
 Life Radio Greatest Hits
@@ -2082,10 +1998,6 @@ https://c4.auracast.net/radio/8050/radio.mp3
 Radio Austral
 https://archi-us.digitalproserver.com/austral.aac
 
-937d0390-6e24-40df-8239-eab94434f830
-Radio Sonora 104.5 FM
-http://190.5.147.67:8000/radiosonora
-
 20c21c03-349a-447f-b54b-3f1630d9a41a
 DrGnu - Prog Rock Classics
 http://streams.radiobob.de/progrock/mp3-192/mediaplayer/
@@ -2166,10 +2078,6 @@ http://stream.radioantritt.hu:8000/Antritt
 2000staFM
 https://s3.unlimitedradiohosting.com/stream/two-thousand-on-fm
 
-a7a10889-e3af-4085-b800-1868e8cc8085
- ALTERNATIVA BY MIX (CDMX) - Online - Grupo ACIR / iHeart Radio México - Ciudad de México
-https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR12_s01AAC.aac
-
 86d70b67-a9bc-4c0c-8b41-dfcaf5415d90
 Conexión X
 https://video.mediawebchile.com:8116/stream
@@ -2238,10 +2146,6 @@ e06fb182-e1fe-4920-ab98-0c7b1e3b7d4a
 Energy NRJ Bulgaria 90s Only (AAC 128)
 https://play.global.audio/energy-90shi.aac
 
-e160390d-2e3a-42b0-8bdc-eb0d8be48d7b
-Exclusively Backstreet Boys
-https://streaming.exclusive.radio/er/backstreetboys/icecast.audio
-
 d9f4701e-3058-11e9-8f31-52543be04c81
 Halbtrocken Radio
 http://stream.laut.fm/halbtrocken-radio
@@ -2265,10 +2169,6 @@ https://danubiusradio.hu/danubius_HiFi.m3u
 c000105f-94b9-438c-9c16-8f6e66bab6f2
 90 Hits
 https://stream.pcradio.ru/shitsradiopcradio90-hi
-
-213abeab-b8d2-4057-b570-5a6143607b2c
-Radio Seefunk
-https://webradio.radio-seefunk.de/
 
 5051abf0-2a74-40be-ba0c-2164d5a4c110
 90s90s - TECHNO - ESSENTIALS
@@ -2358,10 +2258,6 @@ https://stream-10.pmteurope.com:8040/stream
 Vömba FM
 https://c4.radioboss.fm:18123/live
 
-30e6aa70-cf8c-44b2-9492-7605a57c2dae
-Радио Гармония
-https://online.garmoniyafm.com/listen/garm/256
-
 88397f70-fe8d-4399-ba30-dfefbd275227
 538 90s AAC
 https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR21AAC.aac
@@ -2438,10 +2334,6 @@ http://s8.iqstreaming.com:8010/stream
 antenne Thüringen  "live on air"
 http://stream.antennethueringen.de/live/mp3-192/
 
-d3e5f137-0149-4057-bba3-536074de5801
-ЯН.ФМ Диско 90х РФ
-https://stream.laut.fm/radio90s
-
 be3695a5-ae70-44c6-9ba9-4afed7675083
 90's Hits Radio FM
 http://67.249.184.45:8022/listen.pls
@@ -2474,10 +2366,6 @@ https://premium.streams.gr:2200/sc/rareradio/stream
 RPR1. 90er Dance
 https://streams.rpr1.de/rpr-90erdance-128-mp3?usid=0-0-H-M-D-60
 
-c87339e0-c556-4ed5-9ef2-4dd176cabbb0
-__90S__ by rautemusik (rm.fm)
-https://90s-high.rautemusik.fm/?ref=radiobrowser
-
 e343beb4-b151-415a-81ee-cb85823bd569
 MDR JUMP
 https://radio-hls.mdr.de/hls/live/2112904/mdr-284320-0-hls/index.m3u8
@@ -2490,9 +2378,9 @@ c44f9491-ad04-4bbb-8a78-d0d2c3365026
 Classic Radio
 http://nr1.newradio.it:9204/stream
 
-960dd1cb-0601-11e8-ae97-52543be04c81
-CHBM "Boom 97.3" Toronto, ON
-http://newcap.leanstream.co/CHBMFM
+17686756-caaa-4d2d-9fd2-f4cad80a14ee
+livezwei
+https://stream.laut.fm/livezwei
 
 9881822d-40e7-4ebb-93c7-3d888b623d47
 Rádio Chaveco 
@@ -2598,10 +2486,6 @@ cdee8cce-44ed-48f7-90fc-13ac2ed90b27
 Sonora
 https://qolradio.com/live-do
 
-960dfbb7-930c-4ee1-a461-ffa3e6f556aa
-Radio Sonora 104.5 FM
-http://190.5.147.67:8000/radiosonora.m3u
-
 ebd3f555-7a08-41f0-8637-3d6b4343e80b
 Angular Stereo 97.2 FM
 https://colombiawebs.com.co/proxy/juanpabl/stream
@@ -2654,10 +2538,6 @@ ca676956-a871-4a96-b5dc-4d7c744bd1b8
 MDR SACHSEN-ANHALT Stendal
 https://radio-hls.mdr.de/hls/live/2112895/mdr-284290-3-hls/index.m3u8
 
-960c2ab1-0601-11e8-ae97-52543be04c81
-Hitrádio Devadesátka
-http://ice.abradio.cz/hit90128.mp3
-
 60519ccc-19fe-438c-a1ee-c10548929beb
 Radio Regenbogen 90er
 https://stream.regenbogen.de/90er/mp3-128/radiobrowser
@@ -2681,10 +2561,6 @@ http://stream.sunshine-live.de/sp5/mp3-128/stream.sunshine-live.de/
 084c6e02-f208-439b-aa1b-103ce95be54e
 RPR1. Webradio
 https://stream.rpr1.de/webradio/mp3-128/radiobrowser
-
-960761d5-0601-11e8-ae97-52543be04c81
-.977 90s
-http://playerservices.streamtheworld.com/pls/977_90.pls
 
 e458e630-022f-4664-9049-5392587786d8
 Valori Românești Radio
@@ -2737,10 +2613,6 @@ https://stream-icy.bauermedia.pt/m80.aac
 0c62e320-84ab-403d-87d6-3c6aaebb27cc
 90s90s Soul RNB
 http://streams.90s90s.de/soulrnb/mp3-192/radiode/
-
-9a957869-dfa5-4e62-9b5e-974fcda884ed
-Radio OldHit
-https://oldhit.org:8000/
 
 684c64d4-9c62-40cf-b330-5637be5f838f
 Chat R�dio
@@ -2850,10 +2722,6 @@ d5f4c78c-1d89-403c-b72c-1b9cf75e8cd2
 Outworld Fleet Radio
 https://streaming.live365.com/a13714
 
-96124d29-0601-11e8-ae97-52543be04c81
-94,3 rs2 90's
-http://stream.rs2.de/rs2-90er/mp3-128/internetradio/
-
 bf2c0f68-a97e-4f53-a453-e7a1c22254c0
 CHBW 94.5 "Rewind Radio" Rocky Mountain House, AB 
 https://stream.jpbgdigital.com/CHBW/HEAAC/48k/playlist.m3u8
@@ -2938,10 +2806,6 @@ d06c20f1-9ad7-4299-9b8a-96fe5d433861
 90-Е
 https://stream.pcradio.ru/eradiopcradio90_2-hi
 
-2e0dc72a-7adf-49f5-aa7d-d6212175e6c5
-+Exclusively Shakira
-https://streaming.exclusive.radio/er-app/shakira/icecast.audio
-
 2eb192c9-10fc-4198-a7f7-bc0998e726df
 Radio Back in Itime
 https://stream.laut.fm/back_in_time?ref=radiode
@@ -2965,10 +2829,6 @@ https://sc.mpbnl.nl/radio2.mp3
 5b1ea057-5612-4ee0-8159-0b2dbe10beb1
 Getarum Radio
 https://stream.clever-host.ro/8010/stream
-
-c909cf02-6e78-40dc-b4c2-0e1d11755cc0
-Exclusively John Denver
-https://streaming.exclusive.radio/er/johndenver/icecast.audio
 
 070c4663-15b0-4a3c-bbd0-d46113fa5c3b
 Euro Nation
@@ -3250,10 +3110,6 @@ ce72ed25-202f-4e8d-9198-998a16c6be59
 DAX FM RADIO
 http://master.shoutcast.com:8000/dax-fm
 
-d8d43926-79a6-4ccc-a396-c483ff6a013d
-Хіт ФМ Найбільші хіти 
-http://online.hitfm.ua/HitFM_Best
-
 d32d0cec-7ca5-41eb-8807-999bc19c3012
 Mega FM (Villahermosa) - 94.9 FM - XHTVH-FM - CORAT (Comisión de Radio y Televisión de Tabasco) - Villahermosa,  Tabasco
 https://streamingcwsradio30.com/8262/stream
@@ -3265,10 +3121,6 @@ https://equinoxradio.app/stream.mp3
 84054769-d5b3-4ec7-a51f-5f89bf359c28
 Radio 021
 https://sv14.hdradios.net:8868/stream
-
-c8abb9df-2e84-4c9e-9752-9e1c34694cac
-Exclusively The Kinks
-https://streaming.exclusive.radio/er/thekinks/icecast.audio
 
 f86d4ad2-4fad-49ad-bdfe-7f2cc8ec3597
 Galattica FM
@@ -3322,10 +3174,6 @@ https://cast.iplayradio.net/listen/locoradio/stream
 Radio Irene
 http://centauri.shoutca.st:8402/;stream.mp3
 
-d21726ed-280f-4396-b39f-88af899f2508
-Alpha FM Floripa 91.3 -
-https://www.radios.com.br/play/playlist/26125/listen-radio.m3u
-
 1d280074-b514-4609-b584-8ce792ebaaa2
 Happy Rave Radio
 https://happyrave-rex.radioca.st/stream
@@ -3337,10 +3185,6 @@ https://radio.hearme.fm:8050/stream
 23d347fd-0ce1-47f3-a13d-7b910fdc1956
 Vintage 94.1 HD2 Culiacán
 https://audiostreaming.luz.network/stream/8/;
-
-2f192e8a-c8d6-45b8-a9f3-444af84275e7
-Легенды FM
-http://live.legendy.by:8000/legendyfm
 
 3c631c6a-55c0-4363-85ea-8d97fc634f95
 LocaFM 90's
@@ -3401,10 +3245,6 @@ https://stream.deventerrtv.nl:8443/stream
 5c663d47-2e30-4b3b-9e84-ed9a2fd4ef84
 D.R.S. FM
 https://drs953.live24.gr/drs953
-
-696dd628-51a3-4629-b3dc-c4998d538ac5
-RADIO SYLT
-https://stream.autozugradio-sylt.de/autozugradio-blau/mp3-192?ref=radio-browser
 
 66995d08-1a9b-4a26-8546-fed243be5178
 Radio Zero NoVanta
@@ -3510,10 +3350,6 @@ https://carina.streamerr.co:8178/dejavuradio?type=http&nocache=297
 107.9 LITEFM
 https://live.amperwave.net/manifest/townsquare-kxltfmaac-hlsc3.m3u8
 
-a627e7d9-6152-4a0e-8533-0cc22ab80491
-Retro FM
-https://stream.skymedia.ee/live/RETRO
-
 59a6c693-2394-4ba7-b517-885645ad6ee6
 92.1 The X!
 https://streaming.live365.com/a05267
@@ -3581,10 +3417,6 @@ https://streamingned.com:7084/stream
 19fbad4f-b4f7-4bc2-8c5f-3f7f443ce25c
 RADIOOHNENAMEN
 http://stream.laut.fm/radioohnenamen.m3u
-
-ec4801d4-e0bd-46a1-831e-838dd239c4d4
-Yammat FM Romantic Rebels & Pop Waves
-https://stream.yammat.fm/listen/romantic_rebels__pop_waves/radio.mp3
 
 ac5fe931-8ff7-4802-8ca0-205932a62e1b
 Totally RAD Radio
@@ -3778,10 +3610,6 @@ b880d5ad-16b9-44f3-9757-87ee54d489bb
 Free FM Bucarest
 https://rocafmadrid.radioca.st/
 
-3b6c157c-b7ad-4c8b-97b8-e638fbe446ec
-FM del Lago 92.1
-https://playerservices.streamtheworld.com/api/livestream-redirect/FM921_56.mp3
-
 4b4c85ec-334c-4454-9eb0-6ed497f02f4b
 NRJ+ (Belgique)
 https://stream.rcs.revma.com/1a6hdnzbebuvv
@@ -3890,10 +3718,6 @@ ed1d2dae-a530-46d5-83b4-1002795bb54c
 Classic Hits - Éxitos que no pasan de moda
 https://stream-151.zeno.fm/7st5b8derm0uv?
 
-f3187b78-1dfb-42c7-ba27-bdba34cbdf94
-## CLUB CHARTS - TOP 100 CLUB CHARTS - DJ CHARTS - CLUBBING HITS - DANCE - TECHNO - RAVE - EDM - HOUSE - TECHHOUSE - REMIX - TRANCE - HARDSTYLE - MINIMAL - IBIZA - CHILLOUT - URBAN - HIP HOP - RNB - LATIN RADIO
-https://breakz-2012-high.rautemusik.fm/?ref=rb-clubcharts26
-
 3630e4a3-c1b5-46f1-b828-3cadc072427f
 Namoro Web Rádio
 https://stream.namorowebradio.com.br/listen/namoro_webradio/namorowebradio.aac
@@ -3938,6 +3762,10 @@ https://streams.radioskonto.lv:8443/skonto-70-80-90
 DivingRadio (laut.fm/diving)
 http://stream.laut.fm/diving
 
+ab6c05ae-059b-40cd-9ae6-dc0e5eb51dc6
+Saturday Mornings | Stupid Potato
+https://stupidpotato.com/saturday-mornings/live
+
 59afc15e-c58a-4cd3-bbfe-b638cb86b492
 102FM Anthology
 https://ecmanager4.pro-fhi.net/102fmanthology
@@ -3954,9 +3782,9 @@ https://eu4.fastcast4u.com/proxy/bondpley/stream
 Athens Free Radio
 http://n12.radiojar.com/e206r95qsp8uv?rj-ttl=5&rj-tok=AAABhMPbz3sAf9_4FoIJiUmkoA
 
-e94afa1a-0f96-4a57-8b97-112bb5cd348d
-# Aktuelle HITS - 24H NON-STOP MUSIC - DANCE & DJ MIX RADIO @ TikTok Hits, Ibiza House, Sunset Lounge, Melodic Music, EDM, Deep House, Dance Music, Techno & Hypertechno, Rave Charts, Top 40 Charts, Latin, Reggaeton Music, Moombahton, Urban Hits, HipHop, Party & Clubbing Radio, Trending Chartmusic, R&B, Urban, Mixtape - & LIVE DJ SET
-https://breakz-2012-high.rautemusik.fm/?ref=radiobrowser-akthits
+b7ba8c86-2dff-49a3-94ea-ed1eaea9e9bf
+ STEREO CIEN 1000 (CDMX) - 1000 AM - XEOY-AM - NRM Comunicaciones - Ciudad de México
+https://playerservices.streamtheworld.com/api/livestream-redirect/XHMMFMAAC.aac
 
 5c300571-e688-4e58-89b7-aba261f8cdc3
 RADIO DANCE anni 90
@@ -3965,10 +3793,6 @@ https://radiodance.streamingmedia.it/it.aac
 a5cabe73-b627-469c-a768-ce92977465da
 AceRadio - 90s Alternative Rock
 https://bigrradio.cdnstream1.com/5107_128
-
-1e4bb448-ad37-4088-938f-01fccc304489
-Tipik à l'ancienne (RTBF)
-http://radio.rtbf.be/tipik-al/mp3-128/rb
 
 4fa59f97-5076-4552-93b8-c215a1579ff6
 Plus Radio '90
@@ -3982,13 +3806,13 @@ a1382ead-1c26-4ba7-a431-c5e17fb4e577
 Rádio KIKS - Big 90s
 https://online.radiokiks.sk:8000/kiks_big90s.mp3
 
-41451362-28e4-4dcb-a40d-57fed44698a4
-PulsRadio - 90
-https://sc4.gergosnet.com/puls90HD.mp3
-
 e2bba5e4-671e-4d79-abfc-ea9d80429a6e
 Radio Italia Anni 60 (Emilia-Romagna e Marche)
 https://ice04.fluidstream.net/ria60_bo.mp3
+
+418a8af7-4b87-4fcd-b772-a5b98f72dd3f
+Jaus90
+https://stream.zeno.fm/e1th9vchbvxuv
 
 5510a329-73a6-4ae8-8436-f303f8ba1b5c
 Radio Regenbogen Südbaden
@@ -3998,6 +3822,10 @@ https://stream.regenbogen.de/freiburg/mp3-128/radiobrowser
 NiUS
 https://nius--di--nacs-ais-lgc--0a--cdn.cast.addradio.de/nius/live/mp3/high
 
+6a26ca98-58b4-4127-8c3d-869564bc672c
+Star 90's
+http://wr12-ice.stream.khz.se/wr12_mp3
+
 4847c442-5b19-47d4-9329-61a8db1c8b38
 Tendance Radio
 https://live.csenet.ovh/listen/tendance/radio.mp3?t=1793112897125
@@ -4006,6 +3834,10 @@ cebdc9cd-f8a5-42cf-a6b5-1a0d7d794a8a
 Hebigat Radio
 https://radio.didaskitchen.com/stream.flac
 
+02734cfa-5c5b-46f2-85c6-a5a654be7a24
+#TOP 200 DJ CHARTS - JUST MUSIC - DJ REMIX & CHARTS RADIO @ TikTok Charts, Electronic Music, EDM, House, Deep House, Dance Music, Techno & Hypertechno, Top40, Latin Charts, Reggaeton, Urban, HipHop, Club & Party Radio - & LIVE DJ SETS @ Festival Melodic House, Melodic Techno. Best 100 Lounge, Mixed Radio Station @ PartyHits / Schlager Remix Top 50
+https://breakz-high.rautemusik.fm/stream.mp3?ref=DJCHARTSRB
+
 9640d060-0601-11e8-ae97-52543be04c81
 Radio 80 - Forever Young
 http://nr11.newradio.it:9208/stream
@@ -4013,6 +3845,14 @@ http://nr11.newradio.it:9208/stream
 ee6043f7-124d-4f20-b020-c1a77ca8383e
 Technolovers EURODANCE
 https://stream.technolovers.fm/eurodance?ref=radiobrowser
+
+e091b911-d18c-4c00-a00e-7d657b47c2d4
+FluxFM 90s Radio
+http://channels.fluxfm.de/90s/externalembedflxhp/stream.aac
+
+1c01b68c-91a0-44fe-a79d-0c48d301d1d5
+Radio S Rock Ballads
+https://stream.radios.rs:9058/stream
 
 21ceda94-e367-4343-8979-8dbd5ceb9b8b
 Paradise Radio
@@ -4034,10 +3874,6 @@ https://stream-158.zeno.fm/29pmsm3w968uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI
 Radio Victoria
 https://streamer1.radiovictoria.be/
 
-96496f03-0601-11e8-ae97-52543be04c81
-NDR 2 (Hamburg)
-http://www.ndr.de/resources/metadaten/audio/m3u/ndr2_hh.m3u
-
 23709504-b6a0-429c-b19a-a963aec120bb
 RMF 90s + FAKTY
 http://31.192.216.7/90SF
@@ -4058,13 +3894,29 @@ e455cc17-efcf-4575-8a3c-42feee4412a6
 Nostalgia Radio
 https://live.radionostalgia.ro:8443/nostalgia.aac
 
+b6961120-35a8-42fd-a34a-b064a08b28d0
+Radio Rehab
+https://radiorehab.duckdns.org/radio.mp3
+
+962892f6-0601-11e8-ae97-52543be04c81
+Big R Radio - 90s Alternative Rock
+http://bigrradio.cdnstream1.com/5187_128
+
 fd13051d-40ec-11e9-aa55-52543be04c81
 - 0 N - Classic Rock on Radio
 https://0n-classicrock.radionetz.de/0n-classicrock.aac
 
+a3f29375-b2cf-49b1-9241-2a9a9178e1f7
+Greatest Hits Radio (Somerset)
+https://stream-mz.hellorayo.co.uk/net2somerset.mp3?direct=true&aw_0_1st.skey=1602676850
+
 1b5d23b1-3102-4e32-a1a4-f4a40470a85d
 Music Vault FM
 https://stream.zeno.fm/zqxbxkviipcvv
+
+96499a6c-0601-11e8-ae97-52543be04c81
+94 SU FM 94.1 Tegucigalpa
+http://ice42.securenetsystems.net/94SUFM
 
 728f5651-40ed-11e9-aa55-52543be04c81
 - 0 N - Relax on Radio
@@ -4086,9 +3938,9 @@ fea2cd8e-7242-11ea-b1cf-52543be04c81
 Coco und Jambo
 https://stream.laut.fm/cocoundjambo
 
-fcbbf8f8-71cd-4092-99ba-38c62cd39c62
-RADIO GOODLIFE
-https://gestream.fr/g-radio-hd.mp3
+78363b80-d1dd-4a4c-9087-6ed976878360
+DrGnu - 80th Rock II
+https://fluxfm.streamabc.net/flx-80er-mp3-320-9596107?sABC=6202qrr6%230%23sorr1p583723p06268o324o2ps5n399q%23fgernzf.syhksz.qr&amsparams=playerid:streams.fluxfm.de;skey:1644355302
 
 21262752-1be5-41c5-b4f2-b48dabc68a66
 Pop90
@@ -4101,10 +3953,6 @@ http://stream.vinylhits.dk/vinylmp3
 960daef6-0601-11e8-ae97-52543be04c81
 Hit Radio FFH - 90er (MP3)
 http://mp3.ffh.de/ffhchannels/hqspezial.mp3
-
-3e54b5c3-9ac4-49a9-b9d9-ddf9fa8a201a
-Exclusively Status Quo
-https://streaming.exclusive.radio/er/statusquo/icecast.audio
 
 69e1e6ac-272f-4fb2-9f14-9bab8df14959
 80s Channel (Star 104 / Radiostorm
@@ -4126,13 +3974,25 @@ https://stream.rcs.revma.com/ngcgxpaw5znwv
 1000 90er - laut.fm
 https://100090er.stream.laut.fm/100090er
 
+01cdc5fe-19e2-40e7-b51b-f192fffbff1d
+100hitz - 90's Alternative
+http://pureplay.cdnstream1.com/6040_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1OTE4NiwiaXNzIjoidGlzcnYifQ.MLF0T_JezQR4rG8wAnSmznCEsw4KL1TECaKnS2rV2fw%22
+
 5c56c713-0a21-4906-8166-53c7001c0afd
 Smart Radio City
 https://live.smartradio.city/listen/city/radio.mp3
 
-8042b312-1b60-471b-bf6e-aabdbb4c2512
-Radio Cumbia 90s
-https://emiteradio.com/proxy/cumbia90s?mp=/stream
+0206f5d4-90d3-4cdf-9d04-a3ff0ec1a5da
+RadioNev (24x Hits Music Station)
+https://a7.asurahosting.com:8140/radio.mp3
+
+d0c489b3-b696-40f5-8e2f-6cee95fa0c3a
+Générations 90
+https://generations-90.ice.infomaniak.ch/generations-90.aac
+
+9638a4fb-0601-11e8-ae97-52543be04c81
+181.FM - 90's Alternative
+http://www.181.fm/stream/pls/181-90salt.pls
 
 f3e36179-68fa-11ea-b1cf-52543be04c81
 laut.fm Gta Classics
@@ -4142,6 +4002,14 @@ http://stream.laut.fm/gta-classics
 Rak Radio UAE
 https://stream.chiliradio.app/gulfradio
 
+0fe6552a-4ff2-4f97-aa40-edf8ca015fc0
+Radio Pig
+https://securenetg.com/listen/station_877/radio.aac
+
+6e8c5b86-706f-492b-8de5-63377d775f34
+Barcelona Old Hits - PlexusRadio.com
+https://stream.zeno.fm/c68hx27g22quv
+
 c28035d7-0e4e-11e9-a80b-52543be04c81
 Station Italy
 http://stream.laut.fm/stationitaly
@@ -4149,6 +4017,10 @@ http://stream.laut.fm/stationitaly
 2f26ddb0-70e5-49b4-b328-c03e6d5dfbfd
 LexSquad Radio Station
 https://s1.free-shoutcast.com/stream/18150
+
+1cc2f669-e64b-4ac5-ac6e-944ccf4be460
+Радио Забытая Кассета
+https://casseta-disco.ru:6275/stream?x=1711899723831
 
 5573061e-a938-49a1-ad96-ac45e601e356
 538 Classics AAC
@@ -4161,6 +4033,14 @@ https://breakz-high.rautemusik.fm/?ref=26T40
 2f620fab-2dde-42e6-85af-59f404d7e65d
 Nostalgie Liban 88.1
 https://streaming.nrjaudio.fm/ou76urf3s5gi
+
+575c08a2-4325-4173-8373-b922c7438436
++Radioactivo 98 1/2 (CDMX) - Online - zeno.fm/radio/radioactivo-98-5/ - Ciudad de México
+http://stream-56.zeno.fm/0dede0adz4zuv
+
+b394b97a-bf9c-11e9-8502-52543be04c81
+- 1 A - Classic Rock von 1A Radio
+https://1a-classicrock.radionetz.de/1a-classicrock.aac
 
 f31b8dba-6992-47ed-8b71-33d5a87157cb
 CJUK-FM "99.9 The Bay" Thunder Bay, ON 
@@ -4194,37 +4074,29 @@ http://streams.90s90s.de/rnb/mp3-192/
 Radio Primaton
 http://frontend.streamonkey.net/schweinfurt-primaton
 
-abdea19d-6090-4ee3-a50a-1a519decd3bd
-4ever49radio
-https://playerservices.streamtheworld.com/api/livestream-redirect/4EVER49.mp3
-
 93e769c6-f0a4-4ca7-99fd-ab06eccf3dd7
 YOU FM România
 https://sonic2-rbx.cloud-center.ro/8034/stream
-
-81b052b5-af4c-456b-81c3-dc1c6b8f0e19
-0nlineradio SCHLAGER OLDIES
-https://stream.0nlineradio.com/schlager-oldies?ref=radiobrowser
 
 1964e4d2-1395-4586-9f7f-2c2e91c49497
 Triple M The Border
 https://sa47.scastream.com.au/live/2bdr_128.stream/playlist.m3u8
 
+77a5daaf-966e-4bf4-8eaa-cfd10a695394
+NOW 90s00s
+https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
+
 79e59ecf-ede3-431d-8083-b980dc06ef7a
 SpaceFM Romania -SpaceFM Retro
 https://retro.spacefm.live/listen/spacefm_retro/retro128
 
+6c8eb60f-bbda-487e-a173-ed919c263ed6
+Radio Sauerland
+https://edge65.streamonkey.net/wf-radiosauerland/stream/mp3
+
 c0b0bbf6-6c92-4f34-a6fe-35f9f2759802
 Amsterdam Funk Channel (AFC) low bandwidth
 https://stream.afc.fm/index.html?sid=2
-
-790a61e8-a696-4ab6-aa4b-251df3d99a9c
-90'lar Türkçe Pop
-https://moondigitalmaster.radyotvonline.net/90lar/playlist.m3u8
-
-14026cf4-a234-403a-a8ea-10bf56aea87f
-Positively 1990's
-https://streaming.positivity.radio/pr/posi90s/icecast.audio
 
 674e42a0-fbfc-4a55-a8cb-901b0266b8bb
 Sound Four You -Craiova 128.0 DAB
@@ -4254,13 +4126,9 @@ https://jayhitsradio.stream.laut.fm/jayhitsradio
 Radio Manggarai 88
 https://radiomanggarai88.online/listen/rm88/radio.mp3
 
-2456c34c-527e-430e-9ce0-d29f78af2d63
-JOE 80's & 90's
-https://icecast-qmusicbe-cdp.triple-it.nl/joe_80s_90s.mp3
-
-2614b425-9900-4e45-a639-fc63b7721d5f
-Rádio Bateu Saudade 
-https://kauankubaski.stream.laut.fm/kauankubaski
+937d0390-6e24-40df-8239-eab94434f830
+Radio Sonora 104.5 FM
+http://190.5.147.67:8000/radiosonora
 
 1a0b0f6c-23d2-42ab-9525-32f878a36b7f
 POP FM DK
@@ -4269,6 +4137,10 @@ http://live-bauerdk.sharp-stream.com/popfm128.mp3
 d829242c-3412-44ac-9026-a00128d935bc
 Radio Dancefloor 90s
 https://radiodancefloor.it/dancefloor_pls.pls
+
+a7a10889-e3af-4085-b800-1868e8cc8085
+ ALTERNATIVA BY MIX (CDMX) - Online - Grupo ACIR / iHeart Radio México - Ciudad de México
+https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR12_s01AAC.aac
 
 396507bc-ad96-4057-bde5-dc6688226b5d
 Rewind 94.9
@@ -4286,6 +4158,10 @@ http://rstream.mcot.net:8000/fm1055
 Woods Hit Radio AC
 https://cast4.asurahosting.com/proxy/nigel/stream
 
+30e6aa70-cf8c-44b2-9492-7605a57c2dae
+Радио Гармония
+https://online.garmoniyafm.com/listen/garm/256
+
 588dfba2-86a6-42fd-8957-83f8addc160a
 CKNG-FM "The Chuck 92.5" Edmonton, AB (AAC Stream)
 https://corus.leanstream.co/CKNGFM
@@ -4302,9 +4178,17 @@ e0003598-1219-4680-b304-a88ab9ec55c3
 Hitradio Ohr 90er
 https://frontend.streamonkey.net/fho-hitradioohr90er/aac-stream.m3u
 
-27c3e080-2908-11e9-a80b-52543be04c81
-Virgin Radio Rock '90
-http://icy.unitedradio.it/Virgin_03.mp3
+d3e5f137-0149-4057-bba3-536074de5801
+ЯН.ФМ Диско 90х РФ
+https://stream.laut.fm/radio90s
+
+c87339e0-c556-4ed5-9ef2-4dd176cabbb0
+__90S__ by rautemusik (rm.fm)
+https://90s-high.rautemusik.fm/?ref=radiobrowser
+
+960dd1cb-0601-11e8-ae97-52543be04c81
+CHBM "Boom 97.3" Toronto, ON
+http://newcap.leanstream.co/CHBMFM
 
 09243b37-f6e8-4d93-b46d-332de91562f3
 LiSTNR - 90s Soft Pop (HLS)
@@ -4314,17 +4198,17 @@ befda847-f373-11e8-a471-52543be04c81
 - 1 A - 90er von 1A Radio
 https://1a-90er.radionetz.de/1a-90er.aac
 
+960dfbb7-930c-4ee1-a461-ffa3e6f556aa
+Radio Sonora 104.5 FM
+http://190.5.147.67:8000/radiosonora.m3u
+
 5cb9261c-c3a5-4b08-974c-4c069bdf71ae
 Dance Wave Retro!
 https://dancewave.online/retrodance.ogg
 
-dfcdc7ae-4cb7-4434-a09f-9fdd62cc3fc7
-FLASHBACK FM Nonstop
-https://stream.streambase.ch/ffmnnstp/mp3-192/
-
-4a178489-035b-412e-bc14-d0d2743c0b82
-MDR SACHSEN-ANHALT Magdeburg
-https://radio-hls.mdr.de/hls/live/2112893/mdr-284290-0-hls/index.m3u8
+960c2ab1-0601-11e8-ae97-52543be04c81
+Hitrádio Devadesátka
+http://ice.abradio.cz/hit90128.mp3
 
 d1d3e679-cbbc-4068-b155-84b3b9255f3b
 Radio Victoria Online
@@ -4334,25 +4218,29 @@ http://streamsoymedios.com:8006/stream
 MDR SACHSEN-ANHALT Dessau
 https://radio-hls.mdr.de/hls/live/2112896/mdr-284290-1-hls/index.m3u8
 
+960761d5-0601-11e8-ae97-52543be04c81
+.977 90s
+http://playerservices.streamtheworld.com/pls/977_90.pls
+
 0c6c118e-0fca-4811-baac-1d58f84ee44a
 Radio Candela Mega Classic Hits
 https://c2.radioboss.fm:8487/stream
-
-73e2ad07-cd68-11e9-8502-52543be04c81
-1 Slow-Radio - laut.fm
-https://1slowradio.stream.laut.fm/1_slowradio
 
 9b7f745a-5025-430e-bc79-7226dcaeb35b
 Radio Caroline 259 Gold
 https://happy.radiocaroline.nl/listen/classic_rock/radio128.mp3
 
+96124d29-0601-11e8-ae97-52543be04c81
+94,3 rs2 90's
+http://stream.rs2.de/rs2-90er/mp3-128/internetradio/
+
 e93c991e-e930-4531-8ade-a624b3452e5f
 Classic FM Østjylland
 https://netradio.classicfm.dk/cla8a
 
-c25f4126-6d2b-4150-a2d6-e80c035db6ec
-Radio Brocken 93.5 FM
-https://stream.radiobrocken.de/live-hal-lei/mp3-256/
+2e0dc72a-7adf-49f5-aa7d-d6212175e6c5
++Exclusively Shakira
+https://streaming.exclusive.radio/er-app/shakira/icecast.audio
 
 328563aa-8f11-472b-a191-e684bfe3afec
 80s 90s Absolute Hits
@@ -4362,9 +4250,9 @@ https://live.streamthe.world/absolutehits
 98.5 Retro (San Luis Potosí) - 98.5 FM - XHQK-FM - Cadena RASA - San Luis Potosí, San Luis Potosí
 https://stream.zenolive.com/yms1lgfubmotv
 
-b449c3c0-db5f-4f01-a81e-3bc1c769e188
-West Coast – G-Funk & Hip-Hop
-https://r.bgp.rodeo/listen/west_coast/radio.mp3
+c909cf02-6e78-40dc-b4c2-0e1d11755cc0
+Exclusively John Denver
+https://streaming.exclusive.radio/er/johndenver/icecast.audio
 
 72ea609c-bdcc-4c73-b1c7-8949f35e2a04
 KLOU 103.3 - STL's Best Variety of the 70s, 80s & 90s
@@ -4385,10 +4273,6 @@ https://stream.digital-plus.fr/DP192k.mp3
 5c694204-546d-471b-b043-306e2efe3d25
 Trigger.FM PONY (HD Stream)
 https://hd-radio.ponyradio.de/
-
-7a17dda6-45b5-11e8-8919-52543be04c81
-Classic FM
-http://webradio.classicfm.dk/classichorsens
 
 98b21b7f-ae52-4aa7-a6a6-3d4289d67201
 Radio Elmag Nostalgija
@@ -4414,13 +4298,9 @@ https://play.global.audio:80/radio164
 Radio Energy Cugir - 87,9 FM
 https://sonicssl.namehost.ro/8790/stream
 
-9613b1de-0601-11e8-ae97-52543be04c81
-NDR 2 (Mecklenburg-Vorpommern)
-http://www.ndr.de/resources/metadaten/audio/m3u/ndr2_mv.m3u
-
-289254a9-c68a-4c0c-a712-2df55ea4df31
-Magic Hits Radio
-http://67.249.184.45:8018/listen.pls
+2f192e8a-c8d6-45b8-a9f3-444af84275e7
+Легенды FM
+http://live.legendy.by:8000/legendyfm
 
 5bf1b4f7-7469-4ded-bfe5-b9f9cc7bad1a
 Forever Young+ Radio
@@ -4429,6 +4309,10 @@ https://stream.fyplus.ro/radio.aac
 96165325-0601-11e8-ae97-52543be04c81
 Radio EINS Coburg
 http://rs3.stream24.net/radio-eins.mp3
+
+696dd628-51a3-4629-b3dc-c4998d538ac5
+RADIO SYLT
+https://stream.autozugradio-sylt.de/autozugradio-blau/mp3-192?ref=radio-browser
 
 1878e923-1d74-47dc-8eb6-2ea284fd2604
 G Radio
@@ -4442,6 +4326,10 @@ https://stream-164.zeno.fm/vth4gamdntzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ
 Classic Hits 109
 https://broadcast.classichits109.com/70s-90s
 
+a627e7d9-6152-4a0e-8533-0cc22ab80491
+Retro FM
+https://stream.skymedia.ee/live/RETRO
+
 0aa79477-6f2b-476c-9b29-2c620d6bda14
 Stadtradio 1
 http://stream.stadtradio.at:8000/live
@@ -4453,6 +4341,10 @@ http://89.223.45.5:8000/next-flac
 9fbd9687-3ed2-40b1-ab56-fdd078b1fbee
 Dance Wave Radio
 http://stream.laut.fm/dance-wave-radio
+
+ec4801d4-e0bd-46a1-831e-838dd239c4d4
+Yammat FM Romantic Rebels & Pop Waves
+https://stream.yammat.fm/listen/romantic_rebels__pop_waves/radio.mp3
 
 9241b3f7-f2c2-11e8-a471-52543be04c81
 - 0 N - 90s on Radio
@@ -4470,10 +4362,6 @@ http://cafe80s.eu:8000/bewegungsraum.mp3
 RMC 90
 http://edge.radiomontecarlo.net/rmcweb009
 
-48ec5f27-c7e5-405a-9ddb-b1415f4f4c1d
-RADIO PSR 90er
-https://streams.radiopsr.de/psr-90er/mp3-192/streams.radiopsr.de/play.m3u
-
 243cef8b-f02d-4490-bb02-e094c8aa0393
 1.FM Absolute 90's Radio
 https://strm112.1.fm/90s_mobile_mp3
@@ -4490,6 +4378,10 @@ d4f41697-61c8-4cd5-bcd3-93c0d5248a84
 DrGnu - Metal 2
 https://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971?sABC=6202r2p8%230%23sorr1p583723p06268o324o2ps5n399q%23fgernzf.syhksz.qr&amsparams=playerid:streams.fluxfm.de;skey:1644356296
 
+3b6c157c-b7ad-4c8b-97b8-e638fbe446ec
+FM del Lago 92.1
+https://playerservices.streamtheworld.com/api/livestream-redirect/FM921_56.mp3
+
 9627cfa1-0601-11e8-ae97-52543be04c81
 Radio Salü Kulthits
 http://internetradio.salue.de:8000/top100.mp3
@@ -4498,33 +4390,37 @@ http://internetradio.salue.de:8000/top100.mp3
 AI REVIVAL Radio
 https://stream.airevival.eu/radio.mp3
 
+f3187b78-1dfb-42c7-ba27-bdba34cbdf94
+## CLUB CHARTS - TOP 100 CLUB CHARTS - DJ CHARTS - CLUBBING HITS - DANCE - TECHNO - RAVE - EDM - HOUSE - TECHHOUSE - REMIX - TRANCE - HARDSTYLE - MINIMAL - IBIZA - CHILLOUT - URBAN - HIP HOP - RNB - LATIN RADIO
+https://breakz-2012-high.rautemusik.fm/?ref=rb-clubcharts26
+
 b843da8a-7308-11e9-af37-52543be04c81
 Olympia Classics
 http://streams.olympia-classics.nl/classics
-
-2d57c0e8-7ad8-493e-b6b7-e4063785ff9b
-100hitz - 90's Hitz
-http://pureplay.cdnstream1.com/6056_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1ODgyMywiaXNzIjoidGlzcnYifQ.p0ux4zgs6Xj7dhIr3EqVlXAiEOTKtY7snGxgD55apOM
 
 4fb85d74-cd6c-4e66-833b-ab6d7889cf7c
 FlashBack Radio Lebanon
 https://stream.zeno.fm/p84ztwx4ynhvv
 
-544cd304-d23a-4bc7-9ab2-7576e55dcc49
-Easy 90s
-https://streaming.exclusive.radio/uber/easy90/icecast.audio
+e94afa1a-0f96-4a57-8b97-112bb5cd348d
+# Aktuelle HITS - 24H NON-STOP MUSIC - DANCE & DJ MIX RADIO @ TikTok Hits, Ibiza House, Sunset Lounge, Melodic Music, EDM, Deep House, Dance Music, Techno & Hypertechno, Rave Charts, Top 40 Charts, Latin, Reggaeton Music, Moombahton, Urban Hits, HipHop, Party & Clubbing Radio, Trending Chartmusic, R&B, Urban, Mixtape - & LIVE DJ SET
+https://breakz-2012-high.rautemusik.fm/?ref=radiobrowser-akthits
 
 f3ecef5a-d342-42a1-a59f-c2ba4a5a1394
 - 0 N - Classic Rock on Radio
 https://0n-classicrock.radionetz.de/0n-classicrock.mp3
 
-864f2e75-bf9c-11e9-8502-52543be04c81
-- 1 A - Classic Rock von 1A Radio
-https://1a-classicrock.radionetz.de/1a-classicrock.mp3
+1e4bb448-ad37-4088-938f-01fccc304489
+Tipik à l'ancienne (RTBF)
+http://radio.rtbf.be/tipik-al/mp3-128/rb
 
 3ef378fb-01a6-48f2-80e1-f659e7ac3e4d
 Colombia Pop Rock
 https://play10.tikast.com/proxy/colpoprock?mp=/stream
+
+41451362-28e4-4dcb-a40d-57fed44698a4
+PulsRadio - 90
+https://sc4.gergosnet.com/puls90HD.mp3
 
 4fb411e0-4e84-41b7-b8ec-bb21cbbfbaa4
 Remember4U
@@ -4534,33 +4430,25 @@ https://radio.remember4u.es/live
 Frequence 3 Gold FLAC
 https://frequence3.net-radio.fr/frequence3gold.flac
 
-1b575746-d639-45f9-b4b7-07b8d82b70f9
-Rádio Buteco Sertanejo
-https://stream.zeno.fm/6kumndewqbruv
+96496f03-0601-11e8-ae97-52543be04c81
+NDR 2 (Hamburg)
+http://www.ndr.de/resources/metadaten/audio/m3u/ndr2_hh.m3u
 
 6a3184d6-5f22-44c4-956e-715ec8c0ff88
 DrGnu - Death Metal
 http://streams.radiobob.de/deathmetal/mp3-192/mediaplayer/
 
-961f0ae1-0601-11e8-ae97-52543be04c81
-Radio Italia Anni 60 - Trentino Alto Adige
-http://ice10.fluidstream.net/anni60tn.aac
-
 6e232079-a9af-4765-a1ff-27410a798f94
 Free FM Chill
 https://stream.zeno.fm/fr76gzq1kv8uv
 
-d28e2fc3-2b9e-4a56-a34c-ef139a9dffce
-Rádio Diana – Retro Club
-https://westradio.cz/radio/8000/radio.mp3
+fcbbf8f8-71cd-4092-99ba-38c62cd39c62
+RADIO GOODLIFE
+https://gestream.fr/g-radio-hd.mp3
 
-8754a1df-772e-4a63-a878-fae915d0f132
-Kink 90's
-https://playerservices.streamtheworld.com/pls/KINK_90S.pls
-
-26ec7cd1-e7cc-46af-866a-035f360a7d38
-R.SH Live
-https://streams.rsh.de/rsh-live/aac-64/streams.rsh.de/
+3e54b5c3-9ac4-49a9-b9d9-ddf9fa8a201a
+Exclusively Status Quo
+https://streaming.exclusive.radio/er/statusquo/icecast.audio
 
 90eeaa14-f579-49d6-b7c5-8ff10d506c66
 LITE FM Malaysia
@@ -4598,9 +4486,17 @@ https://stream.nsp.se/P5
 Dimensión Remember Dance
 https://streaming.elitecomunicacion.cloud:8348/stream
 
-8533fd37-760d-11ea-b1cf-52543be04c81
-ITALIA Italia 90
-https://icy.unitedradio.it/um018.mp3
+abdea19d-6090-4ee3-a50a-1a519decd3bd
+4ever49radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/4EVER49.mp3
+
+81b052b5-af4c-456b-81c3-dc1c6b8f0e19
+0nlineradio SCHLAGER OLDIES
+https://stream.0nlineradio.com/schlager-oldies?ref=radiobrowser
+
+790a61e8-a696-4ab6-aa4b-251df3d99a9c
+90'lar Türkçe Pop
+https://moondigitalmaster.radyotvonline.net/90lar/playlist.m3u8
 
 140e101c-068c-45a0-8060-c03cde63743c
 90s90s Christmas
@@ -4614,17 +4510,29 @@ http://listen7.myradio24.com:9000/alexx333.m3u
 Atlántida FM 903
 https://radio.atlantidafm903.com:8020/atlantida_radio.mp3
 
-c94ad96a-be86-4f2d-9b99-cfb5f709a1fc
-Observatorio OGDI Guatemala
-https://radio.forensedigital.gt:8000/stream
+e160390d-2e3a-42b0-8bdc-eb0d8be48d7b
+Exclusively Backstreet Boys
+https://streaming.exclusive.radio/er/backstreetboys/icecast.audio
 
-cad28be0-3d75-4b8a-aef4-a951ff362706
-Radio Dos (2) Costa Rica
-https://s5.radio.co/sd515b7b34/listen
+213abeab-b8d2-4057-b570-5a6143607b2c
+Radio Seefunk
+https://webradio.radio-seefunk.de/
 
-34c801b0-a0fd-4c41-b535-0a636b88eb13
-90s90s Soul & RNB
-https://regiocast.streamabc.net/regc-90s90srnb9791660-mp3-192-2459421
+27c3e080-2908-11e9-a80b-52543be04c81
+Virgin Radio Rock '90
+http://icy.unitedradio.it/Virgin_03.mp3
+
+4a178489-035b-412e-bc14-d0d2743c0b82
+MDR SACHSEN-ANHALT Magdeburg
+https://radio-hls.mdr.de/hls/live/2112893/mdr-284290-0-hls/index.m3u8
+
+9a957869-dfa5-4e62-9b5e-974fcda884ed
+Radio OldHit
+https://oldhit.org:8000/
+
+73e2ad07-cd68-11e9-8502-52543be04c81
+1 Slow-Radio - laut.fm
+https://1slowradio.stream.laut.fm/1_slowradio
 
 76025416-742b-443e-bf73-10fb5201b411
 Old School 94.1 FM
@@ -4634,45 +4542,37 @@ c67374fe-b34a-479f-a644-b97d410026fb
 2day mix radio
 https://2day.2daymixradio.org:8000/radio.mp3
 
-a2624589-8279-4be3-9ea0-514dcd29cef8
-Võmba FM
-https://c4.radioboss.fm:18123/stream.m3u
+c25f4126-6d2b-4150-a2d6-e80c035db6ec
+Radio Brocken 93.5 FM
+https://stream.radiobrocken.de/live-hal-lei/mp3-256/
 
-49c0c51d-f8b1-4a57-bf76-3f27d236a6da
-Virgin Radio Rock ’90
-https://icy.unitedradio.it/Virgin_03.mp3
-
-2887dc93-4c30-4981-8f60-a87d25a4386f
-Static – 90s & 2000s Alt Rock
-https://r.bgp.rodeo/listen/static/radio.mp3
+b449c3c0-db5f-4f01-a81e-3bc1c769e188
+West Coast – G-Funk & Hip-Hop
+https://r.bgp.rodeo/listen/west_coast/radio.mp3
 
 86393845-afcd-11e9-acb2-52543be04c81
 Virage Radio Rock 90
 http://vir-wr01.ice.infomaniak.ch/vir-wr01.mp3
 
-2397f37f-a607-4ffd-9a90-e753afc2a823
-Radio RSG
-http://stream.lokalradio.nrw/444zdbg
+7a17dda6-45b5-11e8-8919-52543be04c81
+Classic FM
+http://webradio.classicfm.dk/classichorsens
 
-f06e4139-30ae-4e08-beeb-0f48202ab149
-Radio Dawne Przeboje
-https://s3.slotex.pl:7052/
+d8d43926-79a6-4ccc-a396-c483ff6a013d
+Хіт ФМ Найбільші хіти 
+http://online.hitfm.ua/HitFM_Best
 
-c74a2258-5120-4c81-9cdb-9eb59fa0216e
-radio SAW 103.3 FM
-https://stream.radiosaw.de/saw-halle-leipzig/mp3-192/
-
-52fec34e-b4fa-4a5a-96cf-e17ffa9bd76d
-Play Radio 91.6
-http://live.playradio.org:9090/FMHD
+c8abb9df-2e84-4c9e-9752-9e1c34694cac
+Exclusively The Kinks
+https://streaming.exclusive.radio/er/thekinks/icecast.audio
 
 89cafb8d-1771-46a5-ba95-87de170be63a
 RBB 88.8
 http://www.rbb888.de/live.m3u
 
-da88f032-a594-4f23-8293-ab8525e75a6e
-DrGnu - Metallica
-http://streams.radiobob.de/metallica/mp3-192/mediaplayer/
+d21726ed-280f-4396-b39f-88af899f2508
+Alpha FM Floripa 91.3 -
+https://www.radios.com.br/play/playlist/26125/listen-radio.m3u
 
 d915596f-84e2-499f-9844-ed7e60c03a93
 P7 Klem (AAC HQ)
@@ -4682,6 +4582,10 @@ https://p7.p4groupaudio.com/P07_AH
 Best of 80s & 90s
 https://live.streamthe.world/80s90s-hits
 
+289254a9-c68a-4c0c-a712-2df55ea4df31
+Magic Hits Radio
+http://67.249.184.45:8018/listen.pls
+
 1b4da95e-e5f9-44fb-9a9d-f86a926e3190
 Radio Yanosik 90's
 https://stream.rcs.revma.com/v4d29stdpbpwv
@@ -4690,6 +4594,10 @@ d19f2b75-f378-4b0c-93bd-0620420302e1
 Remember La Ruta Destroy
 https://radio.ramperdjs.com/stream
 
+48ec5f27-c7e5-405a-9ddb-b1415f4f4c1d
+RADIO PSR 90er
+https://streams.radiopsr.de/psr-90er/mp3-192/streams.radiopsr.de/play.m3u
+
 bfe11797-46ca-47a0-a278-6b20bfc117b0
 Radio Victoria Esbjerg
 https://stream.probroadcast.dk/victoria
@@ -4697,10 +4605,6 @@ https://stream.probroadcast.dk/victoria
 3697eeff-8550-4715-b114-46b0f86cc86f
 Energy NRJ Bulgaria 90s Only (aac)
 http://play.global.audio/energy-90s.aac
-
-c79b6a33-4b8d-4dad-8ad0-a4139e4ebf21
-Radio Disco Party - Disco Impreza
-https://s3.slotex.pl/shoutcast/7046/stream
 
 ddf4aa37-bdb4-44b1-acdf-e1eb5482b767
 Radio Capital
@@ -4714,13 +4618,21 @@ http://protostar.shoutca.st:8370/
 Big R Radio - 80s and 90s Pop Mix
 http://bigrradio.cdnstream1.com/5183_128
 
-c890d43f-cd24-4fd9-adb7-f2aedc80798e
-90.5 Uva (Aguascalientes) - 90.5 FM - XHUVA-FM - Radiogrupo - Aguascalientes, Aguascalientes
-http://201.159.48.106:1407/
+2d57c0e8-7ad8-493e-b6b7-e4063785ff9b
+100hitz - 90's Hitz
+http://pureplay.cdnstream1.com/6056_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1ODgyMywiaXNzIjoidGlzcnYifQ.p0ux4zgs6Xj7dhIr3EqVlXAiEOTKtY7snGxgD55apOM
 
 43f3f332-d3eb-4dae-b89b-a13148e9a513
 PartyFM
 http://stream.partyfm.dk/Party320/
+
+544cd304-d23a-4bc7-9ab2-7576e55dcc49
+Easy 90s
+https://streaming.exclusive.radio/uber/easy90/icecast.audio
+
+864f2e75-bf9c-11e9-8502-52543be04c81
+- 1 A - Classic Rock von 1A Radio
+https://1a-classicrock.radionetz.de/1a-classicrock.mp3
 
 c6ed0be5-21dd-4b03-aa18-0dbc9a0c3f87
 M80 rádio
@@ -4730,10 +4642,6 @@ a79809ec-449b-4c6c-9ef7-55923f5addd9
 La Super Estación Online
 https://stream.zeno.fm/udaw685yezzuv
 
-e81cf293-174e-4936-b3cb-db62decedacd
-70 80 90
-https://rblive.it:8170/radio.mp3
-
 7f7e3c30-08f0-4f52-a0a0-653d5a184800
 Absolute Radio 90s
 http://stream-ar.planetradio.co.uk/absolute90shigh.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992&aw_0_1st.bauer_loggedin=true
@@ -4742,13 +4650,17 @@ http://stream-ar.planetradio.co.uk/absolute90shigh.aac?direct=true&aw_0_1st.play
 Lyca Radio 90s
 https://listen-lycaradio.sharp-stream.com/lyca_radio_90s.mp3
 
-a1616faa-dab5-40a6-a4a7-7ee9644fc38d
-Magic FM 90s Hits
-https://live.kissfm.ro/Magic-90s
+1b575746-d639-45f9-b4b7-07b8d82b70f9
+Rádio Buteco Sertanejo
+https://stream.zeno.fm/6kumndewqbruv
 
-0ae51e4d-6c87-467f-b630-85548b428310
-Magic Party Mix
-https://live.magicfm.ro/magic.party.mix
+961f0ae1-0601-11e8-ae97-52543be04c81
+Radio Italia Anni 60 - Trentino Alto Adige
+http://ice10.fluidstream.net/anni60tn.aac
+
+d28e2fc3-2b9e-4a56-a34c-ef139a9dffce
+Rádio Diana – Retro Club
+https://westradio.cz/radio/8000/radio.mp3
 
 efa7ba84-c61a-44d8-851d-01d340838a19
 Remember VIP Radio
@@ -4762,9 +4674,109 @@ f3081f41-531f-4e38-88bc-8e1a699635c4
 #1 Splash 90s Dance
 https://c6.auracast.net/radio/8090/radio.mp3
 
+26ec7cd1-e7cc-46af-866a-035f360a7d38
+R.SH Live
+https://streams.rsh.de/rsh-live/aac-64/streams.rsh.de/
+
 9719c3de-3975-42d5-b182-0489768d4f96
 Amsterdam Funk Channel
 https://live.afc.fm/
+
+8042b312-1b60-471b-bf6e-aabdbb4c2512
+Radio Cumbia 90s
+https://emiteradio.com/proxy/cumbia90s?mp=/stream
+
+79a03ff6-e304-4426-8496-cf8253084f75
+Radio Arabella Oberösterreich
+https://frontend.streams.arabella.at/arabella-oberoesterreich?aggregator=tunein
+
+fef15546-afe1-4a41-b111-9437a959768d
+Radio Superstar Classics
+https://masterdomains.be:8443/stream/2/
+
+8533fd37-760d-11ea-b1cf-52543be04c81
+ITALIA Italia 90
+https://icy.unitedradio.it/um018.mp3
+
+46f179e9-27f4-11e8-91bf-52543be04c81
+i love radio - hits history
+http://stream04.iloveradio.de/iloveradio12.mp3
+
+14026cf4-a234-403a-a8ea-10bf56aea87f
+Positively 1990's
+https://streaming.positivity.radio/pr/posi90s/icecast.audio
+
+1a830025-a828-47ad-910c-441afca92ce7
+Joy FM Istanbul
+http://21633.live.streamtheworld.com/JOY_FM128AAC.aac
+
+2456c34c-527e-430e-9ce0-d29f78af2d63
+JOE 80's & 90's
+https://icecast-qmusicbe-cdp.triple-it.nl/joe_80s_90s.mp3
+
+2614b425-9900-4e45-a639-fc63b7721d5f
+Rádio Bateu Saudade 
+https://kauankubaski.stream.laut.fm/kauankubaski
+
+c94ad96a-be86-4f2d-9b99-cfb5f709a1fc
+Observatorio OGDI Guatemala
+https://radio.forensedigital.gt:8000/stream
+
+ae7b21fa-e664-4a31-ab98-1cc8c5b12064
+Radyo 45lik yeni
+https://stream.radyo45lik.com:4545/
+
+cad28be0-3d75-4b8a-aef4-a951ff362706
+Radio Dos (2) Costa Rica
+https://s5.radio.co/sd515b7b34/listen
+
+dfcdc7ae-4cb7-4434-a09f-9fdd62cc3fc7
+FLASHBACK FM Nonstop
+https://stream.streambase.ch/ffmnnstp/mp3-192/
+
+34c801b0-a0fd-4c41-b535-0a636b88eb13
+90s90s Soul & RNB
+https://regiocast.streamabc.net/regc-90s90srnb9791660-mp3-192-2459421
+
+a2624589-8279-4be3-9ea0-514dcd29cef8
+Võmba FM
+https://c4.radioboss.fm:18123/stream.m3u
+
+49c0c51d-f8b1-4a57-bf76-3f27d236a6da
+Virgin Radio Rock ’90
+https://icy.unitedradio.it/Virgin_03.mp3
+
+2887dc93-4c30-4981-8f60-a87d25a4386f
+Static – 90s & 2000s Alt Rock
+https://r.bgp.rodeo/listen/static/radio.mp3
+
+f06e4139-30ae-4e08-beeb-0f48202ab149
+Radio Dawne Przeboje
+https://s3.slotex.pl:7052/
+
+c74a2258-5120-4c81-9cdb-9eb59fa0216e
+radio SAW 103.3 FM
+https://stream.radiosaw.de/saw-halle-leipzig/mp3-192/
+
+52fec34e-b4fa-4a5a-96cf-e17ffa9bd76d
+Play Radio 91.6
+http://live.playradio.org:9090/FMHD
+
+c79b6a33-4b8d-4dad-8ad0-a4139e4ebf21
+Radio Disco Party - Disco Impreza
+https://s3.slotex.pl/shoutcast/7046/stream
+
+322576a2-637e-11e8-b15b-52543be04c81
+Energy NRJ Bulgaria 90s Only (ogg)
+http://play.global.audio/energy-90s.ogg
+
+e81cf293-174e-4936-b3cb-db62decedacd
+70 80 90
+https://rblive.it:8170/radio.mp3
+
+8754a1df-772e-4a63-a878-fae915d0f132
+Kink 90's
+https://playerservices.streamtheworld.com/pls/KINK_90S.pls
 
 1b4d2260-d251-45fa-966f-df9ff2f8ed0a
 JOE 80s & 90s
@@ -4774,81 +4786,65 @@ https://streams.radio.dpgmedia.cloud/redirect/joe_80s_90s/mp3
 Radio Tropical 990 AM
 https://stream.zeno.fm/ykvgcdko19btv
 
-5beda89a-3dea-4ee5-88c3-0420ca402bd1
-Ретро FM 90e
-http://retro90.hostingradio.ru:8025/retro90-128.mp3
-
-79a03ff6-e304-4426-8496-cf8253084f75
-Radio Arabella Oberösterreich
-https://frontend.streams.arabella.at/arabella-oberoesterreich?aggregator=tunein
-
-6a5d1e25-f9aa-4e5b-a9b0-5c68a9940f2d
-ABBAradio.com
-https://stream.radio.co/s0489f8245/listen
-
-fef15546-afe1-4a41-b111-9437a959768d
-Radio Superstar Classics
-https://masterdomains.be:8443/stream/2/
-
-5e489ee4-30fe-4933-a0b8-3d739a866d30
-راديو عالبال
-https://albal-lbnet2.radioca.st/stream.mp3
-
-46f179e9-27f4-11e8-91bf-52543be04c81
-i love radio - hits history
-http://stream04.iloveradio.de/iloveradio12.mp3
+5393aed8-68de-4a95-ba15-b2ebf5c6f53a
+Energy 2000
+https://free.rcast.net/73238
 
 bb377e31-b9f0-11e9-acb2-52543be04c81
 NORA Webstream
 http://streams.norawebstreams.de/nora-live/mp3-192/streams.norawebstreams.de/
 
-1a830025-a828-47ad-910c-441afca92ce7
-Joy FM Istanbul
-http://21633.live.streamtheworld.com/JOY_FM128AAC.aac
+c064c241-a2c2-4dd9-b889-b292535397fe
+Rádio Studio Flashback
+https://stream-163.zeno.fm/6gv76f1xruquv?zs=SvdWy-tsTtCXPZ9IZC0ASA
 
-0f5f1741-70a5-4075-8995-836d059fff8e
-  ROCK EN ESPAÑOL: Rock de México, España y Argentina
-https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR20_s01AAC.aac
+2397f37f-a607-4ffd-9a90-e753afc2a823
+Radio RSG
+http://stream.lokalradio.nrw/444zdbg
 
-ae7b21fa-e664-4a31-ab98-1cc8c5b12064
-Radyo 45lik yeni
-https://stream.radyo45lik.com:4545/
+da88f032-a594-4f23-8293-ab8525e75a6e
+DrGnu - Metallica
+http://streams.radiobob.de/metallica/mp3-192/mediaplayer/
 
-7863fbdf-9687-466b-b784-675e898f92e6
-Dance Wave Retro!
-https://dancewave.online/retrodance.aac
+9613b1de-0601-11e8-ae97-52543be04c81
+NDR 2 (Mecklenburg-Vorpommern)
+http://www.ndr.de/resources/metadaten/audio/m3u/ndr2_mv.m3u
 
-459908f6-58d2-438a-ac40-dbac3af8e0b6
-Radio Gaana
-https://sp14.instainternet.com/8044/stream
+499f6465-ca83-4ad4-a4cd-18d625281651
+Remember the music FM 96.6
+https://eu1.lhdserver.es:9041/stream
 
-52821d61-f759-474b-90bf-eed42e7457e7
-RTL Radio - Die besten Hits aller Zeiten
-https://stream.rtlradio.de/rtl-de-beste-hits/mp3-192/
+c890d43f-cd24-4fd9-adb7-f2aedc80798e
+90.5 Uva (Aguascalientes) - 90.5 FM - XHUVA-FM - Radiogrupo - Aguascalientes, Aguascalientes
+http://201.159.48.106:1407/
 
-2eb41659-1b7c-43e5-9b98-36634086a73c
-Radio Jovem Pan 99.1 FM Belo Horizonte
-https://8062.brasilstream.com.br//stream?origem=jovem_pan_site
-
-322576a2-637e-11e8-b15b-52543be04c81
-Energy NRJ Bulgaria 90s Only (ogg)
-http://play.global.audio/energy-90s.ogg
+a1616faa-dab5-40a6-a4a7-7ee9644fc38d
+Magic FM 90s Hits
+https://live.kissfm.ro/Magic-90s
 
 9641528d-0601-11e8-ae97-52543be04c81
 V Radio
 http://202.147.199.100:8000/;stream.nsv
 
-ffef553f-24d9-480b-8870-810da01cf586
-Riverwood Radio (All-Hits) 1
-https://a12.asurahosting.com/listen/riverwood_radio/mp3stream.mp3
+0ae51e4d-6c87-467f-b630-85548b428310
+Magic Party Mix
+https://live.magicfm.ro/magic.party.mix
 
-c064c241-a2c2-4dd9-b889-b292535397fe
-Rádio Studio Flashback
-https://stream-163.zeno.fm/6gv76f1xruquv?zs=SvdWy-tsTtCXPZ9IZC0ASA
+5beda89a-3dea-4ee5-88c3-0420ca402bd1
+Ретро FM 90e
+http://retro90.hostingradio.ru:8025/retro90-128.mp3
 
-db96d521-d1cf-4ce0-8044-e67566361400
-Radio Hotstar
-https://leo.streamerr.co/8004/stream
+6a5d1e25-f9aa-4e5b-a9b0-5c68a9940f2d
+ABBAradio.com
+https://stream.radio.co/s0489f8245/listen
+
+0f5f1741-70a5-4075-8995-836d059fff8e
+  ROCK EN ESPAÑOL: Rock de México, España y Argentina
+https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR20_s01AAC.aac
+
+7863fbdf-9687-466b-b784-675e898f92e6
+Dance Wave Retro!
+https://dancewave.online/retrodance.aac
 
 9d5a5d73-f563-4f60-934d-dc9452e2ea0a
 __80 HITS
@@ -4858,29 +4854,45 @@ http://stream.laut.fm/80sexitos
 Greatest Hits Radio
 https://stream-mz.hellorayo.co.uk/net2national.mp3?direct=true&aw_0_1st.skey=1602676850
 
-499f6465-ca83-4ad4-a4cd-18d625281651
-Remember the music FM 96.6
-https://eu1.lhdserver.es:9041/stream
+2eb41659-1b7c-43e5-9b98-36634086a73c
+Radio Jovem Pan 99.1 FM Belo Horizonte
+https://8062.brasilstream.com.br//stream?origem=jovem_pan_site
+
+5e489ee4-30fe-4933-a0b8-3d739a866d30
+راديو عالبال
+https://albal-lbnet2.radioca.st/stream.mp3
+
+172d8c95-fecd-40b7-af6f-9cdf4e8829e4
+Magic Radio UK
+https://stream-mz.hellorayo.co.uk/magicnational.mp3?direct=true&aw_0_1st.playerid=BMUK_TuneIn&aw_0_1st.skey=7374499933&stationCode=mag
+
+459908f6-58d2-438a-ac40-dbac3af8e0b6
+Radio Gaana
+https://sp14.instainternet.com/8044/stream
+
+52821d61-f759-474b-90bf-eed42e7457e7
+RTL Radio - Die besten Hits aller Zeiten
+https://stream.rtlradio.de/rtl-de-beste-hits/mp3-192/
 
 ce3e9d01-3614-45f2-ae25-93f944005eaa
 0R - 90s || 90s Pop, 90s Hits, Eurodance, Hip Hop, R&B, Grunge, Alternative, Techno, Trance, Dance, Chill, Boyband, Girlband, Pop Rock, Nostalgic
 https://0nlineradio.radioho.st/0r-90s?ref=radio-browser26
 
-0d9fefee-774a-469c-9610-af4cf2615a38
-80s 90s Super Pop Hits
-https://s4.myradiostream.com:7344/listen.mp3?
+ffef553f-24d9-480b-8870-810da01cf586
+Riverwood Radio (All-Hits) 1
+https://a12.asurahosting.com/listen/riverwood_radio/mp3stream.mp3
+
+3a2db9ca-57bd-4fed-ab53-56b40cf18e89
+Radio Retro
+https://stream2.eistreaming.com/7068/stream
 
 3d6045cb-441c-433a-9336-516ad25b8065
 NDR 2 - Niedersachsen j
 https://ndr-radio.ard-mcdn.de/ndr/radio/ndr2nds/hls/master.m3u8
 
-9ef65b19-b71f-4ffd-867a-b233085615a6
-Classics Pop & Rock
-http://c9.radioboss.fm:8035/stream
-
-961429cd-0601-11e8-ae97-52543be04c81
-Sláger FM
-http://92.61.114.159:7812/slagerfm256.mp3
+6cb69b95-72d9-4ea6-859f-52546a85c1fe
+ # RdMix DJSET 70s 80s 90s
+https://cast1.torontocast.com:4560/stream
 
 8383c13f-1dd5-4f33-a2dc-33e911b17048
 100hitz The Mix - 80s 90s & Today's Hits
@@ -4890,61 +4902,25 @@ b7e7bb7b-b41a-11e8-afe1-52543be04c81
 90s90s Dance HQ
 http://streams.90s90s.de/eurodance/mp3-192/radiode/
 
-65f5549e-a554-4386-9249-7f9651fd40f6
-Schwarzwaldradio
-https://frontend.streamonkey.net/fho-schwarzwaldradiolive/mp3-stream.m3u
+b8e70464-2f37-45cb-8069-512206b6d7f7
+- 0 N - Greatest Hits on Radio
+https://0n-greatesthits.radionetz.de/0n-greatesthits.mp3
 
-172d8c95-fecd-40b7-af6f-9cdf4e8829e4
-Magic Radio UK
-https://stream-mz.hellorayo.co.uk/magicnational.mp3?direct=true&aw_0_1st.playerid=BMUK_TuneIn&aw_0_1st.skey=7374499933&stationCode=mag
+9ef65b19-b71f-4ffd-867a-b233085615a6
+Classics Pop & Rock
+http://c9.radioboss.fm:8035/stream
 
-5bc44bcd-7481-40e1-b503-bb92b936f4cf
-# TOP 100 DJ CHARTS - DJ REMIX & CHARTS RADIO @ TikTok Charts, Electronic Music, EDM, House, Deep House, Dance Music, Techno & Hypertechno, Top40, Latin Charts, Reggaeton, Urban, HipHop, Club & Party Radio - & LIVE DJ SETS 
-https://breakz-high.rautemusik.fm/?ref=radiobrowser-top100-djcharts
+db96d521-d1cf-4ce0-8044-e67566361400
+Radio Hotstar
+https://leo.streamerr.co/8004/stream
 
 961eff93-c30c-4571-bed2-57d47f70ce75
 RBB 88.8 Radio Berlin
 http://dispatcher.rndfnk.com/rbb/rbb888/live/mp3/mid
 
-40819a21-3b7e-11ea-8dd7-52543be04c81
-90s90s Grunge
-http://streams.90s90s.de/grunge/mp3-192/
-
-451491bd-624e-41e8-ab4c-71816f10611e
-Nostalgie Vlaanderen
-https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEWHATAFEELING.mp3?dist=radiobrowser
-
-b8e70464-2f37-45cb-8069-512206b6d7f7
-- 0 N - Greatest Hits on Radio
-https://0n-greatesthits.radionetz.de/0n-greatesthits.mp3
-
-3a2db9ca-57bd-4fed-ab53-56b40cf18e89
-Radio Retro
-https://stream2.eistreaming.com/7068/stream
-
 d8c1cd9f-bf15-45c2-b313-fe560918c36a
 Viejitas Pero Bonitas Radio
 https://stream.zeno.fm/t4pj1qaktrwtv
-
-be2348b1-366d-4810-a93a-31319729c27b
-Oxygen The 90s Hits
-https://oxygenmusic.hu:8443/oxygenthe90shits
-
-6cb69b95-72d9-4ea6-859f-52546a85c1fe
- # RdMix DJSET 70s 80s 90s
-https://cast1.torontocast.com:4560/stream
-
-8d500dcb-6352-4009-aae2-5a095021ff2a
-Nostalgic Bollywood 90s
-https://www.desizoneradio.com/relay3
-
-49073dad-70d4-456c-a074-007a6aff1ad2
-Radio Free Phoenix
-http://69.162.73.34:8124/;stream.nsv
-
-e9eb8dcc-dc9e-4e7d-93f5-1f287e881240
-FM Plus
-https://conectapp.misradios.cl/radio/fmplus.mp3
 
 045bc079-453b-454c-be0e-8cf2217b0630
 MDR JUMP - Im Osten zu Hause und immer deine Lieblingshits!
@@ -4954,45 +4930,65 @@ fb96f767-c155-41f5-b25f-1b6628d772e1
 La Noventera
 https://host.gometri.com/proxy/lanoventera/stream/
 
-00e2bb79-c62f-4fc5-9653-2dc07102f924
-Astounded Old School Radio
-https://stream.laut.fm/astounded
+5bc44bcd-7481-40e1-b503-bb92b936f4cf
+# TOP 100 DJ CHARTS - DJ REMIX & CHARTS RADIO @ TikTok Charts, Electronic Music, EDM, House, Deep House, Dance Music, Techno & Hypertechno, Top40, Latin Charts, Reggaeton, Urban, HipHop, Club & Party Radio - & LIVE DJ SETS 
+https://breakz-high.rautemusik.fm/?ref=radiobrowser-top100-djcharts
 
-961e765a-0601-11e8-ae97-52543be04c81
-Sky Radio 90's Hits
-http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR05.mp3
+961429cd-0601-11e8-ae97-52543be04c81
+Sláger FM
+http://92.61.114.159:7812/slagerfm256.mp3
+
+40819a21-3b7e-11ea-8dd7-52543be04c81
+90s90s Grunge
+http://streams.90s90s.de/grunge/mp3-192/
 
 3be3c4dc-b41b-11e8-afe1-52543be04c81
 90s90s Dance
 http://streams.90s90s.de/eurodance/mp3-128/radiode/
 
+49073dad-70d4-456c-a074-007a6aff1ad2
+Radio Free Phoenix
+http://69.162.73.34:8124/;stream.nsv
+
+e9eb8dcc-dc9e-4e7d-93f5-1f287e881240
+FM Plus
+https://conectapp.misradios.cl/radio/fmplus.mp3
+
+0d9fefee-774a-469c-9610-af4cf2615a38
+80s 90s Super Pop Hits
+https://s4.myradiostream.com:7344/listen.mp3?
+
+be2348b1-366d-4810-a93a-31319729c27b
+Oxygen The 90s Hits
+https://oxygenmusic.hu:8443/oxygenthe90shits
+
+8d500dcb-6352-4009-aae2-5a095021ff2a
+Nostalgic Bollywood 90s
+https://www.desizoneradio.com/relay3
+
+00e2bb79-c62f-4fc5-9653-2dc07102f924
+Astounded Old School Radio
+https://stream.laut.fm/astounded
+
+65f5549e-a554-4386-9249-7f9651fd40f6
+Schwarzwaldradio
+https://frontend.streamonkey.net/fho-schwarzwaldradiolive/mp3-stream.m3u
+
+451491bd-624e-41e8-ab4c-71816f10611e
+Nostalgie Vlaanderen
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEWHATAFEELING.mp3?dist=radiobrowser
+
+961e765a-0601-11e8-ae97-52543be04c81
+Sky Radio 90's Hits
+http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR05.mp3
+
+0c9ddabb-b41c-11e8-afe1-52543be04c81
+90s90s Techno HQ
+http://streams.90s90s.de/techno/mp3-192/radiode/
+
 f3aa68b4-93b9-4b50-85dd-1e7324e757bc
 Energy NRJ Bulgaria 90s Only
 http://play.global.audio/energy-90s
-
-960dc18b-0601-11e8-ae97-52543be04c81
-RMF 90s
-http://31.192.216.7/90S
-
-7d40ddf4-021d-4884-9053-91c153ecdfb8
-80 Hits Barcelona
-https://80sexitos.stream.laut.fm/80sexitos?t302=2026-11-14_16-05-22&uuid=99b772f6-e878-453b-39dc-8d9a8ef3405a
-
-fc33f2de-34af-4985-8780-a5536b228c00
-Radio Transdutor - Underground Electronic Music
-https://server28.srvsh.com.br:9138/
-
-6f865173-8dc8-48e7-bbb8-c30a0261c074
-Kiss FM España
-https://adhandler.kissfmradio.cires21.com/get_link?url=https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3
-
-87906f1e-5f82-4b86-9865-69e8eab8a69a
-OLDIE ANTENNE
-https://s1-webradio.oldie-antenne.de/oldie-antenne?aw_0_1st.playerid=OldieAntenneWebPlayer
-
-961dbb40-0601-11e8-ae97-52543be04c81
-.977 The Mix
-http://playerservices.streamtheworld.com/pls/977_MIX.pls
 
 6217a525-f2c2-11e8-a471-52543be04c81
 - 0 N - 90s on Radio
@@ -5002,65 +4998,77 @@ https://0n-90s.radionetz.de/0n-90s.mp3
 1000 Oldies - laut.fm
 https://1000oldies.stream.laut.fm/1000oldies
 
-b075db07-a741-4756-86d4-4035292a02f2
-JOE mp3
-https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl.mp3
+33128b7d-e1b9-46e3-be4d-8515b186a9a2
+90lar turkey
+http://37.247.98.8/stream/166/
 
-0c9ddabb-b41c-11e8-afe1-52543be04c81
-90s90s Techno HQ
-http://streams.90s90s.de/techno/mp3-192/radiode/
+fc33f2de-34af-4985-8780-a5536b228c00
+Radio Transdutor - Underground Electronic Music
+https://server28.srvsh.com.br:9138/
 
-ecff50d1-ed5d-4845-b1ff-3ec2e8c1ef43
-Radio Panamericana
-https://mdstrm.com/audio/6598b62dded1380470f4e539/icecast.audio
+6f865173-8dc8-48e7-bbb8-c30a0261c074
+Kiss FM España
+https://adhandler.kissfmradio.cires21.com/get_link?url=https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3
 
 962c0376-0601-11e8-ae97-52543be04c81
 Sunshine Live - Die 90er
 http://stream.sunshine-live.de/90er/mp3-192/stream.sunshine-live.de
 
-bf841429-a5f3-11e8-abb8-52543be04c81
-KISS FM 100.6
-http://live.radiokiss.gr/kissfm1006hq.mp3
+ecff50d1-ed5d-4845-b1ff-3ec2e8c1ef43
+Radio Panamericana
+https://mdstrm.com/audio/6598b62dded1380470f4e539/icecast.audio
+
+960dc18b-0601-11e8-ae97-52543be04c81
+RMF 90s
+http://31.192.216.7/90S
 
 52bb00fe-dc31-11e9-a8ba-52543be04c81
 Heart 90s
 https://media-ssl.musicradio.com/Heart90sMP3
 
-539a8e43-7b74-40d3-8b79-11ea1db69ee2
-90s90s - Eurodance
-https://streams.90s90s.de/eurodance/mp3-192/streams.90s90s.de/play.m3u
-
-0d7bc09c-4f39-43cd-8a5a-decae9ca5cb9
-DrGnu - Metal 1
-http://streams.radiobob.de/bob-metal/mp3-192/mediaplayer
+961dbb40-0601-11e8-ae97-52543be04c81
+.977 The Mix
+http://playerservices.streamtheworld.com/pls/977_MIX.pls
 
 9afeaf65-bb57-4d76-892d-c7a39fc6c805
 	Hard Rock Radio FM
 http://67.249.184.45:8015/listen.pls
 
-33128b7d-e1b9-46e3-be4d-8515b186a9a2
-90lar turkey
-http://37.247.98.8/stream/166/
+b075db07-a741-4756-86d4-4035292a02f2
+JOE mp3
+https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl.mp3
 
-7c3927d0-f5c2-4295-82d9-3db0f54fe219
-Slow Rock 90'
-https://stream.zeno.fm/hiut6cwfoneuv
+0d7bc09c-4f39-43cd-8a5a-decae9ca5cb9
+DrGnu - Metal 1
+http://streams.radiobob.de/bob-metal/mp3-192/mediaplayer
 
 f4a8cecb-87d6-4034-afce-722732a5eb0b
 NDR 2 - Niedersachsen (mp3)
 https://icecast.ndr.de/ndr/ndr2/niedersachsen/mp3/128/stream.mp3
 
-165eab56-4a14-11e9-a4d7-52543be04c81
-DFM Дискач 90-х
-https://dfm-disc90.hostingradio.ru/disc9096.aacp
+bf841429-a5f3-11e8-abb8-52543be04c81
+KISS FM 100.6
+http://live.radiokiss.gr/kissfm1006hq.mp3
+
+539a8e43-7b74-40d3-8b79-11ea1db69ee2
+90s90s - Eurodance
+https://streams.90s90s.de/eurodance/mp3-192/streams.90s90s.de/play.m3u
+
+7c3927d0-f5c2-4295-82d9-3db0f54fe219
+Slow Rock 90'
+https://stream.zeno.fm/hiut6cwfoneuv
+
+7d40ddf4-021d-4884-9053-91c153ecdfb8
+80 Hits Barcelona
+https://80sexitos.stream.laut.fm/80sexitos?t302=2026-11-14_16-05-22&uuid=99b772f6-e878-453b-39dc-8d9a8ef3405a
 
 fb1fd397-78fd-11ea-8a3b-52543be04c81
 Power POP
 https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8
 
-4a3bd909-1245-43bd-b77d-58053ad16f50
-__80 EXITOS
-https://80sexitos.stream.laut.fm/80sexitos
+165eab56-4a14-11e9-a4d7-52543be04c81
+DFM Дискач 90-х
+https://dfm-disc90.hostingradio.ru/disc9096.aacp
 
 664e0f96-cdaa-4aa2-a362-1543e2dd2c36
 NIUS
@@ -5070,6 +5078,14 @@ d60869db-46e8-445f-8aaf-d09816e1d73e
 70 80 90 Vibrazioni Rock Radio
 https://maggie.torontocast.com:2020/stream/vibrazionirockradio
 
+87906f1e-5f82-4b86-9865-69e8eab8a69a
+OLDIE ANTENNE
+https://s1-webradio.oldie-antenne.de/oldie-antenne?aw_0_1st.playerid=OldieAntenneWebPlayer
+
+4a3bd909-1245-43bd-b77d-58053ad16f50
+__80 EXITOS
+https://80sexitos.stream.laut.fm/80sexitos
+
 98b22cd2-0ec8-4bb1-a5f6-f168de7548b5
 Retro Rádió
 https://icast.connectmedia.hu/5001/live.mp3
@@ -5078,29 +5094,29 @@ https://icast.connectmedia.hu/5001/live.mp3
 U RADIO
 https://uradio-aac.ice.infomaniak.ch/uradio.aac
 
-7ab5fcfc-46ed-40be-9c47-27da8f8ef56c
-LOVE RADIO Only Love Songs 70s80s90s - www.love.radio
-http://shoutcast3.streamingmedia.it:3162/
-
 db55d207-3c09-49df-bbe4-f5a483ca5bde
 Radio Retro
 https://stream.zeno.fm/07brb24epkhvv
 
-d0df2a51-9cd3-4f3e-977d-aab92ddef7a3
-# 100 GREATEST HEAVY METAL
-https://cast1.torontocast.com:4660/stream
+7ab5fcfc-46ed-40be-9c47-27da8f8ef56c
+LOVE RADIO Only Love Songs 70s80s90s - www.love.radio
+http://shoutcast3.streamingmedia.it:3162/
 
 edcb99be-9c5b-42a2-a30a-d5962cbda26f
 Panamericana Retro Rock
 https://mdstrm.com/audio/6598b728d982060896866b8a/icecast.audio
 
-964be8b7-0601-11e8-ae97-52543be04c81
-Dance Wave Retro!
-https://dancewave.online/retrodance.mp3
+d0df2a51-9cd3-4f3e-977d-aab92ddef7a3
+# 100 GREATEST HEAVY METAL
+https://cast1.torontocast.com:4660/stream
 
 88740aa4-085b-4158-a863-6d92d2129daa
 Nostalgie New York
 http://c32.radioboss.fm:8139/stream
+
+964be8b7-0601-11e8-ae97-52543be04c81
+Dance Wave Retro!
+https://dancewave.online/retrodance.mp3
 
 cf14b5ee-f03e-4468-8ce1-379f171fd8c4
  # 70s 80s 90s RdMix Network
