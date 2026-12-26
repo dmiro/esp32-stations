@@ -26,7 +26,7 @@ country_fr.txt
 2000
 
 country_kr.txt
-101
+88
 
 tag_kpop.txt
 36
