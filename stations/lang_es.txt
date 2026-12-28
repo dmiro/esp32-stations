@@ -102,10 +102,6 @@ e29edd77-06ab-4bc3-a2d5-1538fbd1f5b9
 牟平广播电视台（HLS）
 https://ls-hw.qtfm.cn/live/5022382/64k.m3u8
 
-b6c0e61a-8186-4350-8b63-5c35971e93fe
-Rádio Comercial 90
-https://stream-icy.rayo.pt/rcbest90.aac
-
 9d8feb71-3684-4d93-8280-9bb0e95cace5
 唐山经济广播（HLS）
 https://ls-hw.qtfm.cn/live/15318431/64k.m3u8?format=aac
@@ -230,10 +226,6 @@ http://lhttp.qingting.fm/live/1221/64k.mp3
 Spaço FM
 https://www.radios.com.br/play/playlist/14674/listen-radio.m3u
 
-4cd0a6bb-b704-4a46-a477-9da1a385ec0d
-Romântica Gospel
-https://radiosnet.site/stream/radioromanticagospel
-
 cd7d240e-6058-477d-aded-ec8d5fa2dcc5
 Mandala Muda Radio
 https://s1.gntr.net/listen/mandala_muda_radio/mandala
@@ -278,10 +270,6 @@ https://centova.radio.com.pt/proxy/538?mp=/stream
 Rádio Sussuapara Gospel
 https://radiosnet.site/stream/radiosussuaparagospel
 
-84cb575d-42bb-42e0-bed7-b1190bb9a8b6
-DWG Radio Bumese
-http://server32349.streamplus.de/;?type=http&#038;nocache=227
-
 4f8ea6a8-c960-4e79-b96f-691324d169aa
 靖宇县综合广播
 http://stream9.jlntv.cn/jygb/playlist.m3u8
@@ -293,10 +281,6 @@ http://lhttp.qingting.fm/live/20077/64k.mp3
 5572bdc1-a0a2-4361-b1c6-246ee86b0381
 Rádio Riacho FM - O Amor da Cidade
 https://stm23.srvaudio.com.br:10974/stream
-
-df93d46f-b7b4-4cc7-8392-fdefac5e74a1
-聊城综合广播
-https://lhttp.qtfm.cn/live/5022264/64k.mp3
 
 d7bda278-d367-415e-959b-72c53e011b4c
 Rio Sul Radio
@@ -338,10 +322,6 @@ c93024d2-dc96-4e6c-8cc0-2c13552673ec
 达州综合广播（HLS）
 https://ls-hw.qtfm.cn/live/5022394/64k.m3u8
 
-ac9f5e68-34fd-4f5f-a7b5-bcb1579f709b
-RFM - Oceano Pacífico
-https://playerservices.streamtheworld.com/api/livestream-redirect/OCEANPACIFICAAC.aac
-
 5aee3940-b163-47b4-ab3a-bb8f45b73d2d
 Rádio Comercial One Hit Wonders
 https://stream-icy.rayo.pt/rchit.aac
@@ -377,14 +357,6 @@ https://libertaddigital-radio-live4.flumotion.com/libertaddigital/ld-live4-med.a
 eb3df8d7-7e62-47b7-817e-7a8975890fb7
 辽宁乡村广播
 https://lhttp.qtfm.cn/live/20018/64k.mp3
-
-239bfb31-0927-440d-8c24-d3d5b0720c1a
-Radio UTalca Clásica
-http://iradio.utalca.cl:8000/fm
-
-0d9197d8-fad8-4616-b193-d4e0d28bc1f2
-Sonomix Radio
-https://s2.servicioderadio.com/8664/stream
 
 2add7790-f139-4446-a364-9825bd3c5977
 石狮综合广播
@@ -458,10 +430,6 @@ http://lhttp.qingting.fm/live/5021803/64k.mp3
 青岛音乐·体育广播
 http://video10.qtv.com.cn/zhiboytgb/manifest.m3u8
 
-d87bf1b0-fef5-42bd-8be0-ff38cb13e215
-Cosmic Indo
-https://stream.zeno.fm/jw6ys87h2dguv
-
 9618efdc-0601-11e8-ae97-52543be04c81
 Torres Novas FM
 http://centova.radio.com.pt:8475/;
@@ -477,10 +445,6 @@ https://sp0.redeaudio.com/8092/stream
 fddefb22-cbc7-40bd-8d27-6f35d0357ebb
 钦州综合广播
 https://stream.gxqzxw.com/aac_zhgb986/fm/live.m3u8
-
-6116adf7-d0c7-49ca-91d9-c9e5553d250c
-Ouro Verde FM Easy 105.5
-https://8522.brasilstream.com.br/stream
 
 bd0e5734-5702-4588-b45a-36279d695cd0
 Rádio Municipal FM 92.5 FM Quedas
@@ -514,10 +478,6 @@ https://ls-hw.qtfm.cn/live/2799.m3u8
 平顶山综合广播（HLS）
 https://ls-hw.qtfm.cn/live/5022420/64k.m3u8
 
-2dfb25e0-c2e9-4895-a2e5-14d237680b71
-Smooth FM
-https://stream-icy.rayo.pt/smooth.aac
-
 5a629082-df14-4a56-a51b-c6cb5a315ac9
 潍坊新闻广播·88.1音乐之声（HLS）
 https://ls-hw.qtfm.cn/live/15318631/64k.m3u8?format=aac
@@ -538,10 +498,6 @@ https://radiosnet.site/stream/radiovasodebarro
 TOKA FM
 https://stream.zeno.fm/zdzdoz261ehtv
 
-d157113d-c309-4e25-b507-10d5876b1659
-Service Guys Radio
-https://radio.ronaszek.org/listen/service_guys_radio/autodj.aac
-
 d0808b14-f138-4bac-9018-f9d120de3ede
 Geice FM
 https://ec2.yesstreaming.net:3275/stream
@@ -553,10 +509,6 @@ http://centova.radio.com.pt:8495/;
 0e08b296-17bc-45de-a912-bb55f081f183
 龙游人民广播电台FM95.4
 https://lhttp-hw.qtfm.cn/live/15318359/64k.mp3
-
-81cbbe74-985e-41c5-b6af-6ee9ce8bbd94
-Gaiteros de Guatemala
-https://radio.forensedigital.gt:8030/stream
 
 d27ec3c3-4129-4757-877c-854b362581f6
 Tele13 Radio 103.3
@@ -670,10 +622,6 @@ https://a3.alhastream.com:4000/radio
 Rádio OnBouge Português
 https://onbouge.eu/flux/onbouge-pt.mp3
 
-1e55fea0-a3b2-4958-94e7-4b60f4269769
-Memora FM Gorontalo
-https://ssg.streamingmurah.com:8022/memorafm
-
 1279f7d0-28cf-41c5-8d06-2df83b15d370
 Rádio Conectada
 https://stream1.svrdedicado.org/8240/stream
@@ -689,10 +637,6 @@ https://ls-hw.qtfm.cn/live/2805.m3u8
 062d83ba-3e4f-47db-8dd0-4aa5b189e1c3
 牡丹江综合广播（HLS）
 https://ls-hw.qtfm.cn/live/5022434/64k.m3u8
-
-59dc2b8e-d6e6-4d89-b1c8-c652d0d88513
-Smooth FM
-https://stream-icy.bauermedia.pt/smooth.mp3
 
 956fdd91-f5e0-4eae-9ab0-a266853bb031
 Smooth FM Bossa Nova
@@ -757,6 +701,10 @@ https://lhttp-hw.qtfm.cn/live/20211562/64k.mp3
 e60225c7-0326-43ca-97d0-725fa64fd671
 🎧 Highrise Radio XD 💜 | 24/7
 https://stream.zeno.fm/fi56cfyl6htuv
+
+63946680-eba1-4668-815c-396f8f5a477e
+Menara FM
+http://menarafm.onlivestreaming.net:10280/menarafmbali
 
 2d7bafec-5f93-49b5-ab0b-30c4cceb1d52
 Rádio Conexão 103 FM
@@ -882,10 +830,6 @@ f96867b3-6a2f-4245-9442-cfd1927f74ef
 辽阳综合广播（HLS）
 https://ls-hw.qtfm.cn/live/5022447/64k.m3u8
 
-28890af2-d6d5-4dc7-bcf5-7c533308e436
-Smooth FM Cool
-https://stream-icy.rayo.pt/smocool.aac
-
 8a611c57-3bb7-461d-82be-64183f72380e
 Rádio ON FM 107,7 MHz (Juiz de Fora - MG)
 https://cast4.hoost.com.br:20214/stream
@@ -893,10 +837,6 @@ https://cast4.hoost.com.br:20214/stream
 4a81c0b8-1eb7-4353-b488-b3d6b760a2c6
 眉山交通音乐广播（HLS）
 https://ls-hw.qtfm.cn/live/20207781/64k.m3u8?format=aac
-
-cae5afc2-b799-4b7b-a1d4-9daaa4a67db1
-Soulful Link NYC
-http://deeperlink.com:8070/stream
 
 96f579cd-f127-4c8b-b388-bf2e11e041da
 RCL - Rádio Clube da Lourinhã 99.0
@@ -994,10 +934,6 @@ https://lhttp.qtfm.cn/live/20500038/64k.mp3
 Rádio Evangelica Calafate
 https://stm2.radioipbr.com.br:7106/live
 
-f93cf921-b8f0-404e-9c75-9a75ad2799bd
-Chenyifaer Radio
-https://radio.chatcyf.com/chenyifaer.mp3
-
 5ba8c249-22a1-4386-87e9-5cc6ef1ad3dc
 RadioTop20 Terrassa
 https://app.sonicpanelradio.com/8448/stream
@@ -1005,10 +941,6 @@ https://app.sonicpanelradio.com/8448/stream
 452c8c70-4a49-4a2b-a586-66e57d8353c2
 UnbCast
 https://servidor28-5.brlogic.com:7120/live
-
-785e2b4f-8a3c-433f-afd6-6b5ff8dd9f3e
-Translation of the Quran in Assamese
-https://serverkw.quran-uni.com:8384/;
 
 393e669a-4074-47e5-a9d7-48c74344165f
 Rádio Click 106.5 FM
@@ -1069,10 +1001,6 @@ https://lhttp.qingting.fm/live/5022610/64k.mp3
 ebf4314c-ba8a-11e8-aaf2-52543be04c81
 Kiangsu Voice of Kingling Radio
 http://lzlive.vojs.cn/Hd2hIgM/92/live.m3u8
-
-f3e587ec-0c8c-42c6-9724-6231f6c5b682
-登封综合广播
-https://lhttp.qtfm.cn/live/5022077/64k.mp3
 
 56e53c86-3ee9-4ae3-8cd7-99dba7b781ea
 武穴人民广播电台
@@ -1145,10 +1073,6 @@ https://stream.zeno.fm/vs4zinqldp2vv
 553cb8f3-6120-4580-bffd-9b246403899e
 Radiocable
 https://radio.radiobot.org/listen/radiocable/radio.mp3
-
-962a954d-0601-11e8-ae97-52543be04c81
-Radio Maria Brazil
-http://dreamsiteradiocp.com:8064/stream
 
 e479b652-a1ec-4ad1-a9f0-c6befad15eba
 栾城人民广播电台
@@ -1238,10 +1162,6 @@ https://audio.serv.pt/8020/stream.mp3
 平泉综合广播
 http://jwcdnqx.hebyun.com.cn/live/pqgbdt/1500k/tzwj_video.m3u8
 
-40c0dc54-5e1f-4c9b-94d5-8d9c9171386d
-Arif Channel
-https://ig.idstreamer.com/listen/arif_channel/stream
-
 46c30d8d-f581-413a-a83d-a257e4a454a5
 Mooxa Radio
 https://a6.siar.us/radio/8010/stream
@@ -1305,10 +1225,6 @@ https://lhttp.qtfm.cn/live/1099/64k.mp3?app
 155d3bee-f9c1-499d-8502-4b05fa0761cf
 La más picuda 93.7 Tepic
 https://stream.zeno.fm/0regt02pu98uv
-
-c79e90c1-d3e2-4a3a-89f1-4602cdf8f8ac
-Koplo FM
-https://stream.zeno.fm/uvlmugvqrnkvv
 
 ab789187-654d-4fc0-8b32-efc2522830c0
 丰宁综合广播
@@ -1414,10 +1330,6 @@ eddc4d1a-0244-472f-97c3-78649163f3d8
 stereo sol 89.1 las varas
 http://icecasthd.net:25574/xhlup
 
-c6952d3a-cf11-464a-82a8-ec6d91b792c9
-La Mexicana 92.3 FM Culiacán 
-https://a6.asurahosting.com:7900/radio.mp3
-
 bfd530b0-9492-45be-a719-df1bc89f654b
 La romántica Puebla 92.9 FM HD2
 https://stream.zeno.fm/q5f7ne3sb18uv
@@ -1429,10 +1341,6 @@ http://lhttp.qingting.fm/live/5021861/64k.mp3
 59635e48-2f8a-4043-a061-8d656f6d07b4
 Pereraadio Kuressaare
 http://icecast.pereraadio.ee:8000/Kuressaare
-
-dca23906-95a3-4baa-8c28-807d0b8d54e2
-昌吉交通广播
-https://lhttp.qtfm.cn/live/20440/64k.mp3
 
 f015058a-a7ed-4204-bbfd-ff90aaa57527
 淄川广播电视台
@@ -1486,10 +1394,6 @@ https://ls-hw.qtfm.cn/live/20211696/64k.m3u8?format=aac
 Rádio Cister
 http://centova.radio.com.pt:8453/;
 
-e4e8f150-f6ed-4486-a65f-d21467dd7af6
-Gajahmada FM
-https://server.radioimeldafm.co.id:8040/gajahmadafm
-
 58b95e00-68e1-4b00-b462-4a72f7f1ff0e
 上海戏剧曲艺广播 AM1197 FM97.2
 https://lhttp-hw.qtfm.cn/live/269/64k.mp3
@@ -1509,6 +1413,10 @@ http://lhttp.qingting.fm/live/5025/64k.mp3
 8cbe4f82-4bbc-4afe-b39e-63a5b3e2497f
 Rádio Sergipe 95.9 FM - Aracaju Sergipe
 http://08.stmip.net:8012/stream
+
+065b71a6-f5ed-4ed9-8619-aa3646b9996c
+孝感综合广播
+https://lhttp-hw.qtfm.cn/live/5022064/64k.mp3
 
 e2a759be-eb65-4303-80f0-114a956098ba
 RRI Pro 2 Yogyakarta
@@ -1626,10 +1534,6 @@ de8693ed-b498-4cce-98ad-c9dd96fe4e49
 信阳广播二套（HLS）
 https://ls-hw.qtfm.cn/live/15318156/64k.m3u8
 
-b7994b6f-a8a6-447a-ab66-0f9f91ef89f5
-Popular FM 90.9
-http://185.11.164.106:32281/stream
-
 3037f967-c578-4487-b85e-8401af072a8e
 九江文化旅游广播（HLS）
 https://ls-hw.qtfm.cn/live/20212210/64k.m3u8?format=aac
@@ -1690,10 +1594,6 @@ e0b4dd14-08e3-4fe5-b1be-a61944c8f241
 Rádio Coração 95.7 FM
 https://5a57bda70564a.streamlock.net/coracaohd/coracaohd.stream/chunklist_w23782252.m3u8
 
-93325b02-1b6b-4602-b18e-9356129d54ca
-Psybrazil - Progressive
-https://radio.psybrazil.com.br/progressive
-
 86916c40-625f-4d9d-acf0-3ab685bedde7
 Bunibear 一
 https://www.dropbox.com/scl/fi/ahal4h56yg96o9xj2vs60/Bunibear-11songs.mp3?rlkey=7iic8giau54krzcn3qh02vafs&st=r1oij2k1&raw=1
@@ -1713,10 +1613,6 @@ https://ls-hw.qtfm.cn/live/15318176/64k.m3u8
 09cdf92a-c1dc-430c-b917-c22b4f2ac3db
 Rádio Atlântida
 https://cast1.lunabroadcasting.net/listen/atlantida/radio.mp3
-
-be6769ae-cf06-47a3-9616-a0aabcb4c8e0
-Antena 1 Brasil
-https://audio-edge-es6pf.mia.g.radiomast.io/40c44345-d17d-4256-a221-3af1b3e452f7
 
 23ba06c1-e60d-46ed-b56e-6ee6d8c5652f
 Rádio Cávado 102.4
@@ -1766,10 +1662,6 @@ https://radio.psybrazil.com.br/whapade
 Raadio 4 - ER4
 https://icecast.err.ee/raadio4madal.mp3
 
-d66700b8-2df6-4f1e-9085-efe31830f393
-NBS FM Sukabumi
-https://svara-stream.radioddns.net/sukabumi_nbsfm
-
 500a31ca-1ed1-41fe-b32b-78c3c53bf8d3
 Rádio Saudade Anapolis
 https://stream.zeno.fm/qzk6uq0nshruv
@@ -1781,6 +1673,10 @@ https://ls-hw.qtfm.cn/live/4020.m3u8
 59b95cee-ae24-47c5-870a-ad1985d65563
 安徽旅游广播（HLS）
 https://ls-hw.qtfm.cn/live/15318219/64k.m3u8
+
+8da7dfb2-bd88-4ab1-9d71-93f841cc32b6
+Rádio de São Miguel 93.4
+https://nl.digitalrm.pt:8140/stream
 
 f7b5a9c2-ad04-4f98-9ced-a39fb861229a
 左云县摩天102（HLS）
@@ -1981,14 +1877,6 @@ https://radio.forensedigital.gt:8070/stream
 32ba80ca-88cb-42fb-b1c0-7e306ba3829f
 Miranda 100.1 FM Stereo
 https://sp.wnetserver.com:7052/stream
-
-d04e6feb-05bc-4881-b1e6-48c5ded20acc
-Rádio 105 FM - Rondonópolis
-https://s01.brascast.com:9914/live
-
-c5a3e060-305a-4891-8c8b-068982f5a514
-Amandit 93.9 FM
-https://b.alhastream.com:5035/radio
 
 ef1fd952-9684-4be2-a1b5-90bd1d9c1154
 Twitt Radio
@@ -2618,10 +2506,6 @@ d0ebd894-9dc7-477c-8ced-b45385520cc5
 Rádio Forró Mix
 https://stream-286.surfernetwork.com/5vnerzcuqz1tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1dm5lcnpjdXF6MXR2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiI0RWR6ei1OR1RPbVNQeWk3eFRhVEl3IiwiaWF0IjoxNzk3Nzg3MjY4LCJleHAiOjE3OTc3ODczMjh9._BHKZJxMyY6mIMt7VI-fhbSzKyJvP_I3iU49iVKTrUQ
 
-7ff895f3-1b00-48b3-9c2f-4bc576568b75
-Onda Wantuki 
-https://stream-53.zeno.fm/5dfkzqm70s8uv?zs=7mVurCDLSPy5bKKzKX0EYQ
-
 e9ecd448-fcc5-4af5-8fae-064f69c6813e
 江源综合广播
 http://stream9.jlntv.cn/jiangyuangb/playlist.m3u8
@@ -2721,10 +2605,6 @@ https://lhttp.qtfm.cn/live/20320/64k.mp3
 131c4dfa-b4da-4d48-8052-d6bfeecc20f2
 W Radio Ciudad de Mexico 96.9 FM (Stream alternativo)
 https://streaming.servicioswebmx.com/8226/stream
-
-baf289b5-30c1-483c-8681-92c71fd68a57
-贵州交通广播
-http://lhttp.qingting.fm/live/20057/64k.mp3
 
 8f2b74d3-af65-4299-888d-31596b0f4698
 Viva El Mariachi Radio 
@@ -2857,10 +2737,6 @@ https://virtues.live:8288/stream
 e4ffa102-9dbe-48b0-91b3-ddb768aa521d
 Pataradio
 https://radio.sonicpanel.ro/pataradio/stream
-
-d2b70b57-1911-44b7-a05a-e3718a508c1d
-Pass FM Katapang Bandung
-https://stream.zeno.fm/txefvhqnh48uv
 
 423e5db4-72b4-4388-a5e1-ff065890f633
 Alvorada
@@ -3082,6 +2958,10 @@ https://nl.digitalrm.pt:8216/stream
 安徽戏曲广播 高清
 http://satellitepull.cnr.cn/live/wxahxqgb/playlist.m3u8?wsSession=c650605f64c6488d38b66982-174830342984889&wsIPSercert=cd39a342afce39d82188ebae3a31d1b8
 
+c17de880-7b81-4172-baee-7cec622ab670
+新竹勞工之聲
+http://202.39.43.67:1935/live/RA000101/chunklist.m3u8
+
 9b62d19a-f311-43d7-aea9-b19674c22d1e
 漯河综合广播mp3
 https://lhttp-hw.qtfm.cn/live/5022660/64k.mp3
@@ -3089,10 +2969,6 @@ https://lhttp-hw.qtfm.cn/live/5022660/64k.mp3
 786a5387-e402-40cb-8e54-7c6ba33e50f6
 Rádio Atlântida 93.3 FM
 https://www.radios.com.br/play/playlist/17504/listen-radio.m3u
-
-8bfa6ed3-54ea-4b02-baae-09466df93681
-爱上海 LIVE 24
-https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 
 386444d1-79a9-4cd4-8d58-cbc7f6cdeeeb
 金华交通音乐广播
@@ -3121,10 +2997,6 @@ https://stream.zeno.fm/rcc78asn7s8uv
 35090b5f-465f-41c9-beae-91e385640ee1
 Rádio Studio Souto - Sertaneja
 https://centova5.transmissaodigital.com:20036/
-
-86018131-b6a1-4883-b101-d367357e5342
-TJANDRA FM CIANJUR
-https://live.tjandrafm.com/listen/tjandrafm/stream
 
 f3e76fb2-680f-4830-a5d0-191dbcd867b4
 广西文艺广播 FM950广西音乐台（HLS）
@@ -3410,10 +3282,6 @@ https://player.streamproarte.com.br/proxy/7270/stream
 Baú da Beats
 https://stm30.xcast.com.br:9150/stream
 
-bf13c871-acc7-4fc9-9a2c-3db4eac84888
-Actitud.fm
-https://01.solumedia.com.ar:9048/stream
-
 c3f9814c-e7bd-4c5e-9495-f91a31dd80bd
 Radio Láser 95.5 Piedrabuena 
 https://ssl.radiosnethosting.com/index.php?port=9244
@@ -3430,10 +3298,6 @@ f13d5793-d1d7-446f-803a-2653c0518b8e
 Rádio Trianon 740 AM
 https://shout25.crossradio.com.br:18014/stream
 
-2220f78b-31e0-425d-a2e0-49cd869e07d2
-Djati FM
-https://stream.heartline.co.id:8443/djati_aceh
-
 caa0a733-f8dd-4db9-8dfc-5e1b6ac81b97
 Rádio Santa Cruz 550 AM
 https://www.radios.com.br/play/playlist/14439/listen-radio.asx
@@ -3449,10 +3313,6 @@ https://radio.nitro-server.uk/listen/rdioperlpia/radio.mp3
 d4843c3d-82dc-45ff-acb8-390cba816c03
 AsiaFM HD音乐台【HTTPS】
 https://lhttp.qtfm.cn/live/15318341/64k.mp3
-
-e29ae3bb-613f-4c67-8f88-cca6bbf2cc20
-Shivas Rádio Online
-https://cp-1.owh.radio.br/listen/shivasradio/radio-mp3
 
 57380451-624e-455c-a068-4b940ca803de
 丽水综合广播
@@ -3606,10 +3466,6 @@ https://stream.zeno.fm/thb1vm1twd0uv
 Beats Lo-Fi Instrumental
 https://stm30.xcast.com.br:11932/stream
 
-0b61338e-2a44-4a0f-8833-f32f994b438d
-Radio Chiveo
-https://comodin.uy/listen/chiveo/320.mp3
-
 81dd53f4-058d-4acb-9d3c-64ce416e7c05
 河南网络格莱美音乐台 Grammy Radio
 http://stream3.hndt.com/now/yorSd1X2/playlist.m3u8
@@ -3617,10 +3473,6 @@ http://stream3.hndt.com/now/yorSd1X2/playlist.m3u8
 08019f94-b10d-41ae-b7dc-b562d17e8112
 澎湃907   江阴人民广播电台
 https://lhttp-hw.qtfm.cn/live/2789/64k.mp3
-
-cf255f4f-ebed-4bdc-be53-0547489abf03
-Rádio Itapoan FM 97.5
-https://cast.radiu.live:9300/stream
 
 4994acda-5e0d-46fe-9b67-371ea4d19aae
 Luz de zambi
@@ -3774,10 +3626,6 @@ e9779a5e-cbd0-4d3a-bc78-f033d37cd07a
 云和广播
 http://l.cztvcloud.com/channels/lantian/SXyunheaud/128k.m3u8
 
-f52a49dd-dd90-4eda-9518-b36ecddc694d
-河间综合广播
-https://lhttp.qtfm.cn/live/15318503/64k.mp3
-
 576c1c57-e9a3-44ff-b701-95d3a954c019
 Rádio Nascente 87.5 FM
 https://www.radios.com.br/play/playlist/34114/listen-radio.asx
@@ -3825,10 +3673,6 @@ https://ls-hw.qtfm.cn/live/20211696/64k.m3u8
 4d199075-858d-460e-809c-6eecc9402b47
 海上财经（HLS）
 https://ls-hw.qtfm.cn/live/20500170/64k.m3u8?format=aac
-
-608ca894-60af-4580-8ec2-ea60b06eae4f
-Radio Actitud 89.7 FM
-https://streaming.servicioswebmx.com/8158/stream
 
 9d1bd190-ddc2-4fa7-a8f6-639a728a6016
 Beats Rock
@@ -3893,6 +3737,10 @@ https://ls-hw.qtfm.cn/live/20212207/64k.m3u8
 376fe729-9146-4187-802d-bcaaaabbaca7
 体坛速听（HLS）
 https://ls-hw.qtfm.cn/live/20500171/64k.m3u8?format=aac
+
+4460b427-5bf0-4395-89b2-5bf98b6a2eab
+CLANONE RADIO
+https://app.sonicpanelradio.com/rapmusic/stream
 
 96072324-0601-11e8-ae97-52543be04c81
 Raadio Tallinn
@@ -4146,14 +3994,6 @@ https://ls-hw.qtfm.cn/live/4963.m3u8
 左云县摩天102（HLS）
 https://ls-hw.qtfm.cn/live/20212394/64k.m3u8
 
-fd20c4fa-1e73-4cb8-8961-71d2e9ffb9b4
-上海天气台（HLS）
-https://ls-hw.qtfm.cn/live/20500176/64k.m3u8?format=aac
-
-0a6c39fd-b5a7-44c5-87b7-4beb33641278
-Radio Actitud 91.5 FM
-https://v4.tustreaming.cl:8022/stream
-
 fbe5bc04-e605-493a-80d4-547aebddbffa
 Beats Louvor em Inglês
 https://stm9.xcast.com.br:9602/stream
@@ -4262,10 +4102,6 @@ https://ice10.securenetsystems.net/CKYR
 陕西新闻广播
 https://lhttp.qtfm.cn/live/1600/64k.mp3
 
-cb4c3916-d9d3-4b3e-a4be-25f75c5a2876
-Flow: Reguetón & Pop Latino
-https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR26_S01AAC.m3u8
-
 b8d8b8e3-a3e6-48af-972a-4af0d77b73f9
 内蒙古文艺之声
 http://lhttp.qingting.fm/live/1886/64k.mp3
@@ -4310,10 +4146,6 @@ http://09.stmip.net:8824/stream
 Radio Jandaia
 https://euroticast.com/play.php?play=8444&player=winamp
 
-2d6cedb1-97df-4e2e-a507-e1760b00524f
-沧州长书文艺广播
-https://lhttp.qingting.fm/live/5021902/64k.mp3
-
 55cee067-c4fd-4677-91ac-8bfff0bc073c
 淮安区综合广播 淮安经典992
 https://lhttp-hw.qtfm.cn/live/15318398/64k.mp3
@@ -4341,6 +4173,10 @@ http://lhttp.qingting.fm/live/1888/64k.mp3
 e3b3b8c8-7ebf-4aaa-aada-5e5d540f3431
 Radio Amanecer
 https://sp.sintonizapp.com:7003/;type=mp3
+
+b48bcc35-0e45-4ee9-8e4e-439dfe07fb31
+深圳飞扬971 FM97.1
+https://lhttp.qtfm.cn/live/1271/64k.mp3
 
 9d39e022-5955-451e-9cba-0bcb39c0bdd2
 RCA - Rádio Clube de Armamar
@@ -4438,17 +4274,9 @@ https://stream.zeno.fm/k963wnkfsqzuv
 Radio Aspen Brazil
 https://br.srvgarcia.com.br/listen/radioaspen/radio.mp3
 
-12af3c11-c94d-47e4-b1dc-bdda2ed689eb
-Radio Gospa Mira
-https://8337.brasilstream.com.br/stream
-
 b4ec14e1-ba5d-4584-9540-f6cffba38f5a
 Rádio Tocando Saudade
 https://stream.zeno.fm/v7v7dy8wz08uv
-
-f0b1a6aa-d22e-4d1e-a243-80b898c3866b
-UCP 106.3 FM
-https://ns3084454.ip-145-239-68.eu/8004/stream
 
 0d8f51ec-7fa5-4850-894a-fe182a79203b
 塔城汉语综合广播（HLS）
@@ -4766,10 +4594,6 @@ aa2d19e1-9b29-4514-a2b4-2b3d35caf061
 Rádio FM 104.9
 https://stream2.svrdedicado.org/8168/stream
 
-145268e5-4c12-43eb-80eb-59a963c75bf2
-Rádio Trampolim
-https://player.srvsh.com.br/proxy/8148
-
 c251b8ba-2c84-4d2b-b4c7-0e282a5c4b7a
 宿豫人民广播电台（HLS）
 https://ls-hw.qtfm.cn/live/5005.m3u8
@@ -4797,6 +4621,10 @@ https://dispatcher.rndfnk.com/crtve/rne5/mal/mp3/high
 7cef43d1-7e2e-4204-bced-10c560d08f50
 Rádio Teixeirinha
 https://superaudio.radio.br/radio/8016/stream
+
+c2966f33-3728-47d7-b9da-8022b6aeb40b
+FM POPULAR 103.1 
+https://rds3.desdeparaguay.net/transpopular/transpopular/playlist.m3u8
 
 74bfa51c-dbf4-4718-8bc3-562caa4008eb
 La Poderosa 88.9 FM Hermosillo
@@ -4842,10 +4670,6 @@ https://lhttp.qtfm.cn/live/1919/64k.mp3
 Rádio Verde Oliva - Brasília (98.7 FM)
 https://ice.fabricahost.com.br/verdeolivabsb
 
-adf4e0e5-a389-4d69-8057-85fce6f55cd7
-Magic 93.9
-http://stream.revma.ihrhls.com/zc4243
-
 35c4ef13-bfb3-4dc8-8808-6d87ea88bf97
 Changsha Music
 https://lhttp.qingting.fm/live/4930/64k.mp3
@@ -4853,10 +4677,6 @@ https://lhttp.qingting.fm/live/4930/64k.mp3
 2c7d2f64-d8f3-41c6-a437-c71939e9a686
 Freestyle Beat
 https://cast3.midiazdx.com.br:7232/stream
-
-9ebd73af-bfda-47c9-bb2a-3e48c4cfbe1d
-Rádio FM 93.1
-https://player.conectastreaming.com/proxy/6708
 
 67eca09e-5d70-4069-a52a-e396c4c8262f
 Rádio Transcendendo
@@ -4869,10 +4689,6 @@ https://ls-hw.qtfm.cn/live/5008.m3u8
 ea13478a-ee71-4a65-b98c-e9e7c1f6a4c3
 桃江电台（HLS）
 https://ls-hw.qtfm.cn/live/20500086/64k.m3u8
-
-2ee0766f-9627-46bc-b2ed-9e69f7eddc07
-Apenas Marchinha
-https://server02.ouvir.radio.br:8003/stream
 
 7fa8db1e-72a7-4af8-929c-a90bda54ac93
 四川音乐广播（HLS）
@@ -4889,6 +4705,10 @@ http://stream.laut.fm/estacionmix
 a0482032-1fa9-4899-8812-ccdcab133363
 Radio Lider FM
 http://r11.ciclano.io:9047/stream
+
+71a04da3-f1b5-4b95-918e-fcf831046393
+太原经济广播
+https://lhttp-hw.qtfm.cn/live/4018/64k.mp3
 
 99a607d8-1605-41bc-9c3f-6bb427be6592
 商丘综合广播
@@ -4913,10 +4733,6 @@ https://lhttp-hw.qtfm.cn/live/20500160/64k.mp3
 0428b191-ecd8-4e37-aea5-9fafd1377326
 大连交通广播
 https://lhttp-hw.qtfm.cn/live/3997/64k.mp3
-
-c0d64790-d4a5-4dd3-97fe-211d13538982
-la super estación latina 104.1 armenia
-https://server1.intermediacolombia.com:8010/stream
 
 bdc64deb-a8ec-4f3b-9793-37516cbcd4ee
 曲阳融媒FM90.4
@@ -5094,10 +4910,6 @@ https://lhttp.qtfm.cn/live/5022333/64k.mp3
 Class FM Sorocaba
 https://cast2.hoost.com.br:8248/stream
 
-79d12e3b-f24a-4820-bc93-cd412c2d90bf
-Cope Granada
-http://flucast13-h-cloud.flumotion.com/cope/net1.mp3
-
 454f9076-7a4c-4cc7-8ffd-d4d7c575bced
 Celestial stereo link alterno
 https://stream2.305stream.com:8114/live
@@ -5197,10 +5009,6 @@ https://streamming.dobitsoluciones.com/livestream/1
 30e34dc7-9e41-4c02-8329-696499ac57c3
 MaisFMNovaSerrana
 https://www.radios.com.br/play/playlist/24614/listen-radio.m3u
-
-55f3c016-344a-495e-b7eb-873b601df5d2
-Radio Dirgantara Bali
-https://a13.siar.us/listen/dirgantarabali/stream
 
 fa5e6800-133b-4e8b-a1f4-45a7f5f48ba8
 Radio Guarani Fm 103.3
@@ -5362,10 +5170,6 @@ https://radio.citrina.ee/listen/hot_fields_ai_radio/radio.mp3
 Hitz 91.2 FM Belitung
 https://play.bilitonesefm.com/listen/radiohitzfm/stream
 
-dd43fd38-7298-40ee-ba8d-f068b89aa933
-RADIO GEMA ETNIK
-https://stream.zeno.fm/e13km7azly0vv
-
 fa3e7aca-84e8-46fd-b8c6-367885c5443d
 Aquarela FM
 https://radio.saopaulo01.com.br/9944/stream
@@ -5425,10 +5229,6 @@ https://radio01.ferozo.com/proxy/ra01001156?mp=/stream;stream.mp3
 172ac8b0-55d4-4390-887f-dca3ee0b6e96
 Fujian News
 https://lhttp.qingting.fm/live/1731/64k.mp3
-
-5058d217-2fe4-422d-abd7-ffe6b51ab33a
-Radio Gita FM
-https://svara-stream.radioddns.net/jombang_gitafm_
 
 3a340953-8825-4119-a138-7701fdeca2c9
 Custódia FM
@@ -5505,10 +5305,6 @@ https://derlei-bots.vanderlei-higinno2.chatgpt.site/api/listen/724303f3f3f541428
 df94deb1-1118-4ddd-a554-a92f35852eba
 Future Groove FM
 https://streamer.radio.co/s4b3dafa6d/listen
-
-e42ac67f-94ea-4f95-92dc-59e3a6540f48
-Radio GOBERS (Rote Ndao)
-https://sx.alhastream.com:4170/radio
 
 ad70100c-18bc-4945-989f-ad5064791e78
 Máxima FM
@@ -5622,6 +5418,10 @@ fbe269a6-664a-4843-9ecd-34431a58ce9a
 清苑区105.8飞扬调频
 http://lhttp.qingting.fm/live/5021803/64k.mp3?
 
+ddf57d7f-e140-4f8d-b3c3-4932563c9ff0
+好事聯播網 蓮花電台
+http://202.39.43.67:1935/live/RA000011/chunklist.m3u8
+
 3dbf296d-2626-40ee-b71a-d69254b6122a
 甘肃新闻综合广播
 https://live.gstv.com.cn/live/yi22rbb.m3u8
@@ -5645,10 +5445,6 @@ https://servidor26-5.brlogic.com:8738/live
 da8b647b-0ed1-4460-92ba-63f968d00d62
 Máxima sport
 https://stream1.svrdedicado.org/8256/stream
-
-aa1d623a-75a2-410d-934a-912a8bfeed9c
-Radio Banda B
-https://play.wisestream.io/bandab
 
 bde70836-c6f4-4e15-8583-f5a6554e2b4e
 Rádio Fraternidade
@@ -5798,10 +5594,6 @@ https://satellitepull.cnr.cn/live/wxhebshgb/playlist.m3u8?wsSession=5047841c34cc
 邢台交通•音乐广播
 http://lhttp.qingting.fm/live/15318481/64k.mp3
 
-f2ec451a-c607-4fd9-9a6b-a05bb98e7138
-广东卫视伴音
-https://piccpndali.v.myalicdn.com/audio/guangdong_2.m3u8
-
 6bee0c53-6eee-4a3c-ac02-a627ec3f1fb7
 太原综合广播
 http://live.xmcdn.com/live/888/64.m3u8
@@ -5826,6 +5618,10 @@ https://lhttp.qingting.fm/live/20207739/64k.mp3
 海口音乐广播
 https://ls.qingting.fm/live/20010/64k.m3u8
 
+0c512ef0-2f0b-4a03-9520-5a1bf7ee726d
+Safasindo FM
+https://radio.safasindo.com/listen/radio_safasindo/radio.mp3
+
 a50d8a1a-70c8-40fa-be7a-591618cc8688
 Radio 104 FM Natal
 https://radios.braviahost.com.br:2020/tunein/radio104fm/radio.mp3/pls
@@ -5837,10 +5633,6 @@ https://mdstrm.com/audio/69399a21aefb340e3c47ecea/live.m3u8
 eccafccb-21f5-4a04-8417-ef3a61d42c34
 Radio UTN Mendoza - FM 94.5
 http://streaming.fmutn.com.ar:8000/FMUTN
-
-74770b55-730c-4553-89d7-016d09d5ae47
-安阳综合新闻广播
-https://lhttp-hw.qtfm.cn/live/15318224/64k.mp3
 
 e0e669e5-32d8-4a8e-8541-81dfdde0c7a6
 诸暨综合广播
@@ -5866,10 +5658,6 @@ eef8daa9-1fbb-4544-acc1-19cb44091268
 Hebei Music
 https://lhttp.qingting.fm/live/1649/64k.mp3
 
-13a96f22-3170-4b78-804d-080fb889f1d6
-Radio Indonesia Sehat UP
-https://i.klikhost.com/7051/stream
-
 159328f8-b88d-4f61-bb8e-7614c07bc812
 Dance Rádio
 https://stm14.voxhd.com.br:8368/
@@ -5889,10 +5677,6 @@ https://ls-hw.qtfm.cn/live/20500148/64k.m3u8
 6b935ba1-b2bc-448e-9a8b-d4940c83e604
 郑州新闻综合广播（HLS）
 https://ls-hw.qtfm.cn/live/1220/64k.m3u8?format=aac
-
-f9159284-4f37-4291-9233-5c91828b1e74
-Onda Wantuki 
-https://stream.zeno.fm/5dfkzqm70s8uv
 
 2efdb1c2-0433-411a-aa8e-7b131fd665d3
 Radio UAS 96.1 Culiacán
@@ -5914,6 +5698,10 @@ b77045b4-f44d-4a49-aed7-3aeb0cc02cbc
 湖北经典音乐广播
 https://lhttp.qtfm.cn/live/1296/64k.mp3
 
+c558df7d-9440-4993-a0c5-c0cdaf7aa986
+潮州综合广播
+https://lhttp.qingting.fm/live/4596/64k.mp3
+
 f08ea35e-f7f4-4bae-bd22-b7e1243e18a4
 Rádio Agulha
 https://titton.dvr.ovh:6702/stream
@@ -5925,10 +5713,6 @@ https://www.radios.com.br/play/playlist/43041/listen-radio.pls
 a6a4718c-65ff-4ef8-b441-7ba494a2d039
 双流综合广播·空港之声
 http://222.209.86.154:1009/hls/main/playlist.m3u8
-
-69921d35-9abd-41b4-8112-391abf48cc21
-RADIOCRICONLINE
-https://stream20.usastreams.com/8040/stream/;
 
 6c91e829-e037-45f8-86cb-f23975c70e4f
 Rádio Em Defesa da Sã Doutrina
@@ -6074,10 +5858,6 @@ de90199d-1f73-4041-bc06-e7eb637ed2cd
 象山综合广播
 http://l.cztvcloud.com/channels/lantian/SXxiangshanaud/128k.m3u8
 
-2dd8574f-d5bf-4015-94a6-5ac32c61bff3
-四川音乐广播
-https://lhttp.qtfm.cn/live/1110/64k.mp3
-
 a9bb7990-9dc6-43df-9d6e-04e03212f1a6
 临沂音乐科教广播
 https://lhttp-hw.qtfm.cn/live/4017/64k.mp3
@@ -6173,10 +5953,6 @@ http://uk20freenew.listen2myradio.com:5382/
 46f17b0b-d886-48ee-b6ae-e3e1c76a021f
 RDS Romantica
 https://s9.yesstreaming.net:9066/stream
-
-cd516409-cff3-4dc9-8995-452ab98ad7ac
-Radio Quelite
-http://stream.zenolive.com/6nn4g7r73rquv
 
 93077c26-3745-4593-95de-ab9447df5c33
 克拉玛依汉语综合广播 FM92.6 AM1179
@@ -6274,10 +6050,6 @@ https://junhongradio.com/listen/junhong/radio.mp3
 j pop tunner
 https://stream3.svrdedicado.org/8064/stream
 
-ab2cad53-2158-4085-8398-9e48e9a83dc8
-Radio Kasih Karunia
-https://a3.alhastream.com/listen/station_54/radio
-
 b079029f-88cd-49ef-b000-5e8bdb6d33d6
 Nacional Brasil FM
 https://srv2.braudio.com.br/7358
@@ -6334,10 +6106,6 @@ ffd131d8-acf9-4190-b6f4-b377624878e1
 La 2x4
 https://media.radios.ar:9270/
 
-bacc4b76-3632-41f3-bd50-454f6ae09bc6
-Jazz Radio Spain
-https://server5.mediasector.es:8020/jazzradiospain.mp3
-
 964e3372-260e-4882-b162-6536365e47d6
 Rádio Maristela
 https://stm4.srvif.com:6744/stream
@@ -6346,10 +6114,6 @@ https://stm4.srvif.com:6744/stream
 76,8 OCEANO PACIFICO
 https://cp-1.owh.radio.br/listen/owh_s35225/radio-mp3
 
-256bf7e2-283c-4b8a-9eb2-aade40445fdc
-Bridge Radio - 华语 HITS
-https://das-edge11-live365-dal03.cdnstream.com/a57743
-
 627ba33a-763a-4a64-882f-1cc072e50d41
 Radio UNER FM 91.3 - Concepción del Uruguay
 https://fm.uner.edu.ar/cedelu
@@ -6357,14 +6121,6 @@ https://fm.uner.edu.ar/cedelu
 c719c76f-3d2d-4003-b361-5b6c1256d2ca
 Fusión 102.5 XHUAN-FM
 https://s2.mexside.net/8036/stream
-
-8cc7aff7-e690-4f90-8b8b-9462c4f0f6d5
-BRAYA RADIO
-https://live.brayaradio.com/listen/brayaradio/stream
-
-748d3538-183f-4ca5-b43d-2993d23bc214
-J-side Radio Chill
-https://stream.zeno.fm/gh0tatii7kitv
 
 d3c0a6a4-aad1-4f08-840d-b65bbbb2c61a
 Radio belem
@@ -6386,10 +6142,6 @@ https://ls-hw.qtfm.cn/live/20500171/64k.m3u8
 TVE INT
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8
 
-43d39584-59d2-48de-8b7d-504b3657dfd6
-山东交通广播
-http://audiolive302.iqilu.com/sdradioJiaotong/sdradio05/playlist.m3u8
-
 7c11c2dd-0d23-4e68-bdfe-6aa990039957
 遂宁综合广播
 http://lhttp.qingting.fm/live/20182/64k.mp3
@@ -6410,17 +6162,9 @@ https://lhttp-hw.qtfm.cn/live/20212410/64k.mp3
 Beat Radio Indonesia
 https://stream.beatradioid.com:8000/stream
 
-f0e2c723-f33c-43c4-858c-ed020dd62794
-1766 網路廣播電台 - 音樂頻道-民俗風 Folk
-https://n05-eu.rcs.revma.com/q2m07dc59duvv
-
 761cead6-c76f-444d-baa5-0289b60aa3b7
 Radio UNER FM 100.3 - Paraná
 https://fm.uner.edu.ar/parana
-
-99e63292-30ee-4fd5-b75c-41eb3543e94b
-Radio Komunitas Suara Lawas FM
-https://stream.zeno.fm/zmbfspmryyhvv
 
 afe4f3c9-8db3-4503-b7db-e8ed751f1463
 Rádio Girassol BH
@@ -6458,6 +6202,10 @@ http://test.taiwan-radio.tw:8000/TN.AM1071
 黑龙江老年·少儿广播
 https://lhttp-hw.qtfm.cn/live/4972/64k.mp3
 
+a98b7b71-738f-4ca9-bb88-2b16d07aff43
+重庆都市广播
+https://lhttp.qtfm.cn/live/1502/64k.mp3
+
 745ca70b-0461-407c-8bf9-79877f921071
 涿州人民广播电台
 http://lhttp.qingting.fm/live/20211619/64k.mp3
@@ -6469,6 +6217,10 @@ http://lhttp.qingting.fm/live/20491/64k.mp3
 0c3bfd01-5eb0-44d8-a8b8-1ef2c1909db4
 FCE-CONTINUO Webradio
 https://www.radioking.com/play/fce-continuo
+
+00d34f23-f84d-4d33-ad8a-d1859b31f646
+毕节交通音乐广播
+https://lhttp-hw.qtfm.cn/live/5022712/64k.mp3
 
 31f2c8cc-3d0d-485f-8674-eed1623ed781
 IA Music & News - Chinese
@@ -6497,10 +6249,6 @@ https://stream.maracutaia.fm/
 109da696-1704-49ad-a54a-27a6447153cc
 Jiangsu News
 https://lzlive.vojs.cn/5Fo8mMX/92/live.m3u8
-
-238c402f-c326-400f-8f19-d59071ae9515
-Radio Kotaperak
-http://203.30.236.2:9460/
 
 f197d314-1bf7-44cc-bc30-db339a6afff1
 Najuá
@@ -6558,17 +6306,9 @@ http://test.taiwan-radio.tw:8000/NT.AM630
 大兴区人民广播电台
 http://lhttp.qingting.fm/live/5021739/64k.mp3
 
-cfb016db-c9cd-448d-9043-e6284789da17
-Galuh Media Streaming Cianjur Indonesia
-https://stream-sg1.galuhmedia.co.id/listen/galuhmedia/stream
-
 d0649eec-de3b-4696-8f31-ef847d3d291c
 Jiaxing News
 https://lhttp.qingting.fm/live/1154/64k.mp3
-
-7cef1be1-f78a-4b5e-a516-d29b3a6b4398
-Radio Krakatau 99.7 FM (AUDIO HD) BSK Radio Network
-https://stream1.bskmedia.net/listen/jaringan_lampung/krakatau
 
 77bad067-591a-4128-9be7-b61de73ec53e
 Rádio Gloriel
@@ -6586,10 +6326,6 @@ c695e2eb-7193-4e02-84e5-a559b5e108dd
 上海天气台（HLS）
 https://ls-hw.qtfm.cn/live/20500176/64k.m3u8
 
-36fb00ed-0774-41c1-a8fb-9e13cef330c9
-FM Vale Verde
-https://ice.fabricahost.com.br/fmvaleverde
-
 23f0541f-b09c-4f0a-bb97-3fbb429578c4
 陕西新闻广播（HLS）
 https://ls-hw.qtfm.cn/live/1600/64k.m3u8?format=aac
@@ -6605,10 +6341,6 @@ https://lhttp.qtfm.cn/live/1687/64k.mp3
 79433e61-647f-4659-8c39-0f5925f56ff8
 赣州综合广播（2）
 https://lhttp.qingting.fm/live/20266/64k.mp3
-
-9f746b61-16e5-4d0b-b9b9-5ff985ff85b1
-AsiaFM亚洲经典台
-https://lhttp.qingting.fm/live/5021912/64k.mp3
 
 1697206a-f8d9-466b-8d65-7223966bff4a
 邯郸经济文艺广播
@@ -6634,10 +6366,6 @@ https://s2.mexside.net/8044/stream
 Jinlin Village
 https://lhttp.qingting.fm/live/3977/64k.mp3
 
-1dab28b9-6bb3-4675-80b3-ec0bc04ded9c
-Radio Losta FM Blitar
-https://stream.zeno.fm/h1x95a3ahfhvv
-
 250afb39-6814-48cb-9140-fd76a9c6d8c0
 Rádio Goiás 104.9 FM
 https://5a2b083e9f360.streamlock.net/goiasfmradio/goiasfmradio.stream/playlist.m3u8
@@ -6654,6 +6382,10 @@ https://ls-hw.qtfm.cn/live/1102/64k.m3u8
 听·越剧（HLS）
 https://ls-hw.qtfm.cn/live/20500178/64k.m3u8
 
+371ed326-d331-4e2e-950c-7b1bd7b37ea8
+Rádio Marajá AM 660 kHz  - RFC -
+https://servidor28-1.brlogic.com:8028/live
+
 255a09ff-748a-4990-9682-6af05f21d137
 陕西交通广播（HLS）
 https://ls-hw.qtfm.cn/live/1601/64k.m3u8?format=aac
@@ -6669,10 +6401,6 @@ https://stream-152.zeno.fm/qxabz8qwfzzuv?zs=gmU4MKWKQPeTDQAQsYjKiw
 0db29eac-2354-4cd6-8fcc-1810993bce03
 Musirama FM 92.1 MHz ZYC709 (Sete Lagoas - MG)
 https://ice.fabricahost.com.br/musirama
-
-c2b1c572-59f5-4334-a17f-9e04fcd682a2
-Gen 98.7 FM Jakarta
-http://103.246.184.62:1935/noice_genfm/genfm/chunklist_w279187457.m3u8
 
 50ad286c-2f7a-41cf-a384-9558b920b50d
 muji music
@@ -6701,6 +6429,10 @@ https://lhttp.qingting.fm/live/15318189/64k.mp3
 9e4dc08f-5792-4382-aeb2-af7fdc9b3fef
 苏州生活广播
 http://lhttp.qingting.fm/live/2801/64k.mp3
+
+09bd8dac-b544-4613-b284-717737e1dbc9
+米东广播电台（新疆990音乐广播）
+https://lhttp-hw.qtfm.cn/live/21001/64k.mp3
 
 76920a45-d53e-40c4-bd10-4d32689ec71c
 丽水龙泉广播
@@ -6789,10 +6521,6 @@ http://lhttp.qingting.fm/live/20180/64k.mp3
 58379706-91d5-4b0b-86ba-c5295627e274
 新乡综合广播
 https://lhttp.qtfm.cn/live/1228/64k.mp3
-
-6e3605b7-cc53-462c-83dd-4e8c58568e1e
-Trangkil FM
-https://i.klikhost.com/8228/;radio
 
 1f45d46d-603b-4030-91d4-06c539ccc595
 La Rancherita 91.7 FM Los Mochis
@@ -6934,10 +6662,6 @@ https://sp0.redeaudio.com/9870/stream
 Ningbo Economics
 https://lhttp.qingting.fm/live/1152/64k.mp3
 
-cb766200-061e-4580-bc70-c1c559f6cc57
-Radio Magelang FM
-http://202.65.114.229:9952/
-
 8ff71459-6080-4464-b9fa-352ca5b42878
 Radio Big Love
 https://stm9.xcast.com.br:9958/stream
@@ -6989,6 +6713,10 @@ http://stream4.jlntv.cn/aac_thjt/playlist.m3u8
 f16c7b6d-8066-45c6-83ec-de366048cf5c
 清丰融媒广播 濮阳经典调频1038
 https://lhttp.qingting.fm/live/5021461/64k.mp3
+
+e88dbea3-16d7-4243-98f0-66c3af3844eb
+磁县融媒综合广播
+https://lhttp-hw.qtfm.cn/live/20500116/64k.mp3
 
 0ef0a7c4-efcb-11e8-a471-52543be04c81
 河北旅游广播Hopei Travel Radio
@@ -7114,10 +6842,6 @@ e6503a5b-8ec7-480f-b1e4-86edeb2d9e28
 Ningbo Traffic
 https://lhttp.qingting.fm/live/1140/64k.mp3
 
-e44bf668-3237-4e17-9a8c-20f7b2112717
-Radio Maria
-https://dreamsiteradiocp2.com/proxy/rmindonesia2?mp=/stream
-
 5c5febc0-bc87-400f-9173-4eb656bcdb4c
 Atração FM
 https://9334.brasilstream.com.br/stream
@@ -7165,14 +6889,6 @@ https://lhttp.qtfm.cn/live/1689/64k.mp3
 96189b23-0601-11e8-ae97-52543be04c81
 Rádio Ondas do Lima
 http://centova.radio.com.pt:8407/;
-
-e4281440-aec0-402e-a73d-4168d11c32bc
-河南卷卷猫电台
-http://lhttp.qingting.fm/live/20500038/64k.mp3
-
-091e3c58-122c-11e9-a80b-52543be04c81
-辽宁经典流行音乐广播
-http://lhttp.qingting.fm/live/20021/64k.mp3
 
 e020ecfa-6bc1-4ad3-acfd-740983a235b6
 新疆汉语新闻广播
@@ -7225,10 +6941,6 @@ https://stream.zeno.fm/x6s194sq4ehvv
 d1404d64-53fd-464a-a275-fd1c0bc3e7ca
 甘肃农村广播
 https://rscdn.ajmide.com/r_1246/nglive_1246.m3u8
-
-fccab674-11ac-4669-8a9e-95c31407a8a5
-ESPAÇO ÊXTASE
-https://cp-1.owh.radio.br/listen/owh_s35409/radio-mp3
 
 d2f2d566-d20c-4035-a42d-e0fc7d51267e
 Exosfera Radio
@@ -7310,14 +7022,6 @@ https://sp0.redeaudio.com/9796/stream
 Canal FM 100.5
 http://centova.radios.pt:9466/
 
-218b9923-cda8-4345-bd5e-763565474ca9
-Radio Eigekai Indies
-https://stream.radiojar.com/66zgtscuc1duv
-
-5a23f1a2-4fae-4bb5-bc7c-b708287fef27
-Radio Maskara 106.7 FM (AUDIO HD) BSK Radio Network
-https://stream1.bskmedia.net/listen/jaringan_lampung/maskara
-
 603c92c0-1da6-4fc8-ad0b-ce7705ae521b
 Net Play Rádio
 https://player.conectastreaming.com/proxy/27054
@@ -7341,10 +7045,6 @@ https://ls-hw.qtfm.cn/live/1149/64k.m3u8
 d63d44f1-69ed-4ee9-baf6-ce11c9ab0e1f
 天门综合广播（HLS）
 https://ls-hw.qtfm.cn/live/20500199/64k.m3u8
-
-a7602616-014c-4398-9f3c-c5074b445f79
-济南故事广播（HLS）
-https://ls-hw.qtfm.cn/live/1672/64k.m3u8?format=aac
 
 964c645f-b08b-4bd3-99e9-9f13c721ccbb
 Rádio Noroeste Fm Santa Rosa RS
@@ -7450,6 +7150,10 @@ f38439f5-ccf6-4878-893a-9ab8bdb2f2d7
 湖州交通文艺广播
 https://lhttp.qtfm.cn/live/2811/64k.mp3
 
+e312b524-5d95-4593-8908-d9443463e789
+Radio Impetus 心动电台
+https://lhttp-hw.qtfm.cn/live/20500161/64k.mp3
+
 7c500c14-4a64-4bac-9db0-dfa988527029
 威海音乐广播FM90.7 FM88.3
 https://lhttp-hw.qtfm.cn/live/15318612/64k.mp3
@@ -7461,10 +7165,6 @@ https://lhttp.qingting.fm/live/1263/64k.mp3
 0b280a5f-5f12-4525-8d47-0a7f33e5af22
 黄冈交通音乐广播
 https://lhttp.qingting.fm/live/20207776/64k.mp3
-
-b140a0d7-00b7-4131-8824-65f10ce7f174
-松原大众生活
-https://lhttp.qtfm.cn/live/5082/64k.mp3
 
 fab09f52-5ce2-4623-846e-73d8cb38e0ff
 榆林生活资讯
@@ -7510,10 +7210,6 @@ https://onlinefm.com.br/aovivo
 温州经济广播（HLS）
 https://ls-hw.qtfm.cn/live/1157/64k.m3u8
 
-fefe9830-08af-49c5-bc3e-1d0b3b879706
-Akurat FM Solo
-http://c1.siar.us:9350/stream
-
 1a56f476-38f3-45a7-88d8-0c91e19c39c2
 云梦综合台（HLS）
 https://ls-hw.qtfm.cn/live/20500204/64k.m3u8
@@ -7525,14 +7221,6 @@ https://ls-hw.qtfm.cn/live/1686/64k.m3u8?format=aac
 571d6f35-02ae-41b3-baa2-9c8e4a996608
 Rádio Positiva Web
 https://srv36.ipstm.net:1434/
-
-ae7fa052-d62b-4c4d-b294-0dc90426afcf
-Bons Tempos
-https://radio01.kingcast.com.br:6746/stream
-
-a0e36892-807b-43a0-b8ae-2c8947adc609
-Bahana FM Ngawi
-http://bahanafm.onlivestreaming.net:10450/live
 
 5b1eaa8b-7089-11ea-b1cf-52543be04c81
 Radio Orbital
@@ -7565,10 +7253,6 @@ https://stm22.xcast.com.br:12658/stream.mp3
 a5f7ce2c-c6bd-424b-9b9a-4f1e1be86929
 Rádio Ziggy - Rock Brasil (MP3)
 http://stream.zeno.fm/0y68rshdreruv
-
-d230739e-7e24-4537-98e1-a291a1b25c57
-Peru Folk radio
-https://raymistream.net/listen/perufolkradio/live
 
 30a82229-ba67-4e23-9bbd-74673cf8168c
 双阳综合广播
@@ -7726,10 +7410,6 @@ https://ice.fabricahost.com.br/otimafm955
 永吉县魅力FM1008
 https://lhttp.qtfm.cn/live/5021975/64k.mp3
 
-7bd359bf-9653-11e8-a767-52543be04c81
-Shanghai FM 101 上海动感101
-https://lhttp.qingting.fm/live/274/64k.mp3
-
 78937521-0ee1-49dd-a24c-6d9286aeb5a0
 萧山有线广播
 http://l.cztvcloud.com/channels/lantian/SXxiaoshanaud2/128k.m3u8
@@ -7737,10 +7417,6 @@ http://l.cztvcloud.com/channels/lantian/SXxiaoshanaud2/128k.m3u8
 0d4d3ad7-de6b-478f-90b6-02c1a4762277
 CIRV-HD2 88.9 (Portuguese Stream) Toronto, ON
 https://ice5.securenetsystems.net/CIRV
-
-04dde234-7c54-11ea-8a3b-52543be04c81
-MY FM全国音乐频道——FM106.3  长春少儿与老年生活广播
-http://lhttp.qingting.fm/live/4984/64k.mp3
 
 15e9d23c-ba42-4322-a968-4e2543dda00d
 宜春新闻综合广播 FM101.1
@@ -7757,10 +7433,6 @@ https://stream3.svrdedicado.org/8212/stream
 a12790fe-a146-4fa2-8ed5-2e9e0e6e4565
 RCVFM
 https://stream.rcvfm.fr:8000/rcv32k.aac
-
-8bffd6e9-b7ba-42d9-9ce0-1dc8cc10f3bd
-Radio Mutiara Qur'an
-https://radioislamindonesia.com/mutiaraquran.mp3
 
 87596c23-6e40-4943-b710-35f1a2082420
 Difusora News FM
@@ -7850,9 +7522,9 @@ https://lhttp-hw.qtfm.cn/live/1611/64k.mp3
 HappyHardcore
 https://audio-edge-5bkfj.fra.h.radiomast.io/0cef93cd-5974-43b1-868e-c739e81f4f2b
 
-b786a3dc-c312-4e24-86bd-b99af0d41796
-Radio Peduli Parepare
-https://stream.zeno.fm/km6olzbpypetv
+fbe71ae1-a028-4654-8a31-aa4f6db567c3
+Shanghai Traffic
+https://lhttp.qingting.fm/live/266/64k.mp3
 
 7f7d9b46-bf5b-43e6-a6c4-fce68a1b3681
 Difusora Porangaba
@@ -7934,10 +7606,6 @@ https://radio.meiodomato.com/stream
 Shonan Beach FM
 https://shonanbeachfm.out.airtime.pro/shonanbeachfm_a
 
-2d638729-173e-4d2a-a27b-ee1efa510ad3
-Radio Persada Pemalang
-https://a2.siar.us/listen/persada936_fm/radio.mp3
-
 0731381c-bf24-42b0-8bd3-eaae01d35601
 Difusora Prime
 https://servidor31-5.brlogic.com:8124/live
@@ -7994,6 +7662,338 @@ https://swiftplay.hxkjmedia.com/tv/spbW.m3u8
 Rádio VFM
 https://cast.redewt.net/proxy/vfm/stream
 
-c5fb7fec-8dac-41b6-8cbf-5d319130bafe
-Iris Fm
-https://radios3.justweb.pt/8002/stream
+08208571-e194-410a-9f9c-d6d067f79a15
+Tactacめ
+https://stream.zeno.fm/692dbdr067zuv
+
+09f2229d-f12b-4285-8351-d37b797877cf
+NOSTALGIA BLACK
+https://stream.zeno.fm/cy6ivwjhcbfuv
+
+0be5af76-7bf0-42d5-917a-8677e2acd1ef
+Radio Power Strike
+https://cast1.my-control-panel.com/proxy/fernando/stream
+
+bbe8f86d-30be-48a4-9ec5-c55e4991f6a9
+Rádio Imediata
+https://player.srvsh.com.br/proxy/7962
+
+442f27c5-83ce-4913-9182-bf58ff1b2650
+郑州经济生活广播（HLS）
+https://ls-hw.qtfm.cn/live/1221/64k.m3u8
+
+3457b17f-6cbc-411d-831a-7169983f4eb4
+Impacto Gospel Sul
+https://radiosnet.site/stream/redeimpactogospelsul
+
+a065a65f-e4df-4f56-93fc-1344fe6beb01
+Rádio Myago
+https://radio.myago.com.br/stream
+
+784b841c-96db-41dd-8c75-1383ab3153c4
+Rádio Verboone
+https://stm32.xcast.com.br:10226/stream
+
+8eeaff5a-c6fb-4b50-a52b-51934723b58c
+RNE 5 Jaén
+https://dispatcher.rndfnk.com/crtve/rne5/jae/mp3/high
+
+aed008d2-958c-4361-ba98-0afe0ee238b6
+Vintage 100.3 FM Mazatlán
+https://audiostreaming.luz.network/stream/14/;
+
+6f8cb4d9-4575-49a1-bd6a-ee927d76e10a
+福州音乐广播
+http://live.zohi.tv/audio/s10001-FM893/index.m3u8
+
+ae513bd4-a22e-4aec-85af-d06fcb4504fb
+Mundo Livre FM Londrina 93,1
+https://rrdns-continental.webnow.com.br/mllondrina.mp3
+
+5d3b3cd6-c973-423c-aa98-60ea595f7bec
+东海综合广播
+https://lhttp-hw.qtfm.cn/live/20500220/64k.mp3
+
+2e53a6dd-cc94-409d-b70c-459e4863f051
+新安县乐享1007
+https://lhttp.qtfm.cn/live/20500141/64k.mp3
+
+82474b99-d140-4dfa-a40d-560b9979beec
+郑州经典音乐广播
+https://lhttp-hw.qtfm.cn/live/1223/64k.mp3
+
+b3a7491f-e14e-4c1e-83c2-f404e084207b
+Radio Leve - Santos
+https://s09.maxcast.com.br:8098/live
+
+7156caf1-495e-11e8-b1b0-52543be04c81
+Wukin News TV
+http://live.wjyanghu.com/live/CH1.m3u8
+
+202890b4-7b09-4d90-86e2-3824bced8d54
+大连新闻综合广播
+https://lhttp-hw.qtfm.cn/live/1089/64k.mp3
+
+28406d8e-711e-4495-868e-17f68a62b1d3
+La Bestia Radio
+https://streams.radio.co/s4aaec47cd/listen
+
+10e8c956-d80b-40d6-a16e-47d966665e3f
+Radio RCI
+https://nl.digitalrm.pt:8002/stream
+
+51528f26-a39b-40a9-a7e0-8177a9a7762a
+Jocavi Radio
+https://sp0.redeaudio.com/9930/stream
+
+d3003a11-937b-4fa2-8101-4af058eda2d9
+Taiyuan Private Car
+https://lhttp.qingting.fm/live/4018/64k.mp3
+
+ecd9e939-71fa-4aa9-bcd1-4868d93746dc
+Rádio Imprensa
+https://cloud1.cdnseguro.com:20024/stream
+
+f1b146a5-79c7-4f92-b558-2cfbb3e847b5
+郑州文体旅游广播（HLS）
+https://ls-hw.qtfm.cn/live/1222/64k.m3u8
+
+0a7b77fc-f994-46a3-8392-48ed4f6b953e
+厦门音乐广播（HLS）
+https://ls-hw.qtfm.cn/live/1739/64k.m3u8?format=aac
+
+c9ca6e82-a0a2-40f4-b69b-90e489a32fef
+Rádio Aliança Com O Céu
+https://radiosnet.site/stream/radioaliancacomoceu
+
+ea035d44-e6bf-4974-9bf0-a766b44df5ac
+Rádio Joli MPB
+http://stream.zeno.fm/mrutsyhkc3quv
+
+5235fa7f-8762-4f81-8397-947d43252e85
+13C
+https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/5c915497c6fd7c085b29169d/playlist.m3u8
+
+0bd44f33-ed15-4590-a505-6468c50f5cda
+RNE 1 Jaén
+https://dispatcher.rndfnk.com/crtve/rne1/jae/mp3/high
+
+971fd611-7552-4ef2-8cf9-302d73e9e1ab
+Rádio Cordeiro 
+https://stm7.painelcast.com:7590/stream
+
+aeb1fa8e-14a5-11e9-a80b-52543be04c81
+长沙品味音乐广播
+http://lhttp.qingting.fm/live/4930/64k.mp3
+
+e826269f-751c-11e9-af37-52543be04c81
+青岛音乐•体育广播
+http://lhttp.qingting.fm/live/1677/64k.mp3
+
+0ed5a697-31d6-401b-bfa5-bb9d13156e24
+Morena FM 98
+https://ssl1.transmissaodigital.com:2692/stream
+
+07604a13-094e-4eb1-83c3-0adf5d77a8a9
+Jovem Pan Natal
+http://pannatal.jmvstream.com:8522/stream/
+
+a816434f-ba86-11e8-aaf2-52543be04c81
+Kiangsu News Radio
+http://lzlive.vojs.cn/5Fo8mMX/92/live.m3u8
+
+c19e39ff-a86f-4d55-a4c1-55e9d791f59a
+MDK Space Radio
+https://radio.mdkband.com/stream.mp3
+
+db84ac0b-120f-48aa-936c-730b70a3b9db
+Radio Itataia
+https://radio.saopaulo01.com.br/8270/stream
+
+4eff3e41-cd0d-4c2b-a2f2-2b95e3fde353
+Radio Pregação 24 Horas
+https://stm23.xcast.com.br:12454/stream
+
+fb2fead7-6bb8-4e9a-9f61-2df83c50e467
+Regional AM
+https://8080.brasilstream.com.br/stream
+
+9bd41758-da1d-45e4-a200-606dde66379e
+新乡综合广播（HLS）
+https://ls-hw.qtfm.cn/live/1228/64k.m3u8
+
+6adee28a-bc66-4a2d-a0da-af8aeb1f93ba
+江西文艺音乐广播（HLS）
+https://ls-hw.qtfm.cn/live/1802/64k.m3u8?format=aac
+
+498e6314-7c06-4890-9997-a7f2dfa4c104
+Rádio Aroeiras Gospel
+https://radiosnet.site/stream/radioaroeirasgospel
+
+18c9a96d-a7e5-4d48-902c-defa5bd7d9c1
+Radio Universidad - FM91.1 UTN Resistencia
+http://01.solumedia.com.ar:8336/
+
+6fe2206f-31cc-4b0e-a55b-16ef2188afe0
+Radioroins
+https://stream.zeno.fm/dd3rxeuxznhvv
+
+a58baf6a-e226-4b6b-aba8-fbe639d88097
+Rádio Regional do Centro
+https://nl.digitalrm.pt:8030/stream?1671017145140=
+
+08824e6f-0f14-4dc4-9e84-b100c3c1a338
+Tre Raadio Ring FM
+https://cdn.treraadio.ee/ringfm
+
+a203a76a-0d93-4474-acad-f0dece368b19
+吕梁交通广播
+https://lhttp-hw.qtfm.cn/live/4899/64k.mp3
+
+97085316-0ef6-4560-a71c-9c6d264929a1
+常州音乐广播
+https://lhttp-hw.qtfm.cn/live/2799/64k.mp3
+
+13e10c24-154a-4c0f-bd7c-eb6695c6065f
+安庆综合广播
+https://lhttp.qingting.fm/live/1965/64k.mp3
+
+b1ac53da-6e94-41f4-95c1-fcd9bf1cc4a4
+陕西音乐广播
+https://lhttp.qtfm.cn/live/4873/64k.mp3
+
+73677929-86b7-4163-8860-58410af2b03a
+邢台综合广播
+https://jwcdnqx.hebyun.com.cn/live/xinxingtaiRD/1500k/tzwj_video.m3u8
+
+7cfd89d6-3d5e-4940-8992-1ad1b7ab2c84
+魏县人民广播电台
+http://lhttp.qingting.fm/live/20212412/64k.mp3
+
+7b6c8b15-4fa1-4a11-a737-d34a8b428151
+105.4 Cascais - O Rock da Linha
+https://play.radioregional.pt:8220/stream/2/;;/stream.mp3
+
+20555741-1426-44a2-b0cb-d45654b754f8
+盘山电台FM93.9
+http://live.ximalaya.com/radio-first-page-app/live/1069/64.m3u8
+
+83b848cb-7f5d-4606-a879-6be199c0de81
+Rádio Dom Bosco FM
+https://stream.streamaudio.de:8000/radio-dom-bosco-fm
+
+8a312593-b0aa-4761-b2cf-864c33afaede
+Yumi Co. Radio
+https://yumicoradio.net/stream_aac64
+
+db7ac6d9-902a-4b40-8ddf-12686ecf0d1b
+NWOBHM
+https://stream.zeno.fm/admqxb7de2zuv
+
+8fb8b928-60a4-4ce1-b29d-8695874bd7d9
+Radio RCA Banjar
+https://stream.pasopatiradio.com/rcabanjar
+
+59b58bbf-ff35-4da0-be84-a1208a1346f0
+Regional FM
+https://icecast.loopert.com/118
+
+ff0047f5-1b4b-4a20-b390-b46dbb2becad
+Rádio Infinita Graça
+https://stream2.svrdedicado.org/8158/stream
+
+0ae8ed2c-778e-43d4-bb26-656b2afcc576
+Vida Nova Web Rádio
+https://player.srvsh.com.br/proxy/8094
+
+72d1a581-6b2a-4442-a1fd-aafc3e185821
+新乡交通广播（HLS）
+https://ls-hw.qtfm.cn/live/1229/64k.m3u8
+
+bfc39bfb-07a6-4106-b101-4b553374fae1
+南昌交通音乐广播（HLS）
+https://ls-hw.qtfm.cn/live/1804/64k.m3u8?format=aac
+
+dac87115-d159-4625-8324-396ea852c661
+Rádio Cidade - Jundiaí
+http://r18.ciclano.io:9693/stream?1653871323495
+
+b78c50fb-edb2-408b-bbb3-af680138bd25
+Rádio Curral Novo Gospel
+https://radiosnet.site/stream/radiocurralnovogospel
+
+fa79df9d-9b70-4162-a34c-0d0cc3884187
+Radio Universidad AM580
+https://radios.solumedia.com:10976/stream
+
+53beea5d-890e-42c3-9e87-ce515481d478
+RFM NOVAS
+https://22733.live.streamtheworld.com/RFM_FRESCASAAC.aac
+
+d75400d2-a442-4d33-a315-cec5e714f959
+梁平融媒体中心综合广播
+https://lhttp-hw.qtfm.cn/live/20211646/64k.mp3
+
+2df5d1cd-7a03-45b4-8d85-fba7905ca655
+Radio Mast Portuguese
+https://streams.radiomast.io/ec065d59-f358-48c9-a288-4efc797e5860
+
+5e1ddf7e-8bbd-11e9-ad01-52543be04c81
+Rádio Miudos
+http://109.71.41.6:8020/live
+
+57c4f8b9-0262-4c02-adeb-e68c982f8445
+信阳平桥广播
+https://lhttp.qingting.fm/live/15318156/64k.mp3
+
+970ba0ca-6397-4249-86fa-7d9a28c8759c
+测试25
+http://d.liveatc.net/rjoo1
+
+df1895bc-9bed-4b95-8047-e74842d90c29
+Dão Digital
+https://nl.digitalrm.pt:8206/stream
+
+d432e55b-e425-406e-bcff-b1e252b99c5f
+Hunter.FM - O Canal Rock
+https://live.hunter.fm/rock_normal
+
+347fa8ef-ed35-495c-96d3-1b0504cce25c
+Bhasa FM
+https://c1.siar.us:10888/stream
+
+485e3f34-eed3-46e0-888b-314879fa5ace
+ON FM
+https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
+
+248dc698-01ab-4704-90b6-5e902ff63bee
+Yantai Economics
+https://lhttp.qingting.fm/live/1683/64k.mp3
+
+babaccbb-f9d2-40a8-aa8f-796c87c23480
+GOSPEL TEN
+https://stream.zeno.fm/mp6haue1zf9uv
+
+c71e5182-dfe3-4745-a908-cb2f0409ebe5
+Radio Cabiúna
+https://ice.fabricahost.com.br/radiocabiuna
+
+0ab8d53a-decd-4ca3-8d20-c439ab6b036a
+Radio Jazz Medley
+https://server01.ouvir.radio.br:8006/stream
+
+df53d609-46ef-49f0-86fd-7987bd4076cd
+Rádio Inspirações
+https://servidor27.brlogic.com:8070/live
+
+286a17fa-ecd0-41e3-ad3a-6f6d4a9e3bb1
+濮阳交通广播（HLS）
+https://ls-hw.qtfm.cn/live/1233/64k.m3u8
+
+026dac2f-47ba-47df-b691-d640dc9bc00e
+Rádio Tropical FM 94.7 MHz (Barbacena - MG)
+https://servidor37-5.brlogic.com:8044/live?source=website
+
+aa68b3bd-1487-41a7-b34a-796cce4f876d
+江西综合新闻广播（HLS）
+https://ls-hw.qtfm.cn/live/1809/64k.m3u8?format=aac
