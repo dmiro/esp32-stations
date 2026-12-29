@@ -94,10 +94,6 @@ https://a6.asurahosting.com:8840/radio.mp3
 - 0 N - K-Pop on Radio
 https://0n-kpop.radionetz.de/0n-kpop.aac
 
-0fc7173f-5106-4c47-9156-621124fb0803
-SBS Love FM
-http://serpent0.duckdns.org:8088/sbs2fm.pls
-
 3e5bf26f-970b-48df-a378-13fbc53d7024
 Conexion Kpop Girls groups
 https://stream.laut.fm/conexiongirlsgroups
@@ -114,10 +110,6 @@ b931cfd0-ce31-4bd8-891e-04e40550f3be
 Generacion Kpop
 http://stream9.mexiserver.com:8242/stream
 
-7078d270-62b8-49c3-a729-ad325d60d29c
-SBS PopAsia
-https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web
-
 2973ff08-fb80-4281-8b7a-33bd213b06d4
 juka radio kpop
 https://juka-kpop.stream.laut.fm/juka-kpop?t302=2021-04-01_09-03-35&uuid=6aa06ca0-9a01-407d-91af-155d24c5c405
@@ -126,17 +118,25 @@ https://juka-kpop.stream.laut.fm/juka-kpop?t302=2021-04-01_09-03-35&uuid=6aa06ca
 Conexion  kpop
 https://stream.laut.fm/conexionkpop
 
+0fc7173f-5106-4c47-9156-621124fb0803
+SBS Love FM
+http://serpent0.duckdns.org:8088/sbs2fm.pls
+
+7078d270-62b8-49c3-a729-ad325d60d29c
+SBS PopAsia
+https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web
+
 721b8f32-8071-4cca-a10f-c999d3b65346
 Exclusively BTS
 https://streaming.exclusive.radio/er/bts/icecast.audio
 
-03750ff6-6222-4672-8817-864830fac0eb
-Arirang Radio
-http://amdlive-ch03-ctnd-com.akamaized.net/arirang_3ch/arirang_3ch_audio/chunklist_b128000.m3u8
-
 7e0188a0-b332-405d-af8f-57da3223369b
 Listen.moe Kpop (MP3)
 https://listen.moe/kpop/fallback
+
+03750ff6-6222-4672-8817-864830fac0eb
+Arirang Radio
+http://amdlive-ch03-ctnd-com.akamaized.net/arirang_3ch/arirang_3ch_audio/chunklist_b128000.m3u8
 
 2e53ff8e-1d21-4e04-b0e9-f68257c4e7e9
 Only Hits K-Pop

@@ -6,10 +6,6 @@ e849a616-e2ff-4427-a2f6-a1071d2a073a
 GugakFM
 https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/chunklist_w253831608.m3u8
 
-656c6a0b-f0a8-4c8f-a0ef-97c72d130eef
-하늘호수24
-https://cast2.sayclub.com/saycast2/24sky/llhls.m3u8
-
 7702bb1f-26bf-4df6-9209-5f10fb847058
 SoneFM (SuwonFM)
 http://115.85.182.39/sonefm
@@ -42,10 +38,6 @@ http://andong.webcasting.co.kr:1935/live/amlive/playlist.m3u8
 마포FM
 http://115.85.182.39/mapofm?type=.mp3
 
-54ac5316-5788-452f-a15b-5a53c79d0375
-K-RADIO
-https://s5.radio.co/s0a9796fe3/listen
-
 7ecf4a00-7be0-11e9-aa30-52543be04c81
 gukak
 http://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8
@@ -53,10 +45,6 @@ http://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8
 44dc6d1c-abe5-402a-be20-3545a0a13101
 Floyd Server (Rock Ballad...From 09/25/05)
 http://1.uicl.co.kr:8000/;
-
-a5e6a0b8-b68e-4931-80c6-1861299fad86
-FEBC Seoul 106.9 FM (서울극동방송)
-http://mlive2.febc.net:1935/live/seoulfm/playlist.m3u8
 
 1cedd673-4904-412b-aed2-6eca20cb2240
 WOWCCM
@@ -166,9 +154,9 @@ http://serpent0.duckdns.org:8088/cpbc.pls
 EBS TV-2
 http://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
 
-0fc7173f-5106-4c47-9156-621124fb0803
-SBS Love FM
-http://serpent0.duckdns.org:8088/sbs2fm.pls
+656c6a0b-f0a8-4c8f-a0ef-97c72d130eef
+하늘호수24
+https://cast2.sayclub.com/saycast2/24sky/llhls.m3u8
 
 f45521f5-8493-4281-a5e6-12195c6807d1
 Akal Sound Sanctuary Radio (432Hz)
@@ -182,29 +170,25 @@ e0df5138-3057-4f08-b1e9-1a6b72e0f4ad
 KBS Classic FM
 https://zstream.win/pls/kbs_1fm.pls
 
-7a32f2f3-e429-11e8-a9cc-52543be04c81
-EBS TV-Kids
-http://ebsonairios.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+54ac5316-5788-452f-a15b-5a53c79d0375
+K-RADIO
+https://s5.radio.co/s0a9796fe3/listen
 
 a70d424e-e428-11e8-a9cc-52543be04c81
 EBS TV-i
 http://ebsonairios.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
 
+a5e6a0b8-b68e-4931-80c6-1861299fad86
+FEBC Seoul 106.9 FM (서울극동방송)
+http://mlive2.febc.net:1935/live/seoulfm/playlist.m3u8
+
 4e050a3d-b7c9-11e9-acb2-52543be04c81
 Gukak TV
 http://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
 
-1a512cf7-f77c-49c0-b42d-4e3db0656b6a
-JeonjuFM
-http://radiostream.communityradio.kr/jcfm1
-
 3058649c-068d-43e8-8c47-4a5a89dbdc4c
 CBS 표준FM 98.1
 https://m-aac.cbs.co.kr/mweb_cbs981/_definst_/cbs981.stream/playlist.m3u8
-
-480e1b12-7e69-4824-980b-68bf799c97a2
-Korean city pop
-http://65.21.61.215:8000/citypoptwo
 
 19f6670a-7d9f-4c71-af22-c112f7fee450
 CBS 파워라디오 [Music FM]
@@ -250,14 +234,6 @@ http://live07.inlive.co.kr:21110/
 ソウルAIラジオ (Seoul AI Radio Japanese)
 https://audio.kimkj.com/radio/ja.mp3
 
-6f6ea925-4bc3-4dbc-8990-7f48c6f24cb9
-REPLAY NEWS - 한국어   5분마다 뉴스 라디오
-https://replaynewskr.ice.infomaniak.ch/replaynewskr-128.mp3
-
-1cc29b79-7be3-11e9-aa30-52543be04c81
-SBS Power FM
-http://serpent0.duckdns.org:8088/sbsfm.pls
-
 3a6cf532-d730-4b92-91bf-f3d5434a2159
 MBC충북 표준FM
 http://211.33.246.4:32954/radio_stfm/myStream.sdp/chunklist_w392819215.m3u8
@@ -266,6 +242,14 @@ ce8fa72b-4df6-11e8-a4d1-52543be04c81
 Arirang TV
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 
+7a32f2f3-e429-11e8-a9cc-52543be04c81
+EBS TV-Kids
+http://ebsonairios.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+
+1a512cf7-f77c-49c0-b42d-4e3db0656b6a
+JeonjuFM
+http://radiostream.communityradio.kr/jcfm1
+
 e9307192-2116-4d23-a2a2-93a0e662150a
 FEBC 제주극동방송 FM 104.7
 http://mlive2.febc.net:1935/live/jejufm/playlist.m3u8
@@ -273,6 +257,10 @@ http://mlive2.febc.net:1935/live/jejufm/playlist.m3u8
 10fbdfdd-2a6f-49fb-a035-8963c57f52e8
 YTN 라디오
 http://zstream.win/radio/ytn/radio
+
+480e1b12-7e69-4824-980b-68bf799c97a2
+Korean city pop
+http://65.21.61.215:8000/citypoptwo
 
 00f532d5-7b4b-4f6f-8195-bef905df50ab
 Arirang Radio
@@ -290,29 +278,49 @@ https://radio.verthi.me/stream/kr-news.aac
 Classic Odyssey
 http://classic4u.inlive.co.kr/live/listen.pls
 
-2e7e7eae-ce9e-4d5c-80c4-1304940b8f3c
-AFN Humphreys
-https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_OSN_SC
+6f6ea925-4bc3-4dbc-8990-7f48c6f24cb9
+REPLAY NEWS - 한국어   5분마다 뉴스 라디오
+https://replaynewskr.ice.infomaniak.ch/replaynewskr-128.mp3
 
-c60ab0ce-723c-43a9-85a4-ff544710f27f
-OBS 라디오
-https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8
+0fc7173f-5106-4c47-9156-621124fb0803
+SBS Love FM
+http://serpent0.duckdns.org:8088/sbs2fm.pls
 
 9b8512b7-436d-4da8-8777-633ad9b6671f
 CBS JOY4U
 https://m-aac.cbs.co.kr/mweb_cbscmc/_definst_/cbscmc.stream/playlist.m3u8
 
-427da114-be59-4272-9372-9af9e84a7f39
-ARA FM
-http://141.164.38.238/listen/ara_fm/radio.mp3
-
 6ad5927a-7ef7-456c-ad54-059873ff9f28
 TBS FM 95.1
 https://cdnfm.tbs.seoul.kr/tbs/_definst_/tbs_fm_web_360.smil/chunklist.m3u8
 
+2e7e7eae-ce9e-4d5c-80c4-1304940b8f3c
+AFN Humphreys
+https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_OSN_SC
+
 af3383f6-5452-4726-a2c1-c35b26312074
 The Maestro Radio – Korea
 https://radio.themaestroradio.com/listen/maestro_korea/radio.mp3
+
+1cc29b79-7be3-11e9-aa30-52543be04c81
+SBS Power FM
+http://serpent0.duckdns.org:8088/sbsfm.pls
+
+c60ab0ce-723c-43a9-85a4-ff544710f27f
+OBS 라디오
+https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8
+
+427da114-be59-4272-9372-9af9e84a7f39
+ARA FM
+http://141.164.38.238/listen/ara_fm/radio.mp3
+
+8dc941a6-c866-4552-9fea-541c137cfb5d
+kbs해피fm
+http://serpent0.duckdns.org:8088/kbs2radio.pls
+
+7e0188a0-b332-405d-af8f-57da3223369b
+Listen.moe Kpop (MP3)
+https://listen.moe/kpop/fallback
 
 24163c48-89c6-4d34-99b7-a3c2e9d4cadd
 yojosuknam Radio
@@ -322,17 +330,9 @@ https://stream.yojosuknam.com/live.mp3
 Arirang Radio
 http://amdlive-ch03-ctnd-com.akamaized.net/arirang_3ch/arirang_3ch_audio/chunklist_b128000.m3u8
 
-8dc941a6-c866-4552-9fea-541c137cfb5d
-kbs해피fm
-http://serpent0.duckdns.org:8088/kbs2radio.pls
-
 c6526df4-0e1f-4f95-baea-3483f8ca7bf1
 MBC Munhwa Bangsong FM 4U
 http://211.33.246.4:32954/radio_fm/myStream.sdp/playlist.m3u8
-
-7e0188a0-b332-405d-af8f-57da3223369b
-Listen.moe Kpop (MP3)
-https://listen.moe/kpop/fallback
 
 3043d560-4358-4583-9e29-9fce6777a09c
 CBS 음악 FM
