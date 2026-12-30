@@ -5,7 +5,7 @@ top_click.txt
 1000
 
 country_es.txt
-1802
+1808
 
 lang_es.txt
 2000
@@ -14,7 +14,7 @@ tag_dance.txt
 2000
 
 tag_90s.txt
-1293
+1299
 
 country_us.txt
 2000
@@ -26,7 +26,7 @@ country_fr.txt
 2000
 
 country_kr.txt
-87
+88
 
 tag_kpop.txt
 36

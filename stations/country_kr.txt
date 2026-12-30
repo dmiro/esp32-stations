@@ -30,10 +30,6 @@ https://audio.yojosuknam.com/radio/live.m3u8
 Soshi-Subs
 https://092007.xyz/radio/soshisubs
 
-1814c6bf-528b-446d-8f40-f5261a2b3b7b
-안동MBC AM
-http://andong.webcasting.co.kr:1935/live/amlive/playlist.m3u8
-
 875ed109-2dd2-47e4-b9b3-3fd10ca3d8ba
 마포FM
 http://115.85.182.39/mapofm?type=.mp3
@@ -86,10 +82,6 @@ f9ab75ae-a4ce-440a-8b29-1dab8ba76f5c
 TBN 교통방송
 http://radio2.tbn.or.kr:1935/gyeongin/myStream/playlist.m3u8
 
-7a72aa80-3902-4d73-a548-db81ac780240
-Big B Radio - Kpop
-https://antares.dribbcast.com/proxy/kpop?mp=/s
-
 157bcaf5-d718-4ddf-bd97-adf23c78edc7
 Listen.Moe KPop Vorbis
 https://listen.moe/kpop/stream
@@ -130,14 +122,6 @@ https://bbstv.clouducs.com/bbstv-live/livestream/playlist.m3u8
 김경진 AI RADIO (Kim Kyung-jin AI Radio)
 https://audio.kimkj.com/radio/live.mp3
 
-7fa89c0b-5af8-429b-9c25-9bc5a10005ed
-Seoul AI Radio
-https://audio.kimkj.com/radio/en.mp3
-
-0225f295-0706-4d0f-ac6b-97f17f734ec4
-Radio IA Seúl
-https://audio.kimkj.com/radio/es.mp3
-
 ec7f2f09-085f-4145-87f3-a47f38425310
 freefm.lk - Korea South Sinhala Radio
 https://stream.zeno.fm/tghzpiblktzvv
@@ -170,6 +154,10 @@ e0df5138-3057-4f08-b1e9-1a6b72e0f4ad
 KBS Classic FM
 https://zstream.win/pls/kbs_1fm.pls
 
+1814c6bf-528b-446d-8f40-f5261a2b3b7b
+안동MBC AM
+http://andong.webcasting.co.kr:1935/live/amlive/playlist.m3u8
+
 54ac5316-5788-452f-a15b-5a53c79d0375
 K-RADIO
 https://s5.radio.co/s0a9796fe3/listen
@@ -198,10 +186,6 @@ https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3
 Buddhist True Network TV
 http://btn.nowcdn.co.kr/btn/btnlive01/playlist.m3u8
 
-db7b598f-2428-4b7f-bae3-677091ab4648
-MBC충북 FM4U
-http://211.33.246.4:32954/radio_fm/myStream.sdp/chunklist_w348337231.m3u8
-
 3965cbe4-e231-4ae3-b8ed-6e68fbfb33a2
 101.6 VERTHI Global - Seoul English News & Indie
 https://radio.verthi.me/stream/en-news.aac
@@ -218,21 +202,25 @@ b666f9d5-126e-48ce-8826-81fcfb065485
 EBS FM 104.5
 http://ebsonairiosaod.ebs.co.kr/fmradiobandiaod/bandiappaac/playlist.m3u8
 
-1ade2300-f75f-4dcd-aa77-06d276537c0e
-AFN GO HUMPHREYS The Eagle
-http://playerservices.streamtheworld.com/m3u/AFNP_OSNAAC.m3u
-
-b2b7599e-16b9-4225-9ffa-263b0cb541a6
-안동MBC FM4U
-https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8
-
 06c07813-9589-42ba-8e21-e83e997fc806
 Classic Odyssey
 http://live07.inlive.co.kr:21110/
 
+7fa89c0b-5af8-429b-9c25-9bc5a10005ed
+Seoul AI Radio
+https://audio.kimkj.com/radio/en.mp3
+
+0225f295-0706-4d0f-ac6b-97f17f734ec4
+Radio IA Seúl
+https://audio.kimkj.com/radio/es.mp3
+
 7246de14-2a3b-4b31-8d2a-7bee547e38c5
 ソウルAIラジオ (Seoul AI Radio Japanese)
 https://audio.kimkj.com/radio/ja.mp3
+
+772b95cf-31e8-41f9-bad3-a2da08495e39
+Oldpop Cafe
+http://cast.oldpopcafe.net:7080/
 
 3a6cf532-d730-4b92-91bf-f3d5434a2159
 MBC충북 표준FM
@@ -246,10 +234,6 @@ http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist
 EBS TV-Kids
 http://ebsonairios.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
 
-1a512cf7-f77c-49c0-b42d-4e3db0656b6a
-JeonjuFM
-http://radiostream.communityradio.kr/jcfm1
-
 e9307192-2116-4d23-a2a2-93a0e662150a
 FEBC 제주극동방송 FM 104.7
 http://mlive2.febc.net:1935/live/jejufm/playlist.m3u8
@@ -257,10 +241,6 @@ http://mlive2.febc.net:1935/live/jejufm/playlist.m3u8
 10fbdfdd-2a6f-49fb-a035-8963c57f52e8
 YTN 라디오
 http://zstream.win/radio/ytn/radio
-
-480e1b12-7e69-4824-980b-68bf799c97a2
-Korean city pop
-http://65.21.61.215:8000/citypoptwo
 
 00f532d5-7b4b-4f6f-8195-bef905df50ab
 Arirang Radio
@@ -270,6 +250,14 @@ dad75d66-3246-434f-b16c-83854fe573a0
 Arirang Radio
 http://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 
+7a72aa80-3902-4d73-a548-db81ac780240
+Big B Radio - Kpop
+https://antares.dribbcast.com/proxy/kpop?mp=/s
+
+db7b598f-2428-4b7f-bae3-677091ab4648
+MBC충북 FM4U
+http://211.33.246.4:32954/radio_fm/myStream.sdp/chunklist_w348337231.m3u8
+
 35d23dae-1d28-411e-8416-8710a7b671d0
 98.4 베르디 뉴스 - VERTHI News Seoul
 https://radio.verthi.me/stream/kr-news.aac
@@ -277,6 +265,10 @@ https://radio.verthi.me/stream/kr-news.aac
 8e068903-fbf8-4fac-aa9d-08b2b8d5eb47
 Classic Odyssey
 http://classic4u.inlive.co.kr/live/listen.pls
+
+1ade2300-f75f-4dcd-aa77-06d276537c0e
+AFN GO HUMPHREYS The Eagle
+http://playerservices.streamtheworld.com/m3u/AFNP_OSNAAC.m3u
 
 6f6ea925-4bc3-4dbc-8990-7f48c6f24cb9
 REPLAY NEWS - 한국어   5분마다 뉴스 라디오
@@ -286,9 +278,17 @@ https://replaynewskr.ice.infomaniak.ch/replaynewskr-128.mp3
 SBS Love FM
 http://serpent0.duckdns.org:8088/sbs2fm.pls
 
+1a512cf7-f77c-49c0-b42d-4e3db0656b6a
+JeonjuFM
+http://radiostream.communityradio.kr/jcfm1
+
 9b8512b7-436d-4da8-8777-633ad9b6671f
 CBS JOY4U
 https://m-aac.cbs.co.kr/mweb_cbscmc/_definst_/cbscmc.stream/playlist.m3u8
+
+480e1b12-7e69-4824-980b-68bf799c97a2
+Korean city pop
+http://65.21.61.215:8000/citypoptwo
 
 6ad5927a-7ef7-456c-ad54-059873ff9f28
 TBS FM 95.1
@@ -298,25 +298,33 @@ https://cdnfm.tbs.seoul.kr/tbs/_definst_/tbs_fm_web_360.smil/chunklist.m3u8
 AFN Humphreys
 https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_OSN_SC
 
+b2b7599e-16b9-4225-9ffa-263b0cb541a6
+안동MBC FM4U
+https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8
+
 af3383f6-5452-4726-a2c1-c35b26312074
 The Maestro Radio – Korea
 https://radio.themaestroradio.com/listen/maestro_korea/radio.mp3
-
-1cc29b79-7be3-11e9-aa30-52543be04c81
-SBS Power FM
-http://serpent0.duckdns.org:8088/sbsfm.pls
 
 c60ab0ce-723c-43a9-85a4-ff544710f27f
 OBS 라디오
 https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8
 
-427da114-be59-4272-9372-9af9e84a7f39
-ARA FM
-http://141.164.38.238/listen/ara_fm/radio.mp3
+1cc29b79-7be3-11e9-aa30-52543be04c81
+SBS Power FM
+http://serpent0.duckdns.org:8088/sbsfm.pls
 
 8dc941a6-c866-4552-9fea-541c137cfb5d
 kbs해피fm
 http://serpent0.duckdns.org:8088/kbs2radio.pls
+
+427da114-be59-4272-9372-9af9e84a7f39
+ARA FM
+http://141.164.38.238/listen/ara_fm/radio.mp3
+
+c6526df4-0e1f-4f95-baea-3483f8ca7bf1
+MBC Munhwa Bangsong FM 4U
+http://211.33.246.4:32954/radio_fm/myStream.sdp/playlist.m3u8
 
 7e0188a0-b332-405d-af8f-57da3223369b
 Listen.moe Kpop (MP3)
@@ -326,17 +334,13 @@ https://listen.moe/kpop/fallback
 yojosuknam Radio
 https://stream.yojosuknam.com/live.mp3
 
-03750ff6-6222-4672-8817-864830fac0eb
-Arirang Radio
-http://amdlive-ch03-ctnd-com.akamaized.net/arirang_3ch/arirang_3ch_audio/chunklist_b128000.m3u8
-
-c6526df4-0e1f-4f95-baea-3483f8ca7bf1
-MBC Munhwa Bangsong FM 4U
-http://211.33.246.4:32954/radio_fm/myStream.sdp/playlist.m3u8
-
 3043d560-4358-4583-9e29-9fce6777a09c
 CBS 음악 FM
 https://zstream.win/radio/cbs/musicfm
+
+03750ff6-6222-4672-8817-864830fac0eb
+Arirang Radio
+http://amdlive-ch03-ctnd-com.akamaized.net/arirang_3ch/arirang_3ch_audio/chunklist_b128000.m3u8
 
 2672e98d-b642-456e-8d77-e331ab4e007c
 KBS Cool FM
