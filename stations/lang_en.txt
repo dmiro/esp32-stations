@@ -178,6 +178,10 @@ https://cybergrokr-stream.cybergrokr.workers.dev/stream.mp3
 Bluffphonica 
 http://stream.laut.fm/bluffphonica.m3u
 
+d61257fb-418e-4cde-9871-cdadeb010f47
+Level Up
+https://live.tambayan.app/levelup.mp3
+
 42e5fd7c-8083-4e30-a555-9d7bfdeb9234
 Smooth North Wales and Cheshire
 https://media-ssl.musicradio.com/SmoothNorthWalesMP3
@@ -206,6 +210,14 @@ bedbb0d5-3a1e-4c69-9854-c2f324089de7
 Exclusively Pink
 https://live.mystreaming.net/er/pink/icecast.audio
 
+c1259ed1-7c09-4a28-aad1-82934baa92f8
+Moka Tunes
+https://admin.mokatunes.com/radio/8000/radio.mp3
+
+4d1f8f2a-64a0-4bb4-a919-bb941c8bbc46
+Swiss Art Radio
+http://sirius.shoutca.st:9101/;
+
 27dc5b44-4fce-4751-b793-6495a67aa80e
 KFM Edge
 https://listen.radioking.com/radio/453416/stream/508289
@@ -217,6 +229,22 @@ http://stream.zeno.fm/raoopfak6k2vv
 ec9db079-d8cc-463a-9f4e-ce86ea2beef5
 CKRZ 100.3  "Voice of the Grand" Ohsweken, ON 
 https://stream2.statsradio.com:8132/stream
+
+bee54b49-73b7-470f-afe5-22403d124871
+Breeze Totally 80s
+https://playerservices.streamtheworld.com/api/livestream-redirect/BREEZE80S_S01.aac
+
+cc8e038d-085b-466c-a287-4371efb8de9d
+Reva 63
+https://ecmanager3.pro-fhi.net:2025/stream
+
+bbcbf7fc-4cff-42cf-957d-a7055023a140
+SOS Cartel Radio
+https://listen.radioking.com/radio/641698/stream/704734
+
+416b8d60-877d-4753-98ff-eddcbb8ba99c
+Radionorine
+https://radio7.pro-fhi.net:19064/stream
 
 8914ff8f-708e-41a3-ae64-d3a6d985f907
 VMFM 91.7
@@ -438,6 +466,14 @@ https://live.mystreaming.net/er/pussycatdolls/icecast.audio
 Hartford Bible Students Radio
 https://streamer.radio.co/se1aece429/listen
 
+4348ebfe-4f05-4a4f-9cbd-c896f1804da9
+WUUF Big Dog Country 103.5
+https://ice66.securenetsystems.net/WUUF
+
+d5d40a3d-d605-4ed0-b4e9-e50053d77606
+JOY Radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/JOY1250AAC.aac
+
 6f6fd425-d2b3-4296-a1a9-63a4c83eaab1
 KZZH-LP
 https://s2.stationplaylist.com:7090/listen.mp3.m3u
@@ -470,6 +506,10 @@ fa791962-a7cc-4879-88e1-0b71f62423d0
 CKCQ "Cariboo Country" 100.3 Quesnel & 570 Williams Lake, BC
 https://vistaradio.streamb.live/SB00071
 
+c0ca5aea-fab6-497e-83cc-5eb3d64d4fc7
+Breeze Sleep
+https://playerservices.streamtheworld.com/api/livestream-redirect/BREEZESLEEP_S01AAC.aac
+
 96130607-0601-11e8-ae97-52543be04c81
 France Bleu Champagne-Ardenne
 http://direct.francebleu.fr/live/fbchampagne-midfi.mp3
@@ -477,6 +517,22 @@ http://direct.francebleu.fr/live/fbchampagne-midfi.mp3
 e030f166-f1e9-49a2-95d1-aefc226c0461
 CFZN-FM "93.5 Moose FM" Haliburton, ON 
 https://vistaradio.streamb.live/SB00113
+
+d7373864-03c9-48bb-a3a2-951cdd389190
+La valse des as
+https://listen.radioking.com/radio/617416/stream/679360
+
+bd429bd7-f19b-4f58-a594-fff626c99e8b
+Radio 3DFM
+https://3dfm.ice.infomaniak.ch/3dfm-128.mp3
+
+7d5cf478-eb64-4bfb-b164-5e93c8de69b7
+Radio Alto
+https://live.aurafm.org/Radio-Alto
+
+94edead2-d463-4e48-a7e0-e1785e3e3910
+Générikids
+https://listen.radioking.com/radio/497599/stream/554719
 
 7e378609-8644-46e1-859a-e66cf32b5fe2
 La radio sous la cerise 
@@ -554,10 +610,6 @@ adab596a-1c4a-4b09-b753-5ebb7d27cc28
 JPR Rhythm & News
 https://stream.zeno.fm/zuackvt58ptuv.m3u
 
-cac4c694-99b2-40eb-8957-6361e7d3768e
-Reform Radio
-https://testform.out.airtime.pro/testform_a
-
 0ae89ee6-6fcd-4e87-bdde-918462fc4961
 Radio Top Resistencia
 https://live-ar1.cdnrad.com/hls/radio-2075/live.m3u8
@@ -613,10 +665,6 @@ https://listen.radioking.com/radio/275539/stream/321142
 61d71b8f-2bb2-4fd7-862c-aabd4a42c2c2
 KICD
 https://live.amperwave.net/manifest/saga-kicdamaac-hlsc1.m3u8
-
-48ca33a8-ace8-45ca-abf2-370fe73336ed
-WIXY 100.3
-https://live.amperwave.net/manifest/saga-wixyfmaac-ibc1
 
 a6a08ff2-eb8d-4a49-bb1e-93542f30e7cf
 2NVR - Nambucca Valley Radio - Nambucca Heads - 105.9 FM (MP3)
@@ -730,10 +778,6 @@ c85b4801-6bdb-48ae-beec-ace50fb02ab3
 WABE
 https://26353.live.streamtheworld.com/WABEFM_HD1.mp3
 
-960da3ae-0601-11e8-ae97-52543be04c81
-WORT 89.9 Madison, WI
-http://stream.wort-fm.org:8000/high.mp3
-
 b832a14b-bca4-425f-aa9d-e4de4c09d0cc
 HearMe - 90s R&B
 https://radio.hearme.fm:9730/stream
@@ -754,9 +798,21 @@ d3ce7c33-e0a1-4d2d-a76c-b05dbe77dae9
 Australian Digital Radio Network - The Spice Girls (MP3)
 http://abm21.com.au:8000/CONTAINER160
 
+fd9821f6-7c98-4a39-ba72-6a2258c116ec
+New Life Christian Radio 100.5
+https://stream.zeno.fm/6c3dhrvcp98uv
+
 b3889f52-f39c-4aa4-9a4e-251811df0561
 KYMG 98.9fm
 http://stream.revma.ihrhls.com/zc3018
+
+5be96a54-52f7-4f4c-8f75-c20b8efe005c
+q18246p26
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246p26
+
+a6e5e812-cf06-4475-a241-e25ec1bbb24c
+q18878d18
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18878=q18878d18
 
 48683066-a5a0-48be-805e-76ab6ffc15c6
 Rhubarb Radio
@@ -765,6 +821,18 @@ https://securestreams2.autopo.st:1234/stream#.mp3?1702339792481
 9611ee47-0601-11e8-ae97-52543be04c81
 181.FM - Smooth AC
 http://www.181.fm/stream/pls/181-smoothac.pls
+
+b66722c2-1d73-4cb5-8cec-c691e8bc5d3d
+TRAN6STOR
+https://tran6stor.ice.infomaniak.ch/tran6stor-128.mp3
+
+bd4b4d64-65f3-40e6-a930-0ba7f924c5b6
+NVS Radio
+https://hosting.studioradiomedia.fr:2125/stream
+
+29296d35-e49d-4af4-b580-b7aec281dc92
+Radio Semnoz
+https://listen.radioking.com/radio/76072/stream/114109
 
 7ec03322-6e64-404d-9ade-29871903ace8
 Trash Can Radio
@@ -797,10 +865,6 @@ https://backupradiostreaming.zbc.co.zw:8010/radio.mp3
 594310de-17ab-413a-bfd6-02f31b26dd4e
 Radio Férémandougou FM
 https://stream.zeno.fm/slsb3sxzxqxvv
-
-96b0d68b-a57d-46e0-a33d-29b9238b07ae
- EL CLUB DE LA PLUMA
-https://streaming01.shockmedia.com.ar:10728/stream
 
 c9697fa8-b4af-407f-8df6-c5c7861c3f5f
 Inner Sanctum Mysteries (radio) | Stupid Potato
@@ -994,9 +1058,21 @@ https://stream.revma.ihrhls.com/zc1913
 Australian Digital Radio Network - Club Tracks (MP3)
 http://abm22.com.au:8000/CONTAINER12
 
+487cec86-ca9c-481b-a3e7-5b7eccbe9dc2
+KKAY 1590
+http://s7.voscast.com:7958/listen.pls
+
 0ba3a22b-a77d-4c51-a586-09c1bab45d0d
 KRR - Kandos - 98.7 FM (AAC)
 http://playerservices.streamtheworld.com/api/livestream-redirect/2KRRAAC.aac
+
+48dc61e5-dffc-4a0b-b951-99617eb5eeb1
+5AU 97.9
+https://playerservices.streamtheworld.com/api/livestream-redirect/AUG_5AUAAC.aac
+
+cec12ac2-c696-45d7-a161-a54ce6d019c4
+2TLP 103.3 FM Ngarralinyi Radio
+https://stream.wwolfco.com/listen/2tlp/radio.mp3
 
 63d01766-32fa-4d0c-bfb0-c34c4b4aed18
 Joy hits channel 
@@ -1017,6 +1093,14 @@ https://radio.vbtc.vu/femmefm
 96131573-0601-11e8-ae97-52543be04c81
 France Bleu Pays de Savoie
 http://direct.francebleu.fr/live/fbpaysdesavoie-midfi.mp3
+
+b2d7d202-b8cd-4b6a-be5c-5acc4a5a629f
+Éclectique Radio
+https://listen.radioking.com/radio/133684/stream/173626
+
+998c5ff8-68aa-453a-a816-38617c260ff5
+M40 Studio Ghibli
+https://live.m40radio.fr/listen/m40-studio-ghibli/m40-studio-ghibli-128.mp3
 
 ea664b37-5e1e-45a1-8277-6aac57a12dcd
 106.3 Lafayette's Rock & Alternative
@@ -1218,10 +1302,6 @@ e4c45e95-6cf2-4dcc-af2c-3c609d3dc835
 Sfliny Classic Rock Music
 https://ec4.yesstreaming.net:3770/
 
-20299cef-ff9a-485e-9669-813877811ef1
-GotRadio - Today's Country
-http://pureplay.cdnstream1.com/6029_128.mp3
-
 c81a8fae-f8ef-4f53-a8da-39fd26040f29
 Smooth Teesside
 https://media-ssl.musicradio.com/SmoothNorthEastSMP3
@@ -1242,13 +1322,37 @@ https://stream.epic-classical.com/modern-classical
 SPACE DOGS RADiO
 https://betelgeuse.nucast.co.uk/stream/8072
 
+ef055f2a-8afb-4912-bf59-b8684ebaeb7a
+Lokobetar 99.2
+https://stream.zeno.fm/q4kfslhiwaktv
+
 3c5bb36b-dc71-4fc1-b1d7-77fd78281499
 Radio Kidnappers
 https://live.accessmedia.nz/Kidnappers.stream_aac/playlist.m3u8
 
+8e88320c-2a7a-49c7-91da-d95e70a3d955
+MBS Radio 95.4 FM
+https://stream.zeno.fm/vrwc8iesy7fuv
+
 63edd7cb-8a92-4bbf-ae61-4c24b90b376c
 Abaco Libros y Café Radio 
 http://radio30.virtualtronics.com:8638/;
+
+b9bd7d90-7cb4-4589-8363-be4e531f41cb
+C90 (CJPN 90.5 Fredericton)
+https://stream2.statsradio.com:8022/stream
+
+409f2e95-a7e4-4815-b914-65b492964782
+CJJC The Rock 98.5
+http://158.69.146.53:8000/CJJC/aac_high
+
+54625bd2-5072-4da8-ab15-16ffd96cb687
+q18246p27
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246p27
+
+8d3b5285-406c-44d7-906b-228a1c56b78d
+q18878d20
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18878=q18878d20
 
 9614e8d6-0601-11e8-ae97-52543be04c81
 Radio ISA Grenoble
@@ -1266,9 +1370,25 @@ daf5768f-048b-4c70-8084-a795fae32eb1
 World Buddhist Radio
 https://26343.live.streamtheworld.com/SAM11AAC025.mp3
 
+a50da04c-2a2f-4436-85d7-5225d8c898e1
+Radio Constellation Culturelle (RCC)
+https://stream.zeno.fm/mvp5genbe8zuv
+
+bf2e2bba-e049-41d6-b0aa-44de6085ec02
+Magical Disney La Radio
+https://manager.onde360.fr/listen/magical_disney_la_radio/radio.mp3
+
+c5c5d6f2-2ede-4634-999b-df4310d3f93c
+Melradio
+https://stream.zeno.fm/kpm4mnh4zehvv
+
 cfe03119-0437-4b8d-b9fd-2bace1551bd1
 Tonic Ska Radio
 https://eu10.fastcast4u.com/tonicska
+
+ffa76c15-af77-48b4-832f-78d49e5c6254
+Battlvictoryrecords
+https://battlvictoryrecords.stream.laut.fm/battlvictoryrecords
 
 071aafa7-4d11-43c7-b738-747a4f20db18
 KSFS Embrace the Chaos
@@ -1297,10 +1417,6 @@ https://live.amperwave.net/manifest/monroecounty-wdkxfmaac-ibc1
 47ae89d9-4648-4536-b555-4d9be071d966
 Néric Collection
 https://radio.neric-collection.fr/listen/neric_collection/radio.mp3
-
-869aed72-cf94-4fb5-868e-a54321c51081
-Radio Paradise Main Mix 320 MP3
-http://stream.radioparadise.com/mp3-320
 
 3c4e7505-a484-4148-8fcc-42142b928bc1
 Nostalgie La Rochelle
@@ -1522,10 +1638,6 @@ c6912735-19a9-43ad-a09e-7bc73cabb8de
 Radio Art - Johannes Brahms
 http://air.radioart.com/fJohannes_brahms.mp3
 
-25884c17-16c5-4231-a95c-43401b5004b6
-HearMe - Adagios Radio
-https://radio.hearme.fm:9030/stream
-
 cd8af9cc-1ca5-4524-93a2-fb16f196987c
 CKGA 650 AM - VOCM Gander
 https://newcap.leanstream.co/CKGAAM
@@ -1546,6 +1658,14 @@ https://s3.myradiostream.com/4976/listen.mp3
 4MK - Mackay - 1026 AM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/MAC_4MKAAC.aac
 
+a1a7e82a-e3b9-47ca-bc7f-3cd1c9238b35
+Ceol FM Energetic
+http://ceol.fm:8000/energetic.mp3
+
+9af95cbc-2af8-429a-b1f1-0aa8143c45e9
+q18246p28
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246p28
+
 e1bd4a00-7c0f-4c50-abc6-91fff1f53f21
 Jazz Cafe
 http://radio.wanderingsheep.tv:8000/jazzcafe
@@ -1562,9 +1682,29 @@ https://stream.zeno.fm/annpmyskb4jtv
 KMBI - Moody Radio Northwest
 https://playerservices.streamtheworld.com/api/livestream-redirect/KMBIFM.mp3
 
+d1235874-3054-4c23-bc04-fe00b491fb34
+rova Big Country
+https://playerservices.streamtheworld.com/api/livestream-redirect/BIGCOUNTRY_S01.aac
+
 96141da6-0601-11e8-ae97-52543be04c81
 100% Radio Pau
 http://100radio-pau.ice.infomaniak.ch/100radio-pau-128.mp3
+
+6f58d479-7f84-43c2-a1d8-2116f9257608
+Flyweb Tropikal
+https://ecmanager6.pro-fhi.net:1040/;
+
+c2e8bfec-ae36-43bb-b127-ff5eb7b16c4b
+M40 Original
+https://live.m40radio.fr/listen/m40-original/m40-original-128.mp3
+
+6e9fde3a-2ea1-43f6-9f42-d58ad21f1441
+Eclipse
+https://stream10.vestaradio.com/ECLIPSE
+
+a0543183-e4a7-4597-9163-bd672964d313
+M40 Zouk
+https://live.m40radio.fr/listen/m40-zouk/m40-zouk-128.mp3
 
 47620077-20c1-11ea-a955-52543be04c81
 SomaFM Groove Salad Classic (64k AAC)
@@ -1826,17 +1966,9 @@ e36863f8-018d-4942-ad6b-75b9b7a8c771
 Smooth Bristol and Bath
 https://media-ssl.musicradio.com/SmoothBristolMP3
 
-eb03933c-bc49-4da6-873c-afdd9b1b9837
-Inspiration FM 107.8
-https://radio.canstream.co.uk:8078/inspirationfm.mp3
-
 2d894188-6991-11e9-af37-52543be04c81
 CJOK "Country 93.3" Fort McMurray, AB
 https://rogers-hls.leanstream.co/rogers/for933.stream/playlist.m3u8
-
-242647ba-9809-4535-b1e9-f8cb909f1c69
-KGBO Gumbo Radio
-https://www.frankisup.com/gumbo/stream
 
 fb19555c-ec5c-469e-9874-4365a2dbdfce
 Family Life Now
@@ -1858,13 +1990,21 @@ http://n09.radiojar.com/4f89tufzv9duv
 Brae Wave Radio
 https://s3.citrus3.com:2000/stream/braewave?mp3
 
-95cd0f3f-5dd3-45d6-88b4-228c6b65a263
-Jazz Razzmatazz Radio
-https://puma.streemlion.com:2680/stream
+eda0a20a-520a-40a9-bf24-b80d5cec05e7
+313.FM
+http://icecast.ofdoom.com:8000/burst.mp3
+
+e574447b-9390-464c-beea-b9e10f48a7fa
+YOU FM 89.8
+https://streaming.fabrik.fm/youfm/echocast/audio/low/index.m3u8
 
 b3efdf8f-dba0-11e9-a8ba-52543be04c81
 Radio Terminal
 https://air.radioterminal.si/live
+
+ce361c62-5ec5-42de-ad11-9ed39ec4dac7
+q18246p29
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246p29
 
 298590c4-3a91-46cd-baa7-11192f3cf2c5
 KBYS College Radio
@@ -1874,6 +2014,14 @@ https://stream.kbys.fm/listen/college/radio.mp3
 KCFR 90.1 Colorado Public Radio - News  - Denver, CO  MP3
 http://livestream.cprnetwork.org/pls/live_newsinfo_mp3.pls
 
+b5d4cb1c-f2ae-4c13-9be8-8dbaba05504e
+Ride Time Radio
+https://stream.radio.co/sff9c88138/listen
+
+737adf5c-9530-4e44-a002-1be5530ec831
+Real FM (Fuerteventura)
+https://de1.streamingpulse.com/ssl/RealFMSpain
+
 fb7bdd90-fe04-4b66-bc37-66e31b0ef41b
 Radio Art - Insomnia Relief
 http://air.radioart.com/fInsomnia_relief.mp3
@@ -1881,6 +2029,18 @@ http://air.radioart.com/fInsomnia_relief.mp3
 e15e014b-f081-4659-a1f7-01fddbea96e7
 LU33 Emisora Pampeana AM 890 - Santa Rosa
 http://01.solumedia.com.ar:8324/stream
+
+bdbde330-eac7-4fcc-a80b-6271ff66e665
+Radio Avallon
+https://hosting.studioradiomedia.fr:2705/stream
+
+c39d0ba0-41bf-4fc6-a6f0-06277a15c9b9
+Radio Ripley
+http://radioripley.fr:8000/live
+
+be163cfa-e51d-4e32-8051-5fb1a67bc1b8
+Radio COSMIC
+https://radio10.pro-fhi.net/flux-vszytsmy/stream
 
 cc6e1e72-69e8-4a20-ac48-131325a1ff4d
 2TripleO - Sydney - 98.5 FM (AAC)
@@ -1930,10 +2090,6 @@ e9716004-9646-427b-9013-490d46219e72
 Radio Génération
 https://listen.radioking.com/radio/322058/stream/369815
 
-bcdbcbd8-f017-4c43-b7ec-e55504daeeef
-Soul Rhythms Radio 
-http://forwardmystream.com/soulrhythmsradiouk
-
 08afaf0e-21ff-4a03-b7fe-48a9598b17ea
 Jefferson Public Radio Rythym and News
 https://stream.zeno.fm/zuackvt58ptuv
@@ -1961,10 +2117,6 @@ https://live.amperwave.net/direct/adamsradio-wxtyfmaac-ibc1
 4ac0f894-d201-4759-a345-bebcedd2ff68
 RADIO DANCE années 90
 https://radiodance.streamingmedia.it/fr.aac
-
-cce43ad3-73c5-4aaa-b4af-2754277a40fd
-Totally Radio - Pop (MP3)
-http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_POP_S01.mp3
 
 681e50f4-cd4f-4c97-9ec3-451ad1117682
 Radio A
@@ -2074,10 +2226,6 @@ daad89ce-9bb7-4b53-859f-2e0cac709aa9
 My105.9FM
 https://streams.radiomast.io/d60da794-3bac-437f-8ffc-7a9f30c2a022?referer=onlinetingfm
 
-2d0750de-5042-4efe-b1f6-6b276def8532
-Bois d'Ebene
-https://stream.zeno.fm/utunwpbaptzuv
-
 6f4844b6-4eda-4a9b-bd2e-389dbf4391b1
 94.7 The Brew
 https://stream.revma.ihrhls.com/zc1901
@@ -2114,6 +2262,10 @@ https://war.streamguys1.com:7785/wuis.mp3
 Exclusively Jerry Lee Lewis
 https://live.mystreaming.net/er/jerryleelewis/icecast.audio
 
+16f715a5-0b51-440f-8a21-3957861334af
+Radio 2000
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO2000AAC.aac
+
 3cb76cc7-fa20-4c22-b33c-5268a2437e38
 ABC Country HLS
 https://mediaserviceslive.akamaized.net/hls/live/2038322/abccountry/index.m3u8
@@ -2130,6 +2282,10 @@ http://streams.radiomast.io/89e24041-fdab-4b2d-95bd-830f5bfda900
 107.5 KISS FM KKDM
 http://stream.revma.ihrhls.com/zc2740
 
+886a69bc-22c0-47c3-a763-866bc686e4f6
+Ceol FM Songs
+http://ceol.fm:8000/songs.mp3
+
 6e727b90-5158-11e8-a4d1-52543be04c81
 Brony Radio Germany (Mane Stream)
 http://radio.bronyradiogermany.com:8000/stream
@@ -2138,6 +2294,10 @@ c05ccb0b-1835-4510-b032-d3a6024ba90e
 Ruby Radio
 https://streams.egofm.de/ruby-hq
 
+d3d5486b-405a-4e1c-af2d-c528f2d6952b
+Mai Backyard Beats
+https://playerservices.streamtheworld.com/api/livestream-redirect/MAIDJ09_S01.aac
+
 c8229825-009c-4904-b185-c50113d16b2c
 Triple A FM - Wagga Wagga - 107.1 FM (HTTPS) (MP3)
 https://stream.tripleafm.com.au//
@@ -2145,6 +2305,18 @@ https://stream.tripleafm.com.au//
 0f1e4b98-2321-4adf-9605-c27c9dabaddb
 Radio Calvi Citadelle
 http://37.59.104.28:8020/radiocalvicitadelle
+
+c3a741b6-0764-4e31-bc71-e8d0aee27b81
+Caraibes Vybz Station
+https://listen.radioking.com/radio/519/stream/1955
+
+414a7c81-8a75-4256-abf8-8a9d4f8fac74
+RTL2 Massifs de Savoie
+https://rtl2massifsdesavoie.ice.infomaniak.ch/rtl2massifsdesavoie-128.mp3
+
+8ef38483-9a5f-420b-871e-71d0770a0f01
+BACK2HIPHOP NEWS ARTISTES
+https://radio.back2hiphop.fr/listen/back2hiphop_news_artistes/radio.mp3?v=1798700717454
 
 1e5432c8-512a-4888-9d92-cc96d84edeb7
 LiSTNR - 2010s Dance (HLS)
@@ -2346,10 +2518,6 @@ https://wz0liw.scahw.com.au/live/aussiedance_128.stream/playlist.m3u8
 KZYX 90.7 Philo, CA
 http://kzyx.mcn.org:4000/kzyxlive
 
-618864d1-dd74-4c15-9c42-d34a13e60f52
-AceRadio - The 80s Soft Channel
-https://bigrradio.cdnstream1.com/5115_128
-
 e58bd570-6338-470e-9872-689e5f71e303
 CINZ NET Radio
 https://stream.cinz.net/
@@ -2374,17 +2542,41 @@ https://live.mystreaming.net/er/jimreeves/icecast.audio
 Africa Radio Coupé Decalé Webradio
 https://webradio1.ice.infomaniak.ch/webradio1-128.mp3
 
+16b34160-36d8-4cd0-95ed-7d6c58faff9f
+WMNF HD2 New Sounds
+https://stream.wmnf.org:4443/wmnf_hd2
+
 a700baca-8df7-4858-9f59-44b6e6c88514
 Radio Art - Oldies
 https://live.radioart.com/fOldies.mp3
+
+08e53557-2d47-47d2-a109-64fb55248d51
+113.FM Flashback
+http://113fm.cdnstream1.com/1771_128
 
 b4174115-cba2-467e-adf1-1f561f1f8ed5
 CHGK-FM 107.7 "2 Day FM" Stratford, ON
 https://vistaradio.streamb.live/SB00106
 
+7f8aa4a3-70cd-406f-9034-de767d4f893c
+q18246p30
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246p30
+
+d542ab08-3a8e-424c-8196-d3de43c8592c
+rova Best Ever Key Changes
+https://playerservices.streamtheworld.com/api/livestream-redirect/CHILL_ISLAND_S01AAC128.aac
+
 e1a3ed3c-4d4b-4808-a790-a98901b40809
 88.3 Southern FM
 https://stream.swifthosting.com.au/;
+
+7dc8e150-64c5-442f-94a9-709a9870223c
+Into the wild GEX
+https://listen.radioking.com/radio/109390/stream/148417
+
+6c34af41-d355-4934-ba2e-bc47dfca2fe1
+La Clé des Ondes
+https://stream.lacledesondes.fr/direct
 
 75789932-8503-41da-9c2d-50aeb9ceef89
 RapRadio24
@@ -2574,10 +2766,6 @@ https://c16.radioboss.fm:8262/stream?1652324863134
 Radio Maria Canada
 http://cloudrad.io/radiomariacanadaeng/listen.m3u
 
-60e63025-539a-11e8-a4d1-52543be04c81
-181.fm The Beat
-http://listen.livestreamingservice.com/181-beat_64k.aac
-
 ada4e286-d645-4f67-9930-28d99d70d99e
 AceRadio - The Alternative Channel
 https://bigrradio.cdnstream1.com/5116_128
@@ -2593,10 +2781,6 @@ https://media-ssl.musicradio.com/SmoothNorthEastNMP3
 b173cf2a-0cad-4157-a439-e8600c65ed0a
 CHYM 96.7
 https://rogers-hls.leanstream.co/rogers/kit967.stream/playlist.m3u8
-
-af84d579-cc43-4870-a81d-2f5c57146a30
-Radio Newark
-https://stream.rcs.revma.com/5wamde34h5uvv
 
 2e55b815-eaac-41d3-bba6-86b5c2d11604
 Surf Rock - Caprice Radio
@@ -2633,6 +2817,34 @@ https://live.mystreaming.net/er/kennychesney/icecast.audio
 3befadb4-45a7-48be-88fa-8973ffe987b2
 WSJY 107.3 FM - Fort Atkinson, WI
 https://live.amperwave.net/direct/magnumbroadcasting-wsjyfmmp3-ibc1
+
+7091d543-ceae-4d39-b06b-d35c42aa731c
+Ceol FM Soothing
+http://ceol.fm:8000/soothing.mp3
+
+35c63563-287c-48d6-a90d-08eb8f0db1a7
+q18246p31
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246p31
+
+d552c425-b7c7-4a67-8f33-69abb6818e5b
+rova Kiwi Discovery
+https://playerservices.streamtheworld.com/api/livestream-redirect/KIWIDISCOVERY_S01AAC.aac
+
+ca49dcd8-058a-4b62-9585-b4dccf53d7ea
+Sama Radio
+https://listen.radioking.com/radio/599473/stream/660616
+
+c5874ad3-5f46-46de-a686-aa4056981ac2
+Double XX
+https://manager.conceptradio.fr/doublexx1443
+
+fb70ebc8-fb4f-494d-a4e3-895ce61c5912
+Ondomaniac Radio
+https://listen.radioking.com/radio/223156/stream/266587
+
+a741317a-d733-4cc4-9381-aafc015ccf8a
+Radio Puissance
+https://manager8.streamradio.fr:2365/stream
 
 0e668f97-0f9e-4b92-9f96-0351f28dca17
 ORF Slovenski spored | HQ
@@ -2786,10 +2998,6 @@ https://c16.radioboss.fm:8296/stream
 Bani FM
 https://stream.zeno.fm/zrqpt4dkephvv
 
-acd88cfe-b29f-4ab3-8587-7d4661604942
-Radio New York Classic Hits
-https://stream.zeno.fm/fhnu19r54d0uv
-
 6e28ff91-b68e-4ef0-97b6-fc5ca2d760fd
 MCN - Magic Communications Network
 https://a10.asurahosting.com:8600/radio.mp3
@@ -2902,6 +3110,10 @@ b37af560-110e-48df-be9e-26d1c50b03a2
 Exclusively Kenny Rogers
 https://live.mystreaming.net/er/kennyrogers/icecast.audio
 
+75b754ac-40f8-4b6d-8072-c6d62fcc2a99
+Wit Love
+http://witlove.ice.infomaniak.ch/witlove.mp3
+
 0c9834ae-34a7-4ca0-88e1-8a8cfcf732ee
 Patagonia Dinámica 105.5 - General Pico
 https://chino.republicahosting.com:2311/live
@@ -2918,6 +3130,10 @@ https://streamer.radio.co/scb2948df3/listen
 KUBE 93.3
 https://stream.revma.ihrhls.com/zc2577
 
+662c1190-0d81-4fb5-856b-8114d2881347
+UCB Radio CJLT 93.7 Medicine Hat
+https://ucbmedia.streamguys1.com/mhat937/playlist.m3u8
+
 a2bfb4e2-d932-4888-b0c7-f444f4269897
 Radio PFM
 https://diff.radiopfm.com/flux.mp3
@@ -2926,9 +3142,29 @@ fc4319aa-3c6a-4111-9529-dee11d079981
 BBC Arabic Radio
 http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_arabic_radio.m3u8
 
+d8776d6a-cf02-45dc-a444-8eda1a0233b9
+Tainui Live 95.4
+https://icast1.streamcom.net/Tainui
+
 96180bf8-0601-11e8-ae97-52543be04c81
 CFFF 92.7 Trent Radio Peterborough, ON
 http://trentradio.ca:8800/hi-fi.m3u
+
+b049321c-5dda-4a91-af48-380826669d99
+BLZ Radio
+https://radio.blzradio.fr/main
+
+c59225f2-eacd-4ab2-86ce-65d90e26e44e
+M40 Celtic
+https://live.m40radio.fr/listen/m40-celtic/m40-celtic-128.mp3
+
+4f48f152-335e-40fe-b765-3eb4a1d7b6ff
+radio-webpassion
+https://listen.radioking.com/radio/21260/stream/53984
+
+a9e95cfe-9e0e-4dbe-9b67-7d52de5b940b
+M40 Mylène Farmer
+https://live.m40radio.fr/listen/m40-mylene-farmer/m40-mylene-farmer-128.mp3
 
 b2e74077-0a76-4a60-99d3-b7e11c38de62
 Signos FM Allen
@@ -3126,10 +3362,6 @@ https://radio.canstream.co.uk:8160/live.mp3
 CJXX-FM "Big Country 93.1"  Grand Prairie, AB 
 https://stream.jpbgdigital.com/CJXX.m3u8
 
-5fb9439d-36b1-40a4-934b-539e831fd04d
-Radio Mágica 87.7 (Ecuador)
-https://usa10.fastcast4u.com:1680/;?type=http&nocache=1683305161
-
 9b787aa8-9622-4d2d-866d-a94a50c02c65
 Radio Art - Pilates
 http://air.radioart.com/fPilates.mp3
@@ -3146,10 +3378,6 @@ d9c58c54-f96a-4881-aa56-6150094252c0
 Mechanical Music Radio
 https://global.citrus3.com:2020/stream/mechanicalmusicradio
 
-961624fb-bbba-443e-857b-b9fffc9b41d0
-HearMe - Baby Sleep Radio
-https://radio.hearme.fm:8128/stream
-
 484bb443-20c0-46ef-aed0-35cca5d4f23b
 B101
 https://stream.revma.ihrhls.com/zc3217
@@ -3157,6 +3385,10 @@ https://stream.revma.ihrhls.com/zc3217
 7a328a08-7194-47e1-9792-8b9bac82226d
 Exclusively Loretta Lynn
 https://live.mystreaming.net/er/lorettalynn/icecast.audio
+
+c844f334-c95d-4933-b088-eeeba5363201
+Christ Is The Answer Radio 90.1
+https://cast1.asurahosting.com/proxy/daniel26/stream
 
 0ca9eecd-dfbb-4e91-ac0e-72691b222071
 CKDJ "AIR-AM 1700" Algonquin College-Ottawa, ON 
@@ -3166,9 +3398,21 @@ https://live.leanstream.co/AIR1700
 Top music
 http://str0.creacast.com/topmusic1
 
+5c465444-997a-4e01-afbd-5ca0d376d1cc
+CKUM 93.5 Codiac FM
+https://stream2.statsradio.com:8054/stream
+
+ad6b154c-fe50-444b-91a7-f097f0ad6d4a
+Elite Podcasts .net
+https://s80.radiolize.com:8120/radio.mp3
+
 9741c355-d6c6-4d3f-b3e6-38467a7a7e12
 LaRetro
 http://s2.radio.co/s9ecef4f68/listen.m3u
+
+84e0b49a-b5e9-4135-9c57-8840e70f2645
+q18246p32
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246p32
 
 96173791-0601-11e8-ae97-52543be04c81
 Espace Club
@@ -3177,6 +3421,18 @@ http://espace100.ice.infomaniak.ch/espace100-high.mp3
 c0798004-0b59-4d7f-8c09-b9f65faadc33
 Australian Digital Radio Network - Pop Chr Remix Dance (MP3)
 http://abm22.com.au:8000/CONTAINER46
+
+df044319-da83-48fa-b09d-1ef15464fb10
+Radio Kahungunu
+https://icast1.streamcom.net/Kahungunu
+
+c5c03e55-4ccc-4317-a49c-80e941017a15
+RNB - Radio Nord Bourgogne
+https://radio12.pro-fhi.net:19009/stream
+
+a4089ea2-a77b-4453-a333-8110dff4744e
+EJR Radio
+https://listen.radioking.com/radio/22292/stream/55016
 
 96134f5a-0601-11e8-ae97-52543be04c81
 Rhema - MP3
@@ -3410,10 +3666,6 @@ c3cd6f72-2bcd-4eb8-8b0f-4a7126cf830f
 WCR FM 101.8
 https://stream3.themediasite.co.uk:8312/stream
 
-f6bc1537-107b-46a1-9c81-f25839474911
-Sunrise Radio (Czechia)
-https://stream.laut.fm/radio-dance-eu
-
 c844afdd-bde7-4b12-9e62-a6b3db9cf2ed
 Radio HSF
 https://stream.radio-hsf.de/hsf.mp3
@@ -3426,13 +3678,13 @@ https://streaming.exclusive.radio/er/arcticmonkeyshits/icecast.audio
 CKVX-FM 104.9 "Country 104" Kindersley, SK 
 https://hel-ais-relay3.leanstream.co/goldenwest/CKVXFM.stream/playlist.m3u8
 
-f067bdf2-7673-43bd-8dce-7ba6e7127e4b
-HearMe - Ballets Radio
-https://radio.hearme.fm:8006/stream
-
 e4a1f4b5-4d1a-49c2-a060-aa567e389284
 Exclusively Mavericks
 https://live.mystreaming.net/er/themavericks/icecast.audio
+
+6f90282b-935d-4ca5-bff0-5576c6e948c5
+Aligre FM 93.1
+https://stream3.vestaradio.com/aligrefmradio
 
 722024e9-eeb1-47af-92f8-e823305bf890
 Voice FM - Ballarat - 99.9 FM (MP3)
@@ -3446,6 +3698,18 @@ http://str0.creacast.com/radio_vinci_autoroutes_7
 Radio Caprice - Ska Punk / Core / Two Tone
 http://79.111.119.111:8004/skapunk
 
+c0562f1a-45eb-4495-a68b-d580a9897339
+Radio KEDR
+https://radio.kontrau.com/radio.mp3
+
+f56d622a-aa3f-40fc-a0aa-66b4a473114d
+q18246b1
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246b1
+
+5e309640-193d-43f0-8852-1d0dfed92d28
+q18246p33
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246p33
+
 96173e93-0601-11e8-ae97-52543be04c81
 Virage Radio
 http://virageradio.ice.infomaniak.ch/virageradio-high.mp3
@@ -3454,9 +3718,41 @@ http://virageradio.ice.infomaniak.ch/virageradio-high.mp3
 Pure West Radio
 https://uksoutha.streaming.broadcast.radio/stream/8580/purewest
 
+3f93dde5-bdb0-4cd4-a813-8a248ece6923
+Ibiza Underground Radio
+https://iur.radioca.st/stream?
+
+df08ebf9-5759-4fa6-8aef-716dd4367e86
+Breeze Classic
+https://mediaworks.streamguys1.com/breeze_classic_net_icy
+
+b6031d90-e7d8-4b0a-8a41-ce03a0809f7c
+Power 96.3
+https://stream.zeno.fm/qsjmytzcyztuv
+
 ce3b71f3-526e-48ee-ae8e-3bd94ea00adf
 KIX Country (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/KIXCOUNTRY.mp3
+
+f7602d21-f388-435d-a588-32d9db6f434e
+Radio Mana Balsama 98.6 FM
+http://54.38.81.22:7710/;
+
+bd13612d-49f9-4623-8187-5b46fe1b3d28
+Radio Open FM
+https://radioopenfm.ice.infomaniak.ch/radioopenfm.mp3
+
+c6fd895a-5d9d-4247-a033-2fb1227cbbd9
+AJM Radio
+https://listen.radioking.com/radio/6208/stream/15065
+
+f4654afb-e8d7-457a-8ef4-eb6a19408627
+Occitanie Vibration
+https://listen.radioking.com/radio/467789/stream/523616
+
+abccd0d3-c3bf-4fa6-89b5-6eaa76986627
+Radio Tv Ocean Indien
+https://listen.radioking.com/radio/5129/stream/13472
 
 b697b5a0-511f-46f6-80cf-8948cc7a6ceb
 SomaFM Suburbs of Goa (32k AAC)
@@ -3521,10 +3817,6 @@ https://stream.cor.insanityradio.com/insanity320.mp3
 490fa061-d851-4b20-95de-76959628b91c
 iRoc Space Radio
 https://iroc.streamguys1.com/enc/hls/iroc/program.m3u8
-
-27fa9f13-0237-4b84-aab8-ae4950cccde4
-BUDOTS BOX
-https://live.budava.stream/stream.mp3
 
 97044c15-9293-4956-a8fa-f713e9fbb748
 Glory of Zion Radio
@@ -3694,10 +3986,6 @@ d9d436e0-f96e-4459-9306-0f2ed6725e30
 KXCJ Illinois Valley Community Radio
 http://216.115.15.236:8888/KXCJ
 
-78671ef4-8237-43a7-91cd-51b3a5f155dd
-HearMe - Baroque Period Radio
-https://radio.hearme.fm:8008/stream
-
 e6c5d27f-362c-48a9-8eb9-9dcc902b9bfe
 Mustbe5 Radio
 https://stream.radio.co/sf2ed5928f/listen
@@ -3714,13 +4002,29 @@ https://live.mystreaming.net/er/tammywynette/icecast.audio
 Valley FM - Tuggeranong - 89.5 FM (AAC)
 http://playerservices.streamtheworld.com/api/livestream-redirect/1VFMAAC.aac
 
+865c53d0-896e-48d7-aaac-4037dac1a5d8
+Radio 1XX
+https://stream.aiir.com/iu5tpfba6awtv
+
 97ff89b6-a118-4099-84bb-7b9ecdcdda4b
 WRVO 1
 https://playerservices.streamtheworld.com/api/livestream-redirect/WRVOFM.mp3
 
+e3109db2-20bb-4d29-89f3-fb51cc83f8b9
+q18246b2
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246b2
+
+f0c0982c-7260-4bbf-baa3-b3c6e9ce6421
+q18246p34
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246p34
+
 e2e75e70-fd23-4310-a277-601b52fd2ec7
 Exclusively Tony Bennett
 https://streaming.exclusive.radio/er/tonybennett/icecast.audio
+
+10d7a766-0315-479f-baf5-1800da50911f
+Moonlight Meditations by World Fusion Radio
+https://media.az-mediaserver.com/stream/7026?_ss=myav5r1b
 
 a2fae6ca-a604-4fff-a209-fd626e22c80b
 93.7 Edge FM Bega
@@ -3729,6 +4033,22 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/2BARAAC.aac
 c0a80b16-14db-4fa8-84c4-94e9162a3502
 Radio Furgoncino
 https://stream.radiojar.com/sf65dpxy9vzuv
+
+e01669d8-f1c8-4758-be23-a51a8e4f699c
+More FM Wellington
+https://mediaworks.streamguys1.com/more-wtn-high_icy
+
+30805a3d-6996-44f1-8762-a2929ebadb35
+GDLRADIO
+https://ecmanager2.pro-fhi.net:1375/stream
+
+3785a15a-7ca6-4ff3-a841-b4039f1aa318
+Radio Active
+https://radioactive.ice.infomaniak.ch/radioactive-128.mp3
+
+adcb1479-5a3d-466f-a6ac-1de1c2c1f6e6
+Helia - Hits 2020
+https://audio.lucaslempereur.fr/hits2020
 
 2e504efc-4ece-4956-84d9-c72e3e640599
 Clapas Jazz
@@ -3930,10 +4250,6 @@ https://bigrradio.cdnstream1.com/5121_128
 New Harmony Radio
 https://streaming.live365.com/a64277
 
-25f77a3f-b5f0-4a1c-a385-2906ca022aae
-Radio 90 Dance
-http://radiart.eu:8394/live
-
 62e68ea5-d4dd-43da-90e6-9138ad26c26e
 SL100
 https://stream.revma.ihrhls.com/zc5112
@@ -3974,17 +4290,49 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/FIVEAA_AAC48.aa
 Exclusively Waylon Jennings
 https://live.mystreaming.net/er/waylonjennings/icecast.audio
 
+0a1bd482-1fe5-4b9f-8a6b-a94a989168bc
+Radio Karpata
+https://stream.zeno.fm/fpc440mz3tzuv
+
 0d5e95f3-8455-47db-b0c5-a72230386b61
 Echobox Radio
 https://play.streamnerd.nl/echobox/echobox/icecast.audio
+
+a4a8913a-cb5d-45fa-a0f1-8fab8270fddd
+93KHJ (KKHJ-FM 93.1)
+https://ice25.securenetsystems.net/KKHJ
 
 95a5f472-692a-11e9-af37-52543be04c81
 CHMN 106.5 "Mountain FM" Canmore, AB
 https://rogers-hls.leanstream.co/rogers/can1065.stream/playlist.m3u8
 
+6c60d864-ac93-4cf4-923f-35ac0ba75fe1
+KXMZ Hits 102.7
+http://ice66.securenetsystems.net/KXMZ
+
+70909be9-37ee-4faf-91f4-c581401b3c87
+q18246b3
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246b3
+
 961779fd-0601-11e8-ae97-52543be04c81
 CIHO "Charlevoix 96.3" Saint-Hilarion, QC
 http://stream.cloudmjs.com:8000/ciho.mp3
+
+e0a888d2-6b6d-4872-92d6-e1283c1bd2db
+Magic's Essential 70s
+https://playerservices.streamtheworld.com/api/livestream-redirect/JOSEQUAVO_S01.aac
+
+8992a96e-f173-42b0-99cd-38b900186b03
+Radio Rhema
+https://listen.radioking.com/radio/293101/stream/339472
+
+ce9f712d-ff17-40c5-9327-778235ffc1a0
+Radio Soleil
+https://radiosoleil.ice.infomaniak.ch/radiosoleil-128.mp3
+
+664537a3-7027-4056-b97c-2e8dfc140966
+GoBoulot la radio et télé de l'emploi
+https://listen.radioking.com/radio/1778/stream/5654
 
 b196571f-5265-4ed2-ae1e-9dc59f4b0d7c
 Z90 FM
@@ -4025,10 +4373,6 @@ https://stream-177.surfernetwork.com/716zqgn0uk8uv
 d3f3aa60-7329-4fe3-a393-0015d24606dd
 HI95 Kauai - Kauai's #1 Local Music & Reggae Station!
 https://ais-sa5.cdnstream1.com/2789_128.mp3
-
-e47829d6-708f-440a-8160-aa13f6690a36
-Gospel Voice Network
-https://us3.streamingpulse.com/ssl/GOSPELVOICENETWORK
 
 6c2d4932-ed14-4110-8b67-d6eabe03dd1a
 Josema MSX Radio
@@ -4166,10 +4510,6 @@ http://104.128.238.80:8000/
 Rhythm 95.5 FM
 https://streaming.radio.co/s89040d652/listen
 
-2e30e9cf-2cbc-463e-8756-da0a20943b3c
-HearMe - Bass Jazz
-https://radio.hearme.fm:8660/stream
-
 1b425b95-ace3-4c48-b9e6-df9a4d6c0735
 Radio MBS
 https://mbs.ice.infomaniak.ch/mbs-64.aac
@@ -4182,6 +4522,14 @@ ff5b3287-937c-4940-bcd6-90a008b0dd7d
 Exclusively Chris De Burgh
 https://live.mystreaming.net/er/chrisdeburgh/icecast.audio
 
+d5d6d77f-e2e7-43b4-add6-48f1274ade4c
+Radio Paolina
+http://altaserena.ice.infomaniak.ch/altaserena-128.mp3
+
+73b80f68-2691-45bc-ab8d-531b09daa918
+WEES-LP 107.9
+http://ice64.securenetsystems.net/WEES
+
 9613f6dc-0601-11e8-ae97-52543be04c81
 Generations Freestyle
 http://gene-wr09.ice.infomaniak.ch/gene-wr09.mp3
@@ -4189,6 +4537,10 @@ http://gene-wr09.ice.infomaniak.ch/gene-wr09.mp3
 1139346a-c2d9-4927-8482-933333ab086e
 CKHY-FM 105.1  "Surge 105" Dartmouth, NS  
 https://ais-sa1.streamon.fm/7737_128k.aac/playlist.m3u8
+
+580e79b9-fbd5-4007-9409-06f28f99aa86
+q18246b4
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246b4
 
 2ae40461-73b5-48ab-86c2-379597cfe833
 Zalan Radio
@@ -4209,6 +4561,10 @@ http://stream.laut.fm/championshipvinyl.m3u
 961413ef-0601-11e8-ae97-52543be04c81
 Hélène FM
 http://helenefm.ice.infomaniak.ch/helenefm-high.mp3
+
+745bb9bb-24fd-4b2c-a1ea-07622b88dc36
+Sono Mondiale Radio
+https://listen.radioking.com/radio/778670/stream/846221
 
 e4855f22-5c61-4e00-b7f4-143deda53587
 Laser 106.7 Merlo
@@ -4277,10 +4633,6 @@ http://direct.maxfm.be:8000/maxfm
 597cc6fb-588f-481c-9e0b-610660792f1f
 Super clasicos del rock
 https://stream-287.surfernetwork.com/ay2nalxvxtotv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJheTJuYWx4dnh0b3R2IiwiaG9zdCI6InN0cmVhbS0yODcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJ1S3FhbjNlU1NVV29VbzFxN19zYWRBIiwiaWF0IjoxNzkwNjk4MzQyLCJleHAiOjE3OTA2OTg0MDJ9.ZuHkrQRaHvqHUxjSDOvLP1aYB1umTMOVbVnC6nKIlLc
-
-9c5413aa-508b-41b2-9c6b-d7ce38bd152c
-WJPR 1640 AM - The Jhper - Edison, New Jersey
-https://ice41.securenetsystems.net/WJPRAM.m3u
 
 7c0cefe6-19f6-4c77-a414-9f00089bfd2a
 Mole FM
@@ -4502,9 +4854,25 @@ https://drive.uber.radio/uber/crlorinmaazel/icecast.audio
 New Morning Radio
 http://www.newmorning.com/newmorningradio.m3u
 
+96c645d2-056b-4799-9c30-33135156fa1e
+KUSU 91.5 HD2 UPR Too
+http://uprxstreamer.usu.edu:8002/stream
+
+8da32935-90ea-400f-8755-2462d0576314
+CIHR-HD2 104.7 Heart FM HD2
+https://stream2.statsradio.com:8104/stream
+
+70385c78-2c8e-4b27-b1aa-ede85b5730eb
+q18246b5
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246b5
+
 a3bf209a-6d94-4204-9258-37cff93cb234
 2CBD FM - Glen Innes - 105.9 FM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/2CBDAAC.aac
+
+ee7ee8b7-d577-4da3-8b53-48f240673f88
+More FM 90's
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOTHINGBUT90_S01AAC.aac
 
 e4810b9d-dbe7-42f5-8233-186f6295c577
 UgOnlineMedia - Kampala (MP3)
@@ -4514,13 +4882,33 @@ http://stream.zeno.fm/8t4dtkxfgkuuv
 KFMG-LP 98.9/99.1  Des Moines, IA (OGG)
 http://18.220.54.199:8000/kfmg.ogg.m3u
 
+292a4639-994f-4471-80e0-630bf3ff553f
+RADIO ISAC - International Sound Art Connection
+https://listen.radioking.com/radio/570209/stream/630173
+
 139b5469-c11d-11e9-8502-52543be04c81
 Radio Graf'Hit
 http://109.238.10.2:8000/grafhit.mp3
 
+cf336973-3768-4a1f-8b97-0b92e9c4a9b8
+M40 Black Eyed Peas
+https://live.m40radio.fr/listen/m40-black-eyed-peas/m40-black-eyed-peas-128.mp3
+
+4d04738f-f5ef-4a3a-87b4-58cf71b74d8a
+Zicline Radio
+https://ecmanager.pro-fhi.net:2360/;
+
+b593bb59-4eb6-4fcb-8a82-ccf144a20a04
+Pastel Fm
+https://listen.radioking.com/radio/679936/stream/744325
+
 3d0b3549-3c4c-11e8-b74d-52543be04c81
 SomaFM Space Station Soma (64k AAC)
 https://somafm.com/spacestation64.pls
+
+744f2c32-cc8e-4ffb-b3c4-822a0877e534
+Yahweh Radio
+https://s3.radio.co/s22189b87c/listen
 
 92914ce4-3ee3-4245-91f4-2976bbff905c
 LiSTNR - Buddha (HLS)
@@ -4818,13 +5206,33 @@ http://engine.wuvt.vt.edu:8000/wuvt.ogg
 ADBT Radio
 http://217.79.181.61:8000/listen.pls
 
+a98a2561-44e1-4e23-82e3-e6c310fc025c
+q18246b6
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246b6
+
 501b62f7-2f8f-11e9-8f31-52543be04c81
 Έμπνευση
 https://stream.radiojar.com/2rsrhmepefq?1550062662
 
+f62e8f22-89a7-4fbe-86ce-a7e07df12a00
+The Edge Top 40
+https://playerservices.streamtheworld.com/api/livestream-redirect/THESOUNDLIVE_S01.aac
+
 d0ea5f62-a19f-4905-928b-fc64f7d7ee30
 WUMB Celtic Journey 24/7 Music Stream
 http://wumb.streamguys1.com/wumb919cj
+
+1d27e7c8-673f-4db7-a159-dcc487c76e0d
+Le Mix Vintage
+https://live.csenet.ovh/listen/lemixvintage/radio.mp3
+
+d04149e7-1b4a-487b-8f08-fa3cf9094fca
+M40 Jul
+https://live.m40radio.fr/listen/m40-jul/m40-jul-128.mp3
+
+c9c4d3c8-0b65-4c1a-8192-3abb535cd5ce
+Music Box FM
+http://10278.go2stream.fr:8000/stream
 
 8ab09e45-e708-4b90-8fef-174594e6fa75
 Radio Waves 101 FM
@@ -4897,10 +5305,6 @@ https://eu2.fastcast4u.com/proxy/mic0?mp=%2F1
 0f51041c-4d85-4240-997a-5ce701d082d5
 News 88.9 KNPR Nevada
 https://playerservices.streamtheworld.com/pls/knprfm.pls
-
-a5434b18-15e3-4c6e-ba7a-4b0d82137d79
-Gospel Grind Radio
-https://streaming.live365.com/a85627
 
 41f1d503-245b-425f-b1f2-a7aeb421a1bc
 105.1 HD2 The Wolf
@@ -5022,10 +5426,6 @@ f0c8bd6e-acec-45c0-ae9a-5f77deee7635
 Felixstowe Radio 107.5
 https://a4.asurahosting.com:8060/radio.mp3
 
-d45699f2-4c04-406d-a290-bd15cce1645e
-HearMe.fm - Piano Works Radio
-https://radio.hearme.fm:8238/stream
-
 0dae0628-e231-47a0-88a6-b187782b6afd
 C.R. - Lorin Maazel
 http://drive.uber.radio/uber/crlorinmaazel/icecast.audio
@@ -5042,13 +5442,45 @@ https://live.mystreaming.net/er/neildiamond/icecast.audio
 Cambridge 105
 https://stream.cambridge105.co.uk:8443/105-radioplayer-high
 
+de7786ac-d468-414a-903d-600c31a8db85
+biboo Radio
+https://stream.rcvfm.fr:8000/biboo-128k.mp3
+
+17e4e3ab-aa0e-4e2c-a83f-aa8b2df4a5cc
+Radio Albigès
+https://live-albiges.radiom.fr/antenne.mp3
+
 d6f46af7-1849-49b1-a404-1cc9a6b38690
 104.3 Hallelujah FM
 https://stream.revma.ihrhls.com/zc4892
 
+a600dec2-6f96-4ca4-96d2-b373dce424fa
+TheGoosh Radio - The Privilege
+http://eu2.fastcast4u.com:3554/stream/2/
+
+ad0832f3-ff69-4198-8863-5bc4649edf25
+q18246p37
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246p37
+
 fd2c60e6-7223-4706-8e61-b4692119bf75
 WPTX 1690 AM & 100.7 FM
 https://www.streamvortex.com:8444/s/11040
+
+d22b9464-142f-4cd5-a547-dad3b9218c7d
+Radio Positive Luxembourg
+https://nl.digitalrm.pt:8078/stream
+
+64b524f3-baaf-458d-9964-9222761e358c
+Cocktail FM
+https://listen.radioking.com/radio/245467/stream/289642
+
+d1b98bfe-80f1-42cd-8459-1d3bc85c1cb3
+Emergence FM
+https://sd-151888.dedibox.fr/proxy/emergence/emergence
+
+0b756c37-e33b-4efa-874b-fe2fa48a1a89
+Super7
+https://listen.radioking.com/radio/345877/stream/394642
 
 88367234-8add-4ffe-ab53-1860c4505911
 XL Country 100.7
@@ -5322,13 +5754,41 @@ http://79.120.77.11:8004/grime
 nugs.net
 https://radio.nugs.net/nugsnet
 
+5a735936-e41c-40e9-a6f0-24a80f99c8e9
+CIHN 94.7 Gospel Music Radio
+https://us1.streamingpulse.com/ssl/ChristianRadio
+
+f9af6a28-ffed-4550-8de9-e4840d63808e
+q18246p38
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246p38
+
 da84d51e-f6c2-4106-a3d5-5a75c3ea4cc6
 LiSTNR - Billion Streams Club
 http://wz0liw.scahw.com.au/live/billion-streams.stream/playlist.m3u8
 
+abb8e278-6adb-49e5-bb93-bb19468a47d4
+Te Upoko o Te Ika
+https://icast1.streamcom.net/TeUpoko
+
+693cae89-483b-4c7f-a4cc-9a748a66d01e
+Crooner Radio Luxembourg
+https://croonerradioluxembourg.ice.infomaniak.ch/croonerradio-lu-midfi.mp3
+
 e136c1eb-ceb2-42b3-b9ed-accfa0923329
 Free FM Classical
 https://stream.zeno.fm/x5jlpogsaedvv
+
+d1bb80f5-0d58-40b2-9e61-f4e71058e301
+M40 Urban
+https://live.m40radio.fr/listen/m40-urban/m40-urban-128.mp3
+
+db6ab887-c876-40d6-87f1-44dc02c51f5c
+Radio Kol Aviv
+https://kolaviv.ice.infomaniak.ch/kolaviv-high.mp3
+
+b6983f8a-acf3-45be-8ec0-dcfa12e116a1
+M40 MC Solaar
+https://live.m40radio.fr/listen/m40-mc-solaar/m40-mc-solaar-128.mp3
 
 fd69151b-93ad-46cd-9169-796732061ffb
 531pi - MP3
@@ -5582,6 +6042,14 @@ http://rogers.leanstream.co/rogers/vic1031.stream/icy
 Northside Radio - Chatswood - 99.3 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/2NSB.mp3
 
+7a806b43-5a40-458b-83a1-9c7b7baad2d3
+BOX Classical Radio
+https://boxradio-edge-00.streamafrica.net/classical
+
+20231e45-a387-4ed1-a377-9880c7b93f6a
+CIYU 106.3 Fort McKay Radio
+https://ais-sa1.streamon.fm/7037_32k.aac
+
 e3f671c4-2987-425e-bf05-9445dcbfc83c
 CBC Radio One - Corner Brook, NL (MP3 Stream)
 https://playerservices.streamtheworld.com/pls/CBYAM_CBC.pls
@@ -5593,6 +6061,10 @@ https://ais-sa1.streamon.fm/7102_128k.aac
 a452c587-6154-4cdd-b81a-1dfc15783ae8
 CHOC 88.7
 https://stream2.statsradio.com:8110/stream
+
+bd4c9df4-1438-472f-a699-6364f6f60f8d
+Te Korimako o Taranaki
+https://icast1.streamcom.net/Korimako
 
 961c9ca5-0601-11e8-ae97-52543be04c81
 Radio Saint Barth
@@ -5606,17 +6078,25 @@ d29dbd44-7d46-4a21-b113-6b8f36bf6912
 Netroots Radio
 http://netroots-main-1.stream.creek.fm:8000/stream
 
+4428305f-bcb7-47cb-88c1-d7f51ccdf12a
+Fréquence MOJITO
+https://listen.radioking.com/radio/675733/stream/739984
+
 27d91215-9da9-405f-8412-468f9c34d6af
 miami rock classics hd
 http://144.217.158.59:5374/stream
 
-b0623467-f157-11e8-a471-52543be04c81
-SomaFM Christmas Lounge 64k
-https://somafm.com/christmas64.pls
+d2ca2b5e-30a3-499c-ab24-c9b7de5a520c
+Radio Blabla avec NVH
+https://listen.radioking.com/radio/359653/stream/409162
 
 3f3b3c42-3b2b-4384-a12a-bd14acd51461
 dinamo.fm fluent
 http://channels.dinamo.fm/fluent-mp3
+
+e17fd989-9ee0-455b-8f6d-7268bfdc7996
+q21205b01
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q21205b01
 
 7050883b-6050-4581-a691-369bd097f2b8
 彰化靉友廣播電台 FM97.3
@@ -5778,10 +6258,6 @@ http://edge-audio-02-gos1.sharp-stream.com/qr1005.mp3
 Play 102.5 HD3
 https://stream.zeno.fm/xgky197eeg8uv
 
-c53314ac-dadc-48e3-846a-7c55a1a3851a
-5MBS 99.9FM (AAC 64)
-https://stream.sigile.net/5mbs-64-aac
-
 1a79feff-3563-4449-ab72-ff94f0c08b7d
 Generations Dance Hall
 http://generations-dancehall.ice.infomaniak.ch/generations-dancehall.mp3
@@ -5842,10 +6318,6 @@ https://radios.rtbf.be/vivaplus-128.mp3
 HearMe.fm - Vocal Lounge Radio
 https://radio.hearme.fm:8104/stream
 
-4aea6acb-d32e-4613-b064-aa47f4ad54e8
-HearMe - Brahms Radio
-https://radio.hearme.fm:9060/stream
-
 abead818-7d12-4a65-b4a6-3594c8481711
 Moss Garden
 https://radio.moss.garden/listen/moss_garden/radio.mp3
@@ -5874,6 +6346,10 @@ https://mediaserviceslive.akamaized.net/hls/live/2038337/localcairns/masterhq.m3
 Heaven 88.7
 https://ice7.securenetsystems.net/KFBN887
 
+f95b8378-faf5-4aa7-99e1-a8714378d21b
+BOX Gospel Plus
+https://boxradio-edge-00.streamafrica.net/gospelplus
+
 a94485d3-f865-4c54-9eca-3b57b551964e
 The Big 920
 https://stream.revma.ihrhls.com/zc2681
@@ -5881,6 +6357,26 @@ https://stream.revma.ihrhls.com/zc2681
 d80fc63a-826d-45d8-9dc0-da094d0bdec7
 2GLF 89.3 - Liverpool - 89.3 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/2GLF.mp3
+
+3b5ac4d3-471f-4ead-b3a6-a5688c2a07f8
+100%Radio Love
+http://100radio-love.ice.infomaniak.ch/100radio-love-128.mp3
+
+d9f036bd-8e08-42bb-8cd8-ed87e822494b
+q18246p39
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246p39
+
+3f181faa-02c2-45f4-9119-6f819e7c6916
+Tūwharetoa FM
+https://icast1.streamcom.net/Tuwharetoa
+
+444e5247-1a3e-4f2d-886e-9c1989176ef7
+Jazzopolitan
+https://www.zestream.eu/listen/jazzo/radio.mp3
+
+46753b88-0b18-4b12-9383-3a47fea4becd
+Canal FM
+https://ice01.canalfm.ovh/canalfm.mp3
 
 08bb8912-5aa3-49a0-abfb-aa5440f701cf
 Coalville Public Radio
@@ -6150,21 +6646,57 @@ https://live.mystreaming.net/er/chicagohits/icecast.audio
 The Miller Lights Radio
 https://radio.themillerlights.com/listen/themillerlights/radio.mp3
 
+e690ae62-b191-45ba-84fc-fde3759694a2
+LIBRadio
+http://libradio.serverroom.net:4780/
+
 3fb37778-628e-4799-bb76-cd2813a85464
 RTHK radio 3
 https://rthkaudio3-lh.akamaihd.net/i/radio3_1@355866/index_56_a-p.m3u8
+
+084d38a4-24a2-405a-a49b-8192c27065e1
+BOX Hits Country
+https://boxradio-edge-00.streamafrica.net/country
+
+8ccbce1a-9c0c-40ff-a26f-f601f9ed4d04
+Ultimate Dance Radio
+https://listen.ultimatedanceradio.com:8000/radio.mp3
 
 a96c47e5-6c15-4a34-a2ee-49bc4d3a331f
 ArtSound FM
 https://stream.artsound.fm/mp3
 
+772ad2ac-63ab-42d1-a912-64b11fd034b6
+State Affairs
+https://radio.ibr925fm.com:8010/radio.mp3
+
+be6fc1a2-b313-43e2-b87b-4348c499aee4
+q18246p40
+https://blasmusikradiomitbernd.stream.laut.fm/blasmusikradio_mit_bernd?q18246=q18246p40
+
 e42a2ff7-6b0d-11e9-af37-52543be04c81
 CKRK "K103.7" Kahnawake, QC
 http://stream.statsradio.com:8092/stream
 
+8770f960-1dff-4fa0-a3dd-7e6d5103f2b3
+Maniapoto FM
+https://icast1.streamcom.net/MFM
+
 961ee267-0601-11e8-ae97-52543be04c81
 WCLK 91.9 Atlanta, GA
 http://playerservices.streamtheworld.com/m3u/WCLKFM.m3u
+
+97a13a24-619c-461d-b030-711b15e59e3e
+ACX Vallée de la Dordogne
+https://radio10.pro-fhi.net/live/ACX
+
+7955e281-f079-433b-aa2e-de6503e695ad
+Deauville La Radio
+https://play.radioking.io/deauvillelaradio
+
+baf25d0f-b8d5-4cde-94fd-ad160c565d3e
+Radio Pluriel FM
+https://panel.streamradio.fr:8050/stream
 
 eedecbdb-e258-481f-86bf-c162e2d9ea6b
 WURD Radio
@@ -6398,10 +6930,6 @@ https://usa4.fastcast4u.com/proxy/4k1g?mp=/stream
 RHT Guadeloupe (Radio Haute Tension)
 http://haute-tension.ice.infomaniak.ch/haute-tension-high.aac
 
-5c138404-76b8-4a67-88b1-46139ebebaea
-HearMe - Cello Radio
-https://radio.hearme.fm:9180/stream
-
 acbca8c2-7436-4f66-b93e-a4153d29a237
 Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/3PVRAAC.aac
@@ -6426,9 +6954,25 @@ fd826dd9-6658-11e9-af37-52543be04c81
 CKCW 94.5 "K94" Moncton, NB
 http://mbsradio.leanstream.co/CKCWFM-MP3
 
+9a94b4e6-70c9-4750-9bcb-4640cbf3914c
+Ngāti Hine FM
+https://icast1.streamcom.net/NgatiHine
+
 d52a564e-5117-4b65-a8ea-a84405ab7e86
 Exclusively Shakira
 https://streaming.exclusive.radio/er/shakira/icecast.audio
+
+d48ab167-74a2-44eb-8b30-09c1a35ee119
+Radio Reggae Terre Happy Story
+https://listen.radioking.com/radio/784151/stream/851826
+
+48dc4bf6-58f9-4390-ab68-0264b8026ea5
+Mega FM
+https://megafm.ice.infomaniak.ch/megafm-high.mp3
+
+85d5e27f-25cf-4a9d-b1a1-02d097219818
+Sky Radio
+https://cp11.radiotrn.com/listen/skyradio/live
 
 0ea8b809-b821-4323-ae13-2887ada5d0bb
 City Sound
@@ -6437,6 +6981,10 @@ http://solid9.streamupsolutions.com:8130/stream
 654e4b71-0ed1-496f-b266-847359d442a9
 LiSTNR - Girl Power (HLS)
 http://sa46.scastream.com.au/live/7girlpower_128.stream/playlist.m3u8
+
+3a613f37-9b85-42bf-aaa0-a14e08eae55c
+Les Oliviers De David
+https://les-oliviers-de-david.stream.laut.fm/les-oliviers-de-david
 
 bb8a30c8-2bad-4795-a05d-2fa15ecc8052
 94.7 The Pulse - Geelong - 94.7 FM (AAC)
@@ -6586,10 +7134,6 @@ bb074906-2091-4e8f-9b3f-ad38d74ad669
 Australian Digital Radio Network - Big Beat (MP3)
 http://abm22.com.au:8000/CONTAINER7
 
-00dc2619-fed8-4357-80d8-e04630051d8c
-Best Net Radio - 70s Pop
-https://bigrradio.cdnstream1.com/5142_128
-
 5ad5612b-1ec9-4452-865a-d56a0023a700
 CityHill Radio
 https://cityhillradio.com/listen/showcase/radio.mp3
@@ -6622,29 +7166,57 @@ http://node-01.zeno.fm/km203bn6qnruv
 Tonic Radio Villefranche
 http://tonicradiovillefranche.ice.infomaniak.ch/tonicradiovillefranche.mp3
 
-bf77b1b7-888a-466e-b36e-9a046acdb4ce
-HearMe - Cello Works
-https://radio.hearme.fm:9070/stream
-
 e84c7ef2-787b-49f3-bd0f-5b9b7ab91b25
 KJ103
 https://stream.revma.ihrhls.com/zc1905
-
-b3659150-13a1-427c-9bdc-10c6f8335070
-Exclusively Ed Sheeran - HITS
-https://live.mystreaming.net/er/edsheeranhits/icecast.audio
 
 9f36db14-db87-4603-8416-ea2cd5ac3b5d
 C.R. - Arturo Toscanini
 http://drive.uber.radio/uber/crarturotoscanini/icecast.audio
 
+ea86466a-5b69-4d9d-89c7-a6203c7b542c
+KSCR 93.5 Country Legends
+http://ice10.securenetsystems.net/KSCR
+
+c304275a-01a9-4072-a3e2-584e86508470
+WJDX 620 AM
+https://stream.revma.ihrhls.com/zc4483
+
+d5ae22a4-f033-4276-b73e-dbdf7be24543
+Jesus Coming FM Afrikaans French
+http://live.jesuscomingfm.com:8498/listen.pls
+
+65d5bf23-c33a-4c12-9eb9-f9cb2d436e6a
+DC Rock Radio
+http://listen1.outpostradio.com/st101
+
 96174db9-0601-11e8-ae97-52543be04c81
 Radio ISA Voiron
 http://radioisavoiron.ice.infomaniak.ch/radioisavoiron-32.aac
 
+47922634-e328-4eac-8078-174c379d9b85
+Awa FM
+https://icast1.streamcom.net/Awa
+
 9620ea8c-0601-11e8-ae97-52543be04c81
 CKTB News/Talk 610 (St. Catharines, ON)
 http://provisioning.streamtheworld.com/pls/CKTBAMAAC.pls
+
+d54e5623-6515-434a-93a9-f9c18b74756f
+Callisto
+https://ecmanager2.pro-fhi.net:1470/;
+
+d50a884e-817e-47b8-90b3-3323dbcdb29e
+Radio Douves
+https://listen.radioking.com/radio/53512/stream/90580
+
+c19671da-b9ac-4a95-a8c6-c1229c9f2659
+R2V - La Radio 2 Valenciennes
+https://stream3.vestaradio.com/R2V
+
+09329b3c-5e21-40ff-a3ae-fd8ccbc9e498
+Radio Gold
+https://cp11.radiotrn.com/listen/radiogold/live
 
 e8abf20d-1459-4954-a586-a9313904f6bf
 Andys80s
@@ -6733,10 +7305,6 @@ https://stream.zeno.fm/tnkhv8yjjjgvv
 db56e908-bb7c-48e0-83bb-cf494b9fba50
 Radio Golden Flash
 https://listen.openstream.co/7425/audio
-
-2d71a29c-feec-4346-866c-14076179ed51
-Radio DKL
-https://stream.rcs.revma.com/aguwyw7fkzzuv
 
 ab534ac4-79c4-4b1d-beaa-890ee994bcdf
 The Radio Storm
@@ -6930,9 +7498,25 @@ a4d003fb-c862-4dc0-be83-bde1c364575c
 GNN Radio
 https://ice7.securenetsystems.net/WLPE?playSessionID=A9A48052-A2F7-FB11-3A012FBF15825814
 
+4cc4f539-b9f8-4f34-b25d-c3c18d7a79c0
+Kia Ora FM 89.8
+https://icast1.streamcom.net/KiaOra
+
 9621c8bf-0601-11e8-ae97-52543be04c81
 WUOT | 91.9 FM, Knoxville, TN
 http://provisioning.streamtheworld.com/pls/wuotfm.pls
+
+1538cf31-46f4-457c-9efb-b9d9fa99cd42
+Radio Miroir d'Haïti
+https://play.radioking.io/radiomiroir-dhaiti
+
+d69633d3-7fa8-4430-861f-e68a658da092
+M40 Bruno Mars
+https://live.m40radio.fr/listen/m40-bruno-mars/m40-bruno-mars-128.mp3
+
+ef6f58e2-7288-4815-a3b6-e9b731eedffa
+Arabian Love
+https://s9.yesstreaming.net/proxy/arabianlove/stream
 
 4233be6c-f539-4d03-abd7-8bd3e4c0194f
 WVRS/WVRX - 90.1/104.9
@@ -7098,10 +7682,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/WDEVFMAAC_SC
 101.3 The Bear
 https://live.amperwave.net/manifest/wvradio-wbrbfmaac-ibc2
 
-154bce32-499b-420a-a9d1-6c704a9e5873
-PopCanRetro.ca
-https://carina.streamerr.co/stream/8216
-
 b6abd8b9-f551-4d15-b8a0-d87137bfd2d1
 Port Stephens FM
 https://streams.radiomast.io/8df8102b-51bf-45fb-aac5-aa0254d6b177?referer=onlinetingfm
@@ -7186,6 +7766,10 @@ https://live.mystreaming.net/er/everlybrothers/icecast.audio
 Radio Art - Chamber Works
 http://air.radioart.com/fChamber_works.mp3
 
+24034974-1fca-46d2-8209-d324a102a789
+KMSC Fusion 93
+http://shoutcast.morningside.edu:8000/KMSC-Music
+
 403637a6-9680-46e5-870c-3d4d13c5cf58
 Radio Canada Ici Musique (Saguenay-Lac-Saint-Jean) Saguenay, QC
 https://rcavliveaudio.akamaized.net/hls/live/2006988/M-7QSAG0_SAG/master.m3u8
@@ -7198,9 +7782,17 @@ https://stream.zeno.fm/e1yf9avqgbjvv
 RSB (Radio Sainte Baume)
 http://radiosaintebaume.ice.infomaniak.ch/radiosaintebaume-128.mp3
 
+a8c3c5fe-b226-43c9-8cc6-af518e0b9882
+CJRI
+https://us3.streamingpulse.com/ssl/cjriradio
+
 668bc1d4-f8a3-4555-81b8-337185338ea0
 Rádio Nova
 http://centova.radios.pt:9528/;
+
+b2ba2cc1-5166-4cd1-b008-db0a0d86cdcb
+Tendance Ouest 80
+https://tendanceouest-80.ice.infomaniak.ch/quatrevingt.mp3
 
 db701f14-c071-480e-982e-a87bed51781e
 C.R. - Luciano Pavarotti
@@ -7210,6 +7802,10 @@ fe8082b3-00d8-41f6-9410-126c8eceffe3
 KWMT True Country AM 540
 https://live.amperwave.net/direct/alphamidwest-kwmtammp3-ibc2
 
+ebd140e2-24de-4f03-ac0b-0969f6d1470b
+Tumeke FM 96.9
+https://icast1.streamcom.net/Tumeke
+
 96222ff0-0601-11e8-ae97-52543be04c81
 CIZZ "Z 98.9" Red Deer, AB
 http://newcap.leanstream.co/CIZZFM
@@ -7217,6 +7813,18 @@ http://newcap.leanstream.co/CIZZFM
 0a525f49-59dc-463a-ad3a-904d707da6e0
 Dance Radio UK
 https://dancestream.danceradiouk.com/
+
+54c84bca-da93-41b2-8d3d-a71b9ec26f60
+Wanted Radio
+https://listen.radioking.com/radio/2361/stream/7367
+
+200082e4-62bc-4b88-a63c-e1229a0e8a82
+Radio Territoria
+https://radioterritoria.fr/stream/territoria.mp3
+
+c38ad46e-968d-44d1-a257-f1543e234a35
+W2R
+https://listen.radioking.com/radio/423952/stream/477349
 
 ab623c89-651e-49e6-8f78-714a2c260a90
 VG Radio
@@ -7322,10 +7930,6 @@ a3b4d457-a6a0-46c6-ba9a-e10db450ed28
 Caribbean Rhythms Radio
 http://www.ophanim.net:7950/;
 
-df4fe028-1e5c-4764-9bce-c0712e5a2ce6
-NewsTalk 1310 KFKA
-https://stream.radiojar.com/38vtv55ez38uv
-
 1916ecde-5384-45bc-b587-342853dddf0e
 CoolMeHIGH90s
 https://listen.radioking.com/radio/450140/stream/504866
@@ -7393,607 +7997,3 @@ https://svinews.com:8443/swift
 b0c6eeb2-adda-46ab-bcb4-8dbff649e5b6
 RADIO CULTURE +242
 https://listen.radioking.com/radio/654067/stream/717661
-
-99d8fad1-51f0-44f3-943c-ee6b4a2864f4
-Trancetechnic Radio 
-https://s11.ssl-stream.com/ssl/trancete?mp=/stream
-
-39e1a0f0-22ce-4774-864e-64e534f69a61
-LiSTNR - Run Club
-http://wz0liw.scahw.com.au/live/run-club.stream/playlist.m3u8
-
-76aea10d-1ef6-11e8-a334-52543be04c81
-Fréquence K
-http://frequencek.ice.infomaniak.ch/frequencek-64.aac
-
-9e2c565c-2f1d-4fa0-b727-c490cb01d377
-Star 106.3MHz FM Townsville QLD Todays Best Music 20220701
-https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_STAR1063AAC.m3u8?
-
-961459a2-0601-11e8-ae97-52543be04c81
-Radio Phénix
-http://live.radio-campus.org:8000/caen.mp3
-
-9622266d-0601-11e8-ae97-52543be04c81
-CJMK 98.3 "98 Cool FM" Saskatoon, SK
-http://provisioning.streamtheworld.com/pls/CJMKFMAAC.pls
-
-01fe547c-d5b4-4adc-aebd-50d0ecd2e86b
-WJGV TV 48.1 "Gospel Vision TV" Palatka, Florida
-https://rpn.tulixcdn.com/gospelvisionlive/gospelvision/gospelvision/playlist.m3u8
-
-024ca6ee-496a-4d9e-a8ff-22ed917a30cd
-Best Net Radio - 90s Pop Rock
-https://bigrradio.cdnstream1.com/5148_128
-
-29c251bb-ea1c-41d5-9494-f12d79a73ade
-Australian Digital Radio Network - Journey (MP3)
-http://abm21.com.au:8000/CONTAINER157
-
-96169329-0601-11e8-ae97-52543be04c81
-Paekakariki
-http://icecast.groundtruth.co.nz:8000/paekakfm.mp3.m3u
-
-60ea1cc5-ddcb-4766-a769-0e15912b3378
-Capital Leicester
-https://media-ssl.musicradio.com/CapitalLeicestershireMP3
-
-98cc1d33-879a-426f-8a29-1fde50153715
-BCfm
-https://bcfmradiomain.radioca.st/live.mp3
-
-b4b8011a-2ad1-4428-b4c5-07d213e76b8c
-Photeo FM - Main
-https://photeo.fm/api/broadcast/photeo-main/playlist.m3u8
-
-000530f4-a8ef-41c1-8a64-62e1add7aa44
-Nova 103.5
-https://edge.iono.fm/xice/185_medium.aac
-
-6703d74f-c6f7-486a-82a6-dd9c760f6752
-DrGnu - Soft Rock
-http://streams.radiobob.de/bob-kuschelrock/mp3-192/mediaplayer
-
-0f30a0db-b569-4631-9cd5-3a7b75eb31d3
-101.5 WIBA FM
-https://stream.revma.ihrhls.com/zc3466
-
-601b667a-7862-4f95-9a28-2f796fb17c54
-HearMe - 90s Country
-https://radio.hearme.fm:9860/stream
-
-962a91c6-0601-11e8-ae97-52543be04c81
-1.FM - Exitos del Ayer Radio
-http://strm112.1.fm/spanisholdies_mobile_mp3
-
-c0c684fc-dac7-40ff-9591-52c562fd767f
-Exclusively Fats Domino
-https://live.mystreaming.net/er/fatsdomino/icecast.audio
-
-9617b099-0601-11e8-ae97-52543be04c81
-Generations Soul
-http://gene-wr07.ice.infomaniak.ch/gene-wr07.aac
-
-12e0db96-59c6-4df8-8b17-565f6f800431
-CC - Classical Americana
-https://playerservices.streamtheworld.com/api/livestream-redirect/CC5_S01AAC_96.aac
-
-9609830e-9b7f-4dd5-97c6-846f8cbcc56a
-VIP Radio
-https://server6.hostradios.com:7232/;?1741613055764
-
-f107465f-7c5b-4edc-9083-af7639d9959a
-La Suavecita 106.9/107.1FM
-https://playerservices.streamtheworld.com/api/livestream-redirect/KVVAFMAAC.aac
-
-1395ac52-7f1b-4454-b9e5-e8215e4b2ba2
-Planet FM 104.6 - AAC
-https://live.accessmedia.nz/PlanetFM.stream_aac/playlist.m3u8
-
-52fef7d6-83bc-4fa1-ad3b-ae1e9a0e5e14
-Meiji Grooves Radio
-https://radio.meiji.industries/grooves
-
-a129090f-42c7-434a-af43-91999cf32527
-KurmisLV
-http://www.kurmislv.info:8000/live-kurmislv-hq.mp3
-
-c4ed5a41-74da-470e-99a1-63270a646a8d
-VIP-Radios - Buddha Beach
-https://radio4.vip-radios.fm:18054/stream-128kmp3-BuddhaBeach
-
-00efc247-7ffc-4ac1-9b47-100ded96399f
-Ibiza - Hits
-https://radio2.vip-radios.fm:18024/stream-128kmp3-IbizaHits
-
-b1ae0b64-d7df-494b-93ab-29a845acee2c
-SUN Hip-Hop
-https://diffusion.lafrap.fr/sun-hip-hop.mp3
-
-06e94226-86c9-4b57-82f1-1e4a819dfca2
-Chérie FM Valenciennes
-https://streaming.nrjaudio.fm/ougoayrb92oc
-
-10f5deea-1084-41ce-a271-7a0b5b92dbf7
-NRJ Club Hits
-https://streaming.nrjaudio.fm/ou8vm6gk7oiu
-
-ca772cb0-8ab8-4262-a631-393f78610dc2
-Lighthouse Christian Radio - Classic Gospel
-https://lighthouseradio.network/proxy/classics/stream
-
-f6c7a496-4758-48ad-9c36-db6b93dac001
-RadiumFM Paris
-https://stream.radiumfm.com/paris
-
-4d7aa1bc-931e-4579-990d-67fb66662a4e
-The Sheworthy (Second Life)
-http://pierce-streams.online:8010/radio.mp3
-
-5b0cfd3e-2b7b-4e1f-ad7b-5591aa2a341d
-1-Tubaskinny
-https://stream.laut.fm/1-tubaskinny
-
-436cd294-c7dc-4cc1-b1fe-1caf747bf0db
-WRBI 103.9 - Batesville, IN
-https://ice41.securenetsystems.net/WRBI
-
-e3f321a3-24de-4b91-b0b0-ba7ddd77a689
-Unscripted Radio
-https://listen.radioking.com/radio/366034/stream/416416
-
-67ee1fab-7578-473a-b97a-40f7b6aa2389
-Radio Immo
-https://radio.immo/stream/immo.be.mp3?sid=
-
-824b1fb3-6a0a-4080-a21d-c83d03eb4064
-KWYG - Wyoming Gospel Radio 98.5 FM
-https://stationplaylist.com:7110/listen.aac
-
-62baf1b0-0111-4cd5-98c0-1818ecc06e94
-Radio Face B
-https://ecmanager6.pro-fhi.net:1405/stream
-
-aff3eec4-26bc-44cb-976d-687573c3a93d
-96.9 BOB FM
-https://ais-sa1.streamon.fm/7215_48k.aac
-
-bc745066-bdf0-4816-836a-4e2b3595306b
-22 West Radio
-https://playerservices.streamtheworld.com/api/livestream-redirect/22WESTRADIOONLINEAAC_SC
-
-7e139f8e-e116-4443-a260-153f817a874c
-LeoFM
-https://ais-sa1.streamon.fm/7181_32k.aac
-
-504d18bc-8510-484a-ba58-0d2f1dd204a4
-PINK SKY Colorado
-https://stream.zeno.fm/wgt31qkwurhvv
-
-3b8476e9-ab83-4dd3-aa96-4e95d86dfe8b
-Resound from Family Life
-https://streaming.live365.com/a36703_2
-
-324aea4d-8f85-4546-a1e3-89b9a2afb1b1
-Country Rap Tunes Radio
-https://s4.radio.co/s9f7497ee0/listen
-
-7c2723f4-a837-44e6-a03b-fa048f604527
-Rocket Entertainment Radio
-https://sonicpanel.tforcehosting.com/8126/stream
-
-1032e6d7-821f-453e-8b4a-daede86040c9
-103.5 The Shark
-https://streaming.live365.com/a41066
-
-36c9cdac-1258-43c9-8af3-a11b052cfc54
-(KQBE) 318 LIVE FM (THE BUZZ)
-https://streaming.live365.com/a69830
-
-11c11b93-ce9e-4336-894e-da41f227815b
-Australian Digital Radio Network - Club House (MP3)
-http://abm22.com.au:8000/CONTAINER11
-
-ab5fe8ec-5f3c-438b-98fe-c2e66d55a31f
-Kiss FM
-https://live.amperwave.net/manifest/blueberry-wksqfmaac-ibc1
-
-a2a91ada-72e7-494c-9f42-30d893586bca
-Pioneer 90.1
-https://amber.streamguys1.com:6095/livehd1.aac
-
-0bbb0eb7-89e6-4903-9f80-1e4eb90490d2
-Hot 92.5 The Heat
-https://listen.radioking.com/radio/283255/stream/337267
-
-82f3be21-0bdd-41ba-8c12-512f3cee23a9
-Brava FM
-https://stream.zeno.fm/vhbtme2rmchvv
-
-6d029126-6bad-4b7c-a580-1c2529ead3cb
-Radio Television Haitiana
-https://stream.zeno.fm/fcckxk7g7s8uv
-
-154b8d34-13c2-48ad-9cad-1ac3b01562e9
-Public Radio Columbus
-https://stream.zeno.fm/wz0dfmh9bkhvv
-
-af72b13a-6f89-413f-a80c-32a94ef95c6c
-Australian Digital Radio Network - Usher (MP3)
-http://abm21.com.au:8000/CONTAINER156
-
-814bbe30-8636-4938-91b9-100a367b6de9
-94.3 WQCM
-https://live.amperwave.net//direct/alphacorporate-wqcmfmaac-ibc4
-
-578a5f33-a25d-4cbc-bb63-20a7be9d5930
-Rock 106.1 FM
-https://dbc.streamguys1.com/wfxh-fm.aac
-
-70a17375-cb26-48c6-beeb-679080c0b7aa
-Jacqueline Du Pre' - Classical Radio 
-https://drive.uber.radio/uber/crjacquelinedurpre/icecast.audio
-
-2bea545a-fcd9-4a19-bede-339fbd4d6d26
-97.9 KGNC-FM
-https://live.amperwave.net/direct/alphacorporate-kgncfmaac-ibc4
-
-b926bf7b-2e23-4421-bbab-e8198dd1b5ff
-Tejano Vibes Radio
-https://listen.radioking.com/radio/585503/stream/645908
-
-ed3e5110-ab78-4bb1-9209-a943c65c7e01
-WVEW-LP 107.7 FM
-https://streams.radiomast.io/20b6f77f-2177-46a2-b461-437a84273d5f?referer=onlinetingfm
-
-3d884cfd-56d8-4b05-a75c-749c9ea2507e
-Radio Art - Piano Trios
-http://air.radioart.com/fPiano_trios.mp3
-
-a86a2b10-6919-4b9b-8877-c7c2fb0da8b9
-107.3 KAZ
-https://live.amperwave.net/manifest/wvradio-wkazfmaac-hlsc2.m3u8
-
-19f13978-523e-49ae-88d3-5158fee0caeb
-PopCanVibes.ca
-https://carina.streamerr.co/stream/8214
-
-5a5a162d-04c5-43ed-8df4-30d5b6eea486
-102
-http://media.login.in.th:1100/
-
-1bd84a4d-f99c-4a10-b7b2-98b627af996a
-Power Hit FM 87.8
-https://pstnet1.shoutcastnet.com:16104/stream
-
-eaf13335-827f-45df-b9c8-a983b3778bd8
-CHAH "My Radio 580" Edmonton, AB
-https://ais-sa1.streamon.fm/7681_64k.mp3
-
-96148296-0601-11e8-ae97-52543be04c81
-Evasion FM Oise
-http://stream.evasionfm.com/Oise
-
-b759ab6c-2a20-4b05-bf27-d29100716029
-Hits Show Radio
-https://stream.zeno.fm/7sreyeyustkuv
-
-9721ce30-d53b-4a06-ac3d-9e4cc258d1a8
-CFGO Ottawa Sports Radio
-http://playerservices.streamtheworld.com/api/livestream-redirect/CFGOAM.mp3
-
-6494c2db-51b0-4ef8-8669-011c1610a8de
-LBC RADIO 
-http://media-ice.musicradio.com/LBCUK
-
-7dd9c52f-5b3c-40a1-a4eb-f8d8bef9fd60
-Capital North Oxfordshire
-https://media-ssl.musicradio.com/CapitalNorthOxfordshireMP3
-
-3ab3403e-6465-4f3f-976c-1aa9f3c559ce
-Bradley Stoke Radio
-https://streaming.galaxywebsolutions.com/stream/bradleystokeradio
-
-338fbd79-8c1c-4fd9-bfb8-3ee3bc7ee256
-Photeo Christmas FM
-https://photeo.fm/api/broadcast/photeo-christmas/playlist.m3u8
-
-00355ea7-ab3b-4789-bc03-ebe0107015bf
-Star 33 Radiostation
-https://online.star33radio.com:1115/stream
-
-36d9b61c-ac8b-4131-adf9-d9828894f6ca
-Radio X AU (AAC)
-http://streaming.radio.co/s1aab82e80/listen
-
-49e4296d-db36-4b05-941d-24901e6d7f1d
-Fizz Radio (MP3)
-http://stream.zeno.fm/fn0vb5ss008uv
-
-5164bc18-ebb7-450b-a0ac-b3ad5b260fc5
-HearMe - Chill Hop Radio
-https://radio.hearme.fm:9230/stream
-
-e906b683-06cf-42bd-b765-55d950af29c0
-Techno.FM (CA) 192k MP3
-http://stream.techno.fm/radio1-192k.mp3
-
-e773ec81-b86f-4f56-9ffe-cef1f35aac74
-Exclusively Jackson Browne
-https://live.mystreaming.net/er/jacksonbrowne/icecast.audio
-
-9617c02d-0601-11e8-ae97-52543be04c81
-Autoroute Info 107.7 Zone Sud
-http://media.autorouteinfo.fr:8000/direct_sud.mp3
-
-9609c009-0601-11e8-ae97-52543be04c81
-HardRadio [MP3]
-http://www.hardradio.com/streaming/hardmp3.pls
-
-1842c9d0-a721-4786-8931-b6311cc5b491
-91.7 WMCN
-https://audio-edge-vqwx4.yyz.g.radiomast.io/0786c562-432d-4d2b-a4b6-fda1a2f60cf7
-
-3d5cedea-c00f-468e-88a8-6d15394a6709
-Redback Radio
-https://redback.mywire.org/stream.mp3
-
-7cc21bae-ae92-47c8-8a7e-b87d87e48f29
-Gulshan Radio
-http://s3.voscast.com:11510/;.mp3
-
-369d45bc-388c-4f12-8fdf-0deb2a2026c6
-Ibiza - Smooth Jazz
-https://radio2.vip-radios.fm:18033/stream-128kmp3-IbizaSmooth
-
-ff89cab1-df84-438d-acba-9188479042b8
-Covenant Network 1010 AM
-http://covenantnet.stream.miriamtech.net:8000/stream
-
-f5440478-e2f5-49f6-8e5f-76ec02438002
-NRJ Thionville
-https://streaming.nrjaudio.fm/ouhsucapu6pb
-
-c0bc1e9e-a0f3-43b4-bca4-33b30eec2f08
-Music Radio Country
-https://radio.musicradio.ai/listen/music_radio_country/radio.mp3
-
-f807f4e0-303b-4631-a263-e7840d529522
-Truckers Rave
-https://myradio24.org/eugenijus
-
-f69437fc-ef2f-431b-a8a6-681093d2aec8
-Lighthouse Christian Radio - Preaching Channel
-https://lighthouseradio.network/proxy/preaching/stream
-
-3560e702-faaa-4b32-8193-d6ac5994649d
-LTS
-http://uk3freenew.listen2myradio.com:39449/;streamType=mp3;
-
-afca811d-7a73-487a-a3f2-5fb261187f8d
-RadiumFM Warsaw
-https://stream.radiumfm.com/warsaw
-
-88a3a364-e318-4b74-b496-4fa0e9b0c255
-Holci Radio
-https://stream.zeno.fm/uggbrfa7u7zuv
-
-47debea0-ce05-4361-9e41-60f36553d5da
-Versace Radio
-https://stream.zenolive.com/9tkd7awwyrquv.aac
-
-972bc518-c72f-47be-bb2c-44b1685b8541
-Radio Internationaal
-https://listen.openstream.co/7400/audio
-
-74e9b579-a560-48cc-b83b-7b1adfe3c9ec
-Radio FG
-https://radiofg.impek.com/fg
-
-e89d7be3-494b-4963-8c02-597143d10d8e
-radio-calico
-http://radio3.radio-calico.com:8080/calico
-
-b0b85f0f-be54-4779-8a85-f4dd4e5b8189
-CHLB-FM "Wild 95.5" Lethbridge, AB
-https://redirect.jpbgdigital.com/CHLB.m3u8
-
-d935bd08-ff7a-4d8f-a148-4b54c4a37675
-My 101.5
-https://live.amperwave.net/direct/singingriver-wmxvfmmp3-ibc1
-
-155a167d-ac07-46a6-8a3b-8e347f0f0d71
-24/7 - 80s Power
-https://ip45.ip-164-132-158.eu/listen/247_80s_power/radio.mp3
-
-1103c38c-0109-49b6-ab74-64688400ef53
-Life Lounge Radio
-https://c5.auracast.net/listen/life_lounge_radio/radio.mp3
-
-ba2914de-247a-4fc0-820d-8263bab292eb
-Public Radio Denver
-https://stream.zeno.fm/acp35vh9bkhvv
-
-a7355173-c62a-42d7-ae05-7c56814078c4
-Da Flava Radio
-https://usa3.fastcast4u.com/proxy/ricovibes?mp=%2FDaFlava-Radio
-
-a7342ac8-5f7c-4592-b173-37486d19338d
-RSE Freestyle Radio
-http://s9.citrus3.com:8054/stream
-
-64abc247-be3e-4edc-a982-a96759fc26a1
-Siouxland Public Radio
-https://playerservices.streamtheworld.com/api/livestream-redirect/KWITFMAAC_SC
-
-026fc9d6-1491-4371-b0dc-ad0f42658281
-103.9 The Bear
-https://playerservices.streamtheworld.com/api/livestream-redirect/WRBRFMAAC_SC
-
-b336eac9-964c-454f-9ca8-6ee12bf16fb9
-100.7 The Tiger
-https://live.amperwave.net/manifest/guaranty-wtgefmaac-ibc1
-
-12327513-13bf-4d81-a8a1-45c1aad144f2
-KNNZ 89.1 Ken's FM
-http://108.59.11.81:8315/;stream.mp3
-
-b4f9fed4-8735-4f7b-ad9b-5f3a644b099a
-Mix 107.9 FM - WFMX
-https://playerservices.streamtheworld.com/api/livestream-redirect/WFMXFMAAC_SC
-
-fc2a58eb-a2d4-42be-864e-4e8fe1672d83
-Praisefm
-https://stream-15.aiir.com/dhud7d2nqchuv
-
-3997b111-d48b-4506-90c5-955f36c035c9
-Huasteco radio
-https://stream.zeno.fm/qfk3w0x9lrvvv
-
-6ab17bea-87de-4df8-9653-7b2a31a52e8c
-Note Radio
-https://listen.radioking.com/radio/350731/stream/399784
-
-91224424-24b6-4565-a27e-4a937bf9a68f
-95.7 The Jet
-https://stream.revma.ihrhls.com/zc2569
-
-c40d5a55-943c-4764-97d1-37fdeeabc355
-Bro Davon Ministries (BDM Radio)
-https://aud1.sjamz.com/8014/stream
-
-46a23de2-4da1-42d7-b153-cad767aefd46
-Radio télé benediction
-https://stream.zeno.fm/hebcldtpc9euv
-
-37faf74e-cb13-4764-9c5c-4b53d235854b
-Puso 82.3 fm
-https://streaming.live365.com/a88820
-
-fe8f87af-a394-4482-8560-51f13fc14c57
-94.9 Kiss FM
-https://ice1.newtoncommunications.org/949kissfm
-
-d538d2f6-46e3-4f69-b1ad-32d3fba15529
-Sabor Latino Radio
-https://a12.asurahosting.com/listen/sabor_latino/radio.mp3
-
-70c4e5a8-1ab5-47f9-afa1-bc6edf586c47
-Christian Talk FM
-https://n07.radiojar.com/cm4by4kt2ceuv?rj-ttl=5&rj-tok=AAABel9L5qIAT_t_lI31ovcv0A
-
-c240f829-a9e1-4da6-a920-acac176ab466
-98 Rocks
-https://live.amperwave.net/direct/alphacorporate-ktalfmaac-ibc4
-
-ebb80811-3d7c-4d18-9a1c-19c27a00e246
-Tejano Vive Radio
-https://eu8.fastcast4u.com/proxy/osvhhari?mp=%2F1
-
-53ee9092-796d-480f-b6b4-2ebb51dc86f0
-WYKR/FM & WTWN/AM
-https://streamer.radio.co/s1ebf8172e/listen
-
-69252e32-4a86-4383-a700-387dd7a241b5
-107.3 The Beat
-https://live.amperwave.net/manifest/wvradio-wrvzfmaac-hlsc2.m3u8
-
-d5c35da2-787b-41b6-8242-9a3d1db0f2d6
-Popular Classics
-https://radio.streemlion.com:1825/stream
-
-c79f7984-746a-11ea-b1cf-52543be04c81
-92.1 Capital FM
-http://cfm.albaservers.com:8010/
-
-16f525c2-a29f-4804-bdbc-2501785ce0ea
-102.4 Bhestfriend Fm
-https://eu8.fastcast4u.com/proxy/bhestfriendfm?mp=%2F1
-
-1be03fa1-7890-4371-b26e-3772bfda3f12
-Star 104.5 - Gosford - 104.5 FM (AAC 128k)
-http://playerservices.streamtheworld.com/api/livestream-redirect/STARFM_AAC128.aac
-
-fd55aaa3-b6d2-493f-af8a-fefaa5b589f3
-Prime Radio
-https://s2.radio.co/scbfaf00d4/listen
-
-adf73849-b8f7-4021-bb41-b29fe90c90ed
-HOT 99.5
-https://stream.revma.ihrhls.com/zc2509/hls.m3u8
-
-9f948e7d-c6fe-495b-9316-96b0b17117e3
-101.5 FM - Moreton Bay's Own - Caboolture (AAC)
-http://stream.lava.net.au/au_qld_4our_caboolture1015
-
-f920c1ff-215f-46f7-bbbd-2c1b64231ef6
-Chemist Warehouse Remix (MP3)
-http://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT6.mp3
-
-96149652-0601-11e8-ae97-52543be04c81
-Radio Valois Multien
-https://streaming.radio-valois-multien.fr/live.mp3
-
-fea07be9-a48d-4a92-a42b-dcaf413b1c54
-Nova 106.9 - Brisbane - 106.9 FM (MP3)
-http://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_1069.mp3
-
-7034bd87-04eb-4d8d-a8fd-b37745ab767c
-The New 94 Rock
-https://playerservices.streamtheworld.com/api/livestream-redirect/KNENFMAAC.aac
-
-96227726-0601-11e8-ae97-52543be04c81
-CKVH "Real Country 93.5" High Prairie, AB
-http://newcap.leanstream.co/CKVHFM
-
-3e40eb83-289f-11ea-aa0c-52543be04c81
-Spectrum FM Costa Almeria
-https://eu8.fastcast4u.com/proxy/almeria2?mp=/1
-
-64a0b49e-f5f9-446c-9883-493f7a8889c9
-KALW
-https://kalw-live.streamguys1.com/kalw
-
-783e292c-5af8-4377-a29a-a70c0968be3c
-Australian Digital Radio Network - Space Exploration (MP3)
-http://abm21.com.au:8000/CONTAINER26
-
-19159c9e-fb96-4139-af83-293fd8c75e52
-Capital Preston & Blackburn
-https://media-ssl.musicradio.com/CapitalPrestonMP3
-
-808355d4-2069-45cd-9671-005884313c52
-Castledown FM
-https://streaming.broadcast.radio/castledownfm
-
-dc66e359-d97d-423f-9410-3c068a07b540
-AZPM Classical 90.5 AAC 64
-https://streaming.azpm.org/kuat64
-
-4a103503-a7e3-4718-a927-c7f31fd9d3d0
-Qello Concerts by Stingray
-https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
-
-961decc8-0601-11e8-ae97-52543be04c81
-WREM 88.7 "Public Radio Remix" Canton, NY
-http://peridot.streamguys.com:5510/WREM
-
-ed8c4db6-d20b-4b10-b11e-26d9d08625fd
-HearMe - Chillout
-https://radio.hearme.fm:8390/stream
-
-4b8f078e-ea1e-11e9-a96c-52543be04c81
-Funk2Disco
-http://funk2disco.stream.laut.fm/funk2disco?t302=2019-10-08_17-09-47&uuid=242e4734-ae25-4995-bf64-11ae6ab5a169
-
-b9fd62df-a70c-4e2b-a0f3-7c723f87c5ba
-Exclusively Jamie Cullum
-https://live.mystreaming.net/er/jamiecullum/icecast.audio
-
-9f8c8e17-0bdc-4917-93ae-b770dd877e1b
-Radio Maximum - Grunge
-https://maximum-grunge.hostingradio.ru/grunge96.aacp
-
-9617c1a7-0601-11e8-ae97-52543be04c81
-CFBU 103.7 Brock University, St. Catharines, ON
-http://www.cfbu.ca/listen.m3u
