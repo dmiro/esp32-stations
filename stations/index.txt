@@ -29,4 +29,4 @@ country_kr.txt
 94
 
 tag_kpop.txt
-39
+40
