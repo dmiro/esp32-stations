@@ -106,6 +106,10 @@ https://a6.asurahosting.com:8840/radio.mp3
 Asian World Radio Latina
 http://stream.zeno.fm/37hmxgfgzs8uv
 
+1ade2300-f75f-4dcd-aa77-06d276537c0e
+AFN GO HUMPHREYS The Eagle
+http://playerservices.streamtheworld.com/m3u/AFNP_OSNAAC.m3u
+
 5619972c-f11c-441f-a818-8411d7f0f124
 Kpop Radio
 https://s5.radio.co/s078df1838/listen
@@ -113,10 +117,6 @@ https://s5.radio.co/s078df1838/listen
 3e5bf26f-970b-48df-a378-13fbc53d7024
 Conexion Kpop Girls groups
 https://stream.laut.fm/conexiongirlsgroups
-
-1ade2300-f75f-4dcd-aa77-06d276537c0e
-AFN GO HUMPHREYS The Eagle
-http://playerservices.streamtheworld.com/m3u/AFNP_OSNAAC.m3u
 
 b931cfd0-ce31-4bd8-891e-04e40550f3be
 Generacion Kpop
@@ -130,13 +130,13 @@ https://0n-kpop.radionetz.de/0n-kpop.aac
 SBS PopAsia
 https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web
 
-5d4453e5-d21f-4ab8-8ae5-9d9683162ec2
-Conexion  kpop
-https://stream.laut.fm/conexionkpop
-
 0fc7173f-5106-4c47-9156-621124fb0803
 SBS Love FM
 http://serpent0.duckdns.org:8088/sbs2fm.pls
+
+5d4453e5-d21f-4ab8-8ae5-9d9683162ec2
+Conexion  kpop
+https://stream.laut.fm/conexionkpop
 
 721b8f32-8071-4cca-a10f-c999d3b65346
 Exclusively BTS

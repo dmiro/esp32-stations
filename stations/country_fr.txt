@@ -122,10 +122,6 @@ https://manager8.streamradio.fr/corsaire320
 NRJ Hardstyle
 https://streaming.nrjaudio.fm/oug75vrb92oc
 
-a98bd23a-2eda-46c0-b0cf-d7da0fa321e2
-ElectroMix68
-https://electromix68.radioca.st/
-
 b007db5d-0eea-4c84-90f4-efe17e4f471b
 Chérie Chill
 https://streaming.nrjaudio.fm/ousrbdm4z85f?aw_0_1st.station=CHERIE-CHILL&origine=mytuner
@@ -145,10 +141,6 @@ https://www.radioking.com/play/amplitudes/654688
 5fd770b2-f077-4ee7-acaa-94accf186a3b
 TRACK_05 : LA RADIO
 https://listen.radioking.com/radio/370426/stream/420433
-
-57ed9845-d412-4ea4-98d4-7b7a94c5621b
-RFM Funk
-https://rfm.lmn.fm/rfm-wr27.mp3
 
 169d1d0e-da71-464f-81f3-eb4fa5838803
 RPV
@@ -189,10 +181,6 @@ http://frequencek.ice.infomaniak.ch/frequencek-128
 cad3190e-dc16-41b6-aee5-47b6c7c3032b
 Banquise FM
 http://ecoute.banquisefm.com/
-
-f65e436f-8e9b-4d62-bc37-2b2c6fbb17bd
-Radio Gold France
-https://manager11.streamradio.fr:2325/stream
 
 a267585b-41ce-4f2b-ac3b-102ae6bf7653
 La meilleure prod - la radio
@@ -373,10 +361,6 @@ https://radio.saravadio.fr/studio.mp3
 2abc9609-6fb7-4449-b8c1-63bf3f933f7d
 Allzic Radio Love
 https://allzic34.ice.infomaniak.ch/allzic34.aac
-
-c0e0a8ac-22f5-4e8b-8576-d5add98c2202
-RMC France
-https://hls-rmc.nextradiotv.com/ssai/master.m3u8
 
 9613310a-0601-11e8-ae97-52543be04c81
 Vibration Club
@@ -942,10 +926,6 @@ https://stream.talawa.fm/mixes
 Pontacq Radio
 https://listen.radioking.com/radio/55642/stream/92806
 
-bdbde330-eac7-4fcc-a80b-6271ff66e665
-Radio Avallon
-https://hosting.studioradiomedia.fr:2705/stream
-
 16fc1f2c-cb91-402a-8e38-f17932b54546
 RFM 2010
 https://rfm.lmn.fm/rfm-wr21.mp3
@@ -1069,10 +1049,6 @@ https://live.m40radio.fr/listen/m40-2020s/m40-2020s-128.mp3
 18a67732-2878-4638-a61a-4a84377cecb4
 Weihnachtstraum
 https://weihnachtstraum.stream.laut.fm/weihnachtstraum
-
-c99547fd-9f05-4025-86eb-5274898e23c1
-France Bleu Armorique
-https://direct.francebleu.fr/live/fbarmorique-midfi.mp3
 
 5b2809b5-3615-4fbd-9551-7d2abd5c6cf6
 Supernana
@@ -1278,10 +1254,6 @@ http://radios.topymedia.com:8000/stream/;.mp3?nocache=59016#
 Le Son Parisien
 https://stream.lesonparisien.com/hi.mp3
 
-68f4c2c9-1925-4bdb-9940-c5eb1e4711f4
-Radio Mandarin d'Europe
-http://rme.stream.dicast.fr:8000/rme-192.mp3
-
 30805a3d-6996-44f1-8762-a2929ebadb35
 GDLRADIO
 https://ecmanager2.pro-fhi.net:1375/stream
@@ -1293,10 +1265,6 @@ https://wr.lmn.fm/vr-wr25.mp3
 9615042b-0601-11e8-ae97-52543be04c81
 Voltage @Work
 http://voltagework.ice.infomaniak.ch/voltagework-128.mp3
-
-a7743f3b-01a7-46a9-aa1a-88dc93a758b6
-ELECTRO CHOC
-https://manager.conceptradio.fr:1255/stream?x=1778074871622
 
 bf893ea6-3dbf-4e46-adc7-311cc34c708f
 Chérie FM Béziers
@@ -1826,10 +1794,6 @@ https://listen.radioking.com/radio/200437/stream/243028
 Radio Gâtine
 https://hosting.radiomedia.fr:1615/stream
 
-b3e97ff8-42c5-4c09-85d0-9bf6e875a782
-singsingFlac
-http://stream.sing-sing-bis.org:8000/singsingFlac
-
 e2c185f7-903a-4b15-aa3c-83b5c296bb98
 M40 J-Pop
 https://live.m40radio.fr/listen/m40-j-pop/m40-j-pop-128.mp3
@@ -1873,10 +1837,6 @@ https://stream.radiofrance.fr/fipmetal/fipmetal_hifi.m3u8
 7bd44278-180c-11ea-a620-52543be04c81
 H2O
 http://vps443190.ovh.net:8000/h2oradio.mp3
-
-e9db1538-a6c8-4220-a0f9-bc3e57afbf77
-plusfm
-http://radio7.pro-fhi.net:9004/2
 
 16e056ce-44f0-457d-b183-5b48500de896
 labynet
@@ -2242,10 +2202,6 @@ https://my2.radiolize.com/radio/8100/radio.mp3
 Iliade Radio
 https://play.radioking.io/iliade-radio
 
-9605a363-0601-11e8-ae97-52543be04c81
-Radio 6 Boulogne-sur-Mer
-http://radio6-boulognesurmer.ice.infomaniak.ch/radio6-boulognesurmer-128.mp3
-
 0842377e-9c21-4567-a326-6303a48b0ea1
 FPP Fréquence Paris Plurielle rfpp
 https://direct.rfpp.net/fpp.mp3
@@ -2422,10 +2378,6 @@ https://live.m40radio.fr/listen/m40-urban/m40-urban-128.mp3
 Disco And Partytime
 https://disco-and-partytime.stream.laut.fm/disco-and-partytime
 
-5a6b2917-906e-4c40-b043-a754c3a7d2fe
-JazzRadio.fr Groove
-https://jazz-wr08.ice.infomaniak.ch/jazz-wr08-128.mp3
-
 8b6e3f50-907d-4940-9c10-86193cf2212c
 Chérie FM Montpellier
 https://streaming.nrjaudio.fm/ou4wikhtd2ko
@@ -2505,10 +2457,6 @@ https://allzic56.ice.infomaniak.ch/allzic56.aac
 4fc7fe67-2b6f-4554-a98c-48ab5d701e37
 Radio Arpitania
 https://listen.radioking.com/radio/28783/stream/64720
-
-a765da2d-2d6b-43f3-8399-808a291e79d8
-M40 Madonna
-https://live.m40radio.fr/listen/m40-madonna/m40-madonna-128.mp3
 
 d8fccecf-f682-4d9a-b57d-2c22ce9f7f1e
 Rádio IBNJ Paris
@@ -2826,10 +2774,6 @@ eb868e71-f893-424c-bdfc-437b64810959
 Tsumugi
 https://azuracast.mahoro-net.org/listen/tsumugi/radio.mp3
 
-96167407-0601-11e8-ae97-52543be04c81
-RFI Persian
-http://live02.rfi.fr/rfienpersan-64k.mp3
-
 ba7882e8-9456-452e-8c93-322cffb5549d
 M40 Soul
 https://live.m40radio.fr/listen/m40-soul/m40-soul-128.mp3
@@ -2950,10 +2894,6 @@ https://radio8.pro-fhi.net/live/VINTAGE80-90
 Salve Regina
 http://hosting.studioradiomedia.fr:2520/stream
 
-9613084f-0601-11e8-ae97-52543be04c81
-France Bleu Gascogne
-http://direct.francebleu.fr/live/fbgascogne-midfi.mp3
-
 30d68a1a-35ae-423a-a73a-1f7c5de79e49
 Bréniges FM
 https://stream.rcs.revma.com/uzz0fgg64zcwv
@@ -3009,10 +2949,6 @@ https://streaming.nrjaudio.fm/ou768qf3s5gi
 38451bc1-7cee-460e-bc04-90efb5981bce
 NRJ Tropical Hits
 https://streaming.nrjaudio.fm/ou87zmgk7oiu
-
-d1dc3c47-c83a-464a-b7cb-f5112c4221b1
-Pure ElectroRadio
-https://str0.creacast.com/purelectro
 
 5150bc49-5f60-43dd-8216-c4215acb9181
 M40 WorkOut
@@ -3342,10 +3278,6 @@ bc6e128c-fed1-4e71-8a4d-1968a20d3bdf
 Radio Arts-Mada
 https://listen.radioking.com/radio/218/stream/1202
 
-e75a970f-5073-489e-84c8-58589927a4fb
-R'La Plagne
-https://hosting.studioradiomedia.fr:1795/stream
-
 220bca5c-85be-43b1-90f6-e4addcff6cbd
 X-Move
 http://s26.myradiostream.com:11428/
@@ -3621,10 +3553,6 @@ https://listen.radioking.com/radio/704507/stream/769901
 ab60e328-2458-11e8-91bf-52543be04c81
 Allzic Radio Country
 http://allzic32.ice.infomaniak.ch/allzic32.mp3
-
-2c8ee373-4f48-4319-b9a2-09208b5fc24c
-Irulegiko Irratia
-https://hosting.studioradiomedia.fr:1365/stream
 
 32038781-351b-11e8-bb9b-52543be04c81
 Radio Pikez !
@@ -4286,10 +4214,6 @@ d17719c9-629f-4e82-9e27-1a7afe7bb945
 Radio FM 43
 https://fm43.ice.infomaniak.ch/fm43-128.mp3
 
-7b765c30-9c69-4412-9059-d94608944819
-France24 arabic
-http://static.france24.com/live/F24_AR_LO_HLS/live_web.m3u8
-
 d92947f5-7f40-4e2a-aff8-c1efc70eb54f
 Santa Nova
 https://novasanta.ice.infomaniak.ch/nova-santa-256.aac
@@ -4434,10 +4358,6 @@ http://croonerradio_swing.ice.infomaniak.ch/croonerradio-swing-midfi.mp3
 Aligre FM 93.1
 https://stream3.vestaradio.com/aligrefmradio
 
-36d7f8a0-d03f-4d9d-a87b-54d406e889d2
-Radio VINCI Autoroutes Ouest Centre
-https://sc.creacast.com/rva-cofiroute-1
-
 22937bbf-3e23-4d8f-aa3d-4a01ea08d41d
 Hotmix Dance
 https://streaming.hotmixradio.com/hotmix-lounge-en-mp3
@@ -4566,10 +4486,6 @@ http://libretime.stationstation.fr:8000/main
 Chérie FM Sweet Home
 https://streaming.nrjaudio.fm/ou4sbjhtd2ko
 
-8665eb94-d46b-4c99-a097-b4998420cd47
-Nostalgie Tous les Tubes Tous les Styles
-https://streaming.nrjaudio.fm/oupqj5bgddr9
-
 3d9c992c-471c-4e32-bc85-a554c4916b71
 TürkVox Radio
 https://turkvox.eu/stream/turkvox.mp3
@@ -4661,10 +4577,6 @@ https://streaming.nrjaudio.fm/ouy5tz36zcw2
 8fc555d6-b670-4550-b8b0-3b3a99516419
 Radio LA16 Charente
 https://radio4.pro-fhi.net/radio/9035/stream.mp3
-
-d5bebed1-a26d-46a8-9fd4-0d1c19062a68
-La P’tite Radio
-https://stream.la-ptite-radio.fr/mount
 
 06e3e520-1bfe-4ade-98cc-c07197047679
 Hello Provence
@@ -4794,10 +4706,6 @@ e880ea72-d448-45bc-8bb8-813466250a17
 Radio Calvi Citadelle (320 kbps)
 https://stream10.vestaradio.com/radiocalvicitadelle
 
-96130607-0601-11e8-ae97-52543be04c81
-France Bleu Champagne-Ardenne
-http://direct.francebleu.fr/live/fbchampagne-midfi.mp3
-
 8fe8bcd2-b0f7-49d4-ad47-fb1142b952d0
 Airzen Radio
 http://n22a-eu.rcs.revma.com/vuumdncf368uv?
@@ -4809,10 +4717,6 @@ https://radio.nia.nc/radio/8000/pacific-hq-stream.aac?1772351904
 66d1990e-d67d-4a4f-a70b-fea916908d52
 Dunkerque Street Radio
 https://azuracast.conceptradio.fr/hls/dunkerque_street_radio/live.m3u8
-
-8cb9bdcc-beb2-4573-a574-08608bc273ea
-Chérie FM Love Songs
-https://streaming.nrjaudio.fm/ouq5sgyoeo8p
 
 62e49c56-cdb5-4449-8983-6ee888f3be00
 Nostalgie Saintes
@@ -4909,10 +4813,6 @@ https://listen.radioking.com/radio/96223/stream/134860
 961c9ca5-0601-11e8-ae97-52543be04c81
 Radio Saint Barth
 http://2stream.dyndns.org:8000/rsb
-
-96135398-0601-11e8-ae97-52543be04c81
-Radio VINCI Autoroutes 107.7 Côte d'Azur
-http://str0.creacast.com/radio_vinci_autoroutes_7
 
 bb08fe70-1112-4cb6-9dcf-166f35473abd
 Crooner Radio Gentlemen Drivers
@@ -5130,10 +5030,6 @@ dfb8296f-67c5-4add-86e5-82fbad152112
 Futuradio Hits
 https://futuradiohits.ice.infomaniak.ch/frhits-128.mp3
 
-001bc55d-c8de-44e3-b94e-204495ee396f
-Radio Montmartre
-https://montmartre.ice.infomaniak.ch/montmartre.mp3
-
 7ad1cf04-2b9a-4234-a0fa-0168dead3eaa
 Radio Brony
 https://radiobrony.live/mp3
@@ -5278,10 +5174,6 @@ https://listen.radioking.com/radio/152845/stream/193330
 DIG RADIO Sud Vendée
 https://radio3.pro-fhi.net:19008/digradio.mp3
 
-c78af521-681d-489d-b668-675ff6547f25
-Radio Lebini
-https://listen.radioking.com/radio/826/stream/2849
-
 a441c835-d244-4d74-9a6c-b0d4a171641d
 Info RC
 https://live.aurafm.org/InfoRC
@@ -5302,10 +5194,6 @@ https://listen.radioking.com/radio/643213/stream/706300
 NRJ Caen
 https://streaming.nrjaudio.fm/our7zcvukkaq
 
-6189be11-10ea-4ce2-b25f-f9357dc3ba82
-Nostalgie 80
-https://streaming.nrjaudio.fm/ou8ovpgk7oiu
-
 67f7bac8-3380-4f9b-a66f-d26d59df1099
 Radio Petit Son
 https://listen.radioking.com/radio/297130/stream/343663
@@ -5325,10 +5213,6 @@ https://listen.radioking.com/radio/392152/stream/443827
 9351697d-401f-4317-8a7d-2beb548004b6
 Neuf FM
 https://listen.radioking.com/radio/466823/stream/522461
-
-196b7bd5-6507-4a99-8a94-2c0a7e3bee73
-France Bleu Besançon 
-http://direct.francebleu.fr/live/fbbesancon-midfi.mp3?ID=33c5hej2c2
 
 92e9088e-892e-4c1f-9353-d52efa1090bf
 ZENO FM - HYPNOtissimo
@@ -5373,6 +5257,10 @@ http://www.radioking.com/play/la-note-picking-radio
 335b15dc-ea3a-4edb-8b64-e9f1083b3bb6
 Public Health Radio Italiano
 https://publichealthradioit.ice.infomaniak.ch/publichealthradioit-128.mp3
+
+01a2d5a2-0134-72b0-903c-5633b5ab671f
+Seven Pays de la Loire
+https://sevenpaysdelaloire.ice.infomaniak.ch/sevenpaysdelaloire-192.aac
 
 81e95cca-23ec-4ee3-9143-705df949497f
 Nova la Plage
@@ -5421,6 +5309,10 @@ http://espace100.ice.infomaniak.ch/espace100-high.mp3
 55999430-151f-4dca-9d2c-9d43de1aad16
 Public Health Radio Portugues
 https://publichealthradiopt.ice.infomaniak.ch/publichealthradiopt-128.mp3
+
+01a2d5a4-e4a5-73f2-acfe-01ad68cbeaec
+Seven Île-de-France
+https://seveniledefrance.ice.infomaniak.ch/seveniledefrance-192.aac
 
 53cd490e-55a6-4510-82b3-8a71c1fcec19
 CETA Radio
@@ -5486,6 +5378,10 @@ https://publicsantegenerationsenior.ice.infomaniak.ch/publicsantegenerationsenio
 Public Santé Famille
 https://publicsanteloisirssports.ice.infomaniak.ch/publicsanteloisirssports-192.mp3
 
+01a2d5be-de31-70fa-9171-a8c871bf5253
+Radio Mélodie Story
+https://listen.radioking.com/radio/814336/stream/883221
+
 31da3760-8c70-4594-925d-b62fa9b7d31f
 NRJ Cherbourg
 https://streaming.nrjaudio.fm/oubqvvj25zuw
@@ -5517,6 +5413,10 @@ https://diffusion.lafrap.fr/sun.aac
 95b6ab3c-1aef-429e-88af-4a51e1394e16
 RMA ANTILLES - Le Son des iles
 http://radio3.pro-fhi.net/listen/pzjdzjjq/stream.mp3
+
+01a2d5c2-17ae-7490-af79-2fb0a7a435e5
+A11 Radio Dreams 90s
+https://listen.radioking.com/radio/336589/stream/385090
 
 1cd4086b-4980-41a3-b128-cae6e5ae36bf
 RADIO SOFA
@@ -5601,6 +5501,10 @@ https://bienetreanimal.ice.infomaniak.ch/bienetreanimal-128.mp3
 650c278c-2bca-4000-8016-4fd7ee929615
 Radio Escapades
 http://stream.radios-arra.fr:8000/radioescapades
+
+01a2d5ce-ede4-7580-bfe2-12e4f9ba7a1e
+Les Archives De Difool
+https://stream.radiosurle.net/difool
 
 60c29b13-311d-431a-966c-5e370a2b7d9e
 France Musique (Bose)
@@ -5794,10 +5698,6 @@ https://streaming.nrjaudio.fm/ougobwrb92oc
 Maxxihit Radio
 https://ec5.yesstreaming.net:1520/stream
 
-dbcb4d1a-2c49-4deb-a8c1-31e91ab902f0
-AfriOnde Maghreb
-https://live.afrionde.fr/afrionde9
-
 f4b5d9bc-29bd-4a0f-9b76-55d3ab0a5373
 Radio Vintage
 https://radiovintage.ice.infomaniak.ch/radiovintage-128.mp3
@@ -5805,10 +5705,6 @@ https://radiovintage.ice.infomaniak.ch/radiovintage-128.mp3
 19375522-54a4-4636-b0d5-f8c28d2325dd
 Mon Petit France Inter
 http://icecast.radiofrance.fr/monpetitfranceinter-midfi.mp3
-
-2484c1ae-64e4-4fbc-b7c9-ce586925b741
-Miondo Radio
-https://s12.myradiostream.com:19338/listen.mp3
 
 b0c40f89-4bd4-4fe0-bf14-47c8d3c8e4be
 Radio Ondine
@@ -5878,10 +5774,6 @@ https://wr.lmn.fm/vr-wr20.mp3
 RADIO PULSAR
 http://radiopulsar.ice.infomaniak.ch/radiopulsar-192.mp3
 
-c785b4aa-d774-4a2f-9d66-c168ee45ed08
-Nostalgie
-https://streaming.nrjaudio.fm/ouwgwqsk6j4d
-
 4b63685d-1410-4a99-9cbd-ff5e4996d938
 Dubsideradio
 https://puma.streemlion.com:5490/api/links/?t=winamp&l=fullservicesinf1&c=2
@@ -5906,10 +5798,6 @@ cb5068ab-4561-4124-a0a9-f1aee8e81c66
 C9 Radio
 https://www.c9.fr/stream/hls/c9.m3u8
 
-7ae500cf-51c3-486d-8d2d-1119df14333c
-RGRadio
-https://listen.radioking.com/radio/592333/stream/653137
-
 3ef20792-adca-4e7e-ae14-1566e22d6810
 Radio Swing
 https://listen.radioking.com/radio/94333/stream/132844
@@ -5917,10 +5805,6 @@ https://listen.radioking.com/radio/94333/stream/132844
 b49b7451-3d0a-48a4-9bc2-371f42e64539
 Radio Francas
 https://listen.radioking.com/radio/616039/stream/677926
-
-961ca2f6-0601-11e8-ae97-52543be04c81
-KFM
-http://10191.go2stream.fr:8000/stream
 
 3436038e-6f7f-4b31-a0a2-afbb65016e7c
 NRJ Limoges
@@ -6170,10 +6054,6 @@ https://rfm.lmn.fm/rfm-wr9.mp3
 FGL Radio
 http://str0.creacast.com/fgl
 
-bd9c7402-9959-4ad7-81e1-d65d7d7c5f6d
-France Bleu Alsace
-https://stream.radiofrance.fr/fbalsace/fbalsace.m3u8?id=radiofrance
-
 f4b7898d-1ee5-4b5b-8e83-e26350364e13
 DY10
 https://flux.radiody10.com/airtime_128
@@ -6417,10 +6297,6 @@ https://play.radioking.io/la-radio-du-cinema/432805
 34af8d3e-4c48-44ab-ada2-04723ce18cc1
 Studio 45
 https://listen.radioking.com/radio/608116/stream/669655
-
-880b7fa2-4cc7-4df7-9ae4-375233c62cbb
-M40 Ariana Grande
-https://live.m40radio.fr/listen/m40-ariana-grande/m40-ariana-grande-128.mp3
 
 209ab9fe-7493-4af3-9391-e996a026c7e5
 Radio Broussaille (Lo-Fi AAC 128)
@@ -6742,10 +6618,6 @@ d601bf12-eb92-4893-a567-adb164394146
 Radio Majolia
 https://svprtls.net-webradio.fr/21030
 
-7a0f4c47-79c8-451d-a181-e9c33836e2fc
-CultureAddict
-https://listen.radioking.com/radio/345235/stream/394084
-
 add595f5-03ac-43b7-a16d-e61a1957ec8f
 4U 70s (320 kbps)
 https://live.4uradios.com/4u70s320.mp3
@@ -6830,10 +6702,6 @@ https://live.m40radio.fr/listen/m40-beyonce/m40-beyonce-128.mp3
 100% Radio Albi
 http://100radio-albi.ice.infomaniak.ch/100radio-albi-128.mp3
 
-50ab0fd5-bd39-4561-89c0-797de8001a16
-Soft Radio
-https://stream10.xdevel.com/audio14s976748-2279/stream/icecast.audio
-
 9613121c-0601-11e8-ae97-52543be04c81
 France Bleu Normandie (Calvados - Orne)
 http://direct.francebleu.fr/live/fbbassenormandie-midfi.mp3
@@ -6865,10 +6733,6 @@ https://vega.syndicastream.fr:8443/stream5
 22df8c7a-9b89-472d-a6d6-5a28d6fe6874
 Europe 2 Millenium
 https://wr.lmn.fm/vr-wr13.mp3
-
-67aac61f-1417-11e9-a80b-52543be04c81
-Yiddish pour tous
-https://www.radioking.com/play/radio-yiddish-pour-tous
 
 78ebf89d-ebc3-448f-827f-1ff7eae47964
 VIP-Radios - Relax Zone
@@ -6989,10 +6853,6 @@ https://www.dc-radio-love.com/direct.mp3
 f360db67-a392-47bd-b66c-428f2ad8349a
 IN2MIXX
 https://listen.radioking.com/radio/384/stream/62761
-
-7054b594-cfa7-4f1b-b126-27f9b1f34765
-Ornithorynque
-http://radio10.pro-fhi.net:9004/mp3
 
 382dbf9f-e94f-402f-a189-3061f18156b5
 Only Radio (192 kbps)
@@ -7222,6 +7082,10 @@ https://listen.radioking.com/radio/480/stream/1844
 Radio Shalom Besançon
 http://radioshalombesancon.ice.infomaniak.ch/radioshalombesancon-128.mp3
 
+01a2d636-e948-74f7-9bf0-1b45889c962c
+FIP Cultes
+https://icecast.radiofrance.fr/fipcultes-hifi.aac
+
 04cb5db1-9f51-4d5f-8184-a1958877db9c
 NRJ Rennes
 https://streaming.nrjaudio.fm/ouotev7nfibk
@@ -7266,6 +7130,10 @@ http://radioisavoiron.ice.infomaniak.ch/radioisavoiron-32.aac
 SOL FM
 http://stric6.streamakaci.com/solfm64.mp3
 
+01a2d636-ea7c-754c-b70c-4d21466b2184
+FIP Latines
+https://icecast.radiofrance.fr/fiplatines-hifi.aac
+
 401bd60d-86c2-462b-a836-7bc25594abf4
 Radio Alsace
 https://radio.kasumay.fr/radioalsace.mp3
@@ -7297,6 +7165,10 @@ http://here4ears.ddns.net/
 960d57bf-0601-11e8-ae97-52543be04c81
 Radio Campus Lille
 http://radiocampuslille.ice.infomaniak.ch/radiocampuslille-128
+
+01a2d636-eb81-76e8-b7f0-d4b44f43c243
+France Musique Classique Love
+https://icecast.radiofrance.fr/francemusiqueclassiquelove-hifi.aac
 
 741a4ec0-d105-4ed1-9d7c-4ee2330de87b
 Radio Arche du Royaume
@@ -7426,10 +7298,6 @@ a1198c47-ac26-4a88-9f0c-07fc80e3ac9c
 Plein air
 http://stream-01.pleinair.net:8000/pleinair
 
-9613000f-0601-11e8-ae97-52543be04c81
-France Bleu Auxerre
-http://direct.francebleu.fr/live/fbauxerre-midfi.mp3
-
 ec039e5e-b799-44b1-a803-ea6d57e89265
 Hotmix 90
 https://streaming.hotmixradio.com/hotmix-90-en-mp3?provider=radiobrowser
@@ -7461,10 +7329,6 @@ https://listen.radioking.com/radio/666997/stream/730963
 41103419-8d30-4580-8e2b-cc37cba239de
 M40 Linkin Park
 https://live.m40radio.fr/listen/m40-linkin-park/m40-linkin-park-128.mp3
-
-96130ab0-0601-11e8-ae97-52543be04c81
-France Bleu La Rochelle
-http://direct.francebleu.fr/live/fblarochelle-midfi.mp3
 
 2f54c50a-680b-413b-8c39-3810eedd5386
 Virage Radio Nationale
@@ -7613,10 +7477,6 @@ http://91.121.59.45:8214/stream
 1f65577e-db25-11e9-a8ba-52543be04c81
 Allzic Africa
 http://allzic49.ice.infomaniak.ch/allzic51.mp3
-
-96130489-0601-11e8-ae97-52543be04c81
-France Bleu Bourgogne
-http://direct.francebleu.fr/live/fbbourgogne-midfi.mp3
 
 8eed14e2-657e-4cac-b5ba-e0e9c4f1f38f
 Hotmix Afro Beats
@@ -7918,10 +7778,6 @@ http://5.39.82.157:8054/
 Radio FATX
 https://radio.fatx.fr/radio_fatx
 
-9f3a1eb4-1bb7-4f21-9fa2-1d49ca9ca6ed
-Radio Dragon
-https://live.aurafm.org/RadioDragon
-
 4e4d9e3a-1495-46cb-938a-3c9ab0b470ae
 Radio Pays d'Aurillac (RPA)
 https://radiola.me/listen/radio_pays_d_aurillac_-28rpa-29/radio.mp3
@@ -7997,3 +7853,147 @@ http://radioespace.ice.infomaniak.ch/radioespace-high.mp3
 ecb854f2-4a6c-43ec-8805-e9e475b190ca
 Ola Radio
 https://ola-radio.radiocult.fm/stream
+
+f7830a1b-4027-4066-bc62-5f264a0aaa55
+Hotmix Classic Rock
+https://streaming.hotmixradio.com/hotmix-classic-rock-en-mp3?provider=radiobrowser
+
+f4b954a0-4118-4e99-be84-9177c67c6cbf
+Radio-Radio Toulouse
+http://62.210.215.26:8000/xstream
+
+5ea4854b-8c68-4ace-b30f-cae87ed4a2ac
+NRJ Classic Rap FR
+https://streaming.nrjaudio.fm/ouw86hsk6j4d
+
+5c6c7a39-0820-4e0e-b048-dd7d2c036cf8
+Music Radio Disco
+https://radio.musicradio.ai/listen/music_radio_disco/radio.mp3
+
+78546f1a-d3b0-4c89-9a78-e02b4bb68dbc
+La baroque titre
+http://radio-metadata.fr:8000/francemusiquelabaroque.m3u
+
+497b3d49-c727-4abf-baac-0b7a2dcc2a41
+RADIO COLLECTION
+https://www.radioking.com/play/radio-collection/296545
+
+5f6081fb-5f52-4a30-ad36-b8f82e45a5b3
+Mydoom-666
+https://mydoom666.radio.fm/md666-128k
+
+7c2bdd5a-81e4-49ec-9128-dd7d3a6e2db2
+Maxi France radio
+https://stream.maxifrance.radio/stream
+
+d7ecda7e-1767-11e9-a80b-52543be04c81
+Radio numéro 1
+http://radiono1.ice.infomaniak.ch/radiono1-128.mp3
+
+f9ec2cd0-9f6c-4c77-b98c-cce9bdf79528
+C9Radio
+https://stream.c9.fr/c9radio-flac.ogg.m3u
+
+7b398fad-2114-11ea-a955-52543be04c81
+Radio Grille Ouverte
+http://stream.radios-arra.fr:8000/rgo#.mp3
+
+6e791b0a-25b6-4abf-9045-8729c9a82efc
+Electrolive Radio
+https://radio13.pro-fhi.net:19199/stream
+
+323ed83b-b6f8-42e8-85ea-aba7a4e05bd0
+Atypique RADIO
+https://listen.radioking.com/radio/572276/stream/632291
+
+fd6c4ea4-632e-4ce6-91c0-3dee07e090cf
+Radio Tidett
+https://listen.radioking.com/radio/260827/stream/305674
+
+e1d29092-7213-457b-831d-becc7593e8b6
+Kalprod
+https://listen.radioking.com/radio/678292/stream/742621
+
+f44ab5b4-cca1-48e5-a757-fef7b3580ed0
+Maxi France
+http://stream.maxifrance.fr:8358/stream
+
+0cab89a5-6643-4768-86b5-bff755cd4d5f
+Hot radio Chambéry
+http://st8.hotradio.fr/32
+
+96175628-0601-11e8-ae97-52543be04c81
+Studio ZEF
+http://www.studiozef.fr:8000/zef.mp3
+
+54c33488-667b-44c1-8ddb-83fd146380a6
+OutOfParadise
+http://ecmanager4.pro-fhi.net:1470/stream
+
+7c0deae5-858d-4b01-b87f-a6b8982a4698
+Evasion FM
+https://evasion78n.ice.infomaniak.ch/evasion78n-128.mp3
+
+23b89519-7c6c-4f20-b133-659a56a716d4
+NRJ Classic RNB
+https://streaming.nrjaudio.fm/ouam9ow2dqao
+
+b8d55e35-9042-488f-8ebb-899ddd1a1163
+Fréquence 3 – Touraine – 99.0 FM
+https://frequence3.net-radio.fr/frequence3-fm37.flac
+
+7781ce25-4137-4baa-9906-9d0bdb068aeb
+Music Radio Rock Grunge
+https://radio.musicradio.ai/listen/music_radio_grunge_rock/radio.mp3
+
+4dd44d31-74ec-4072-bc2b-59380dc0bf78
+Top Radio FR
+https://rocket.streamradio.fr/stream/TopRadioFr
+
+a14c1e8f-0412-4de0-b7e7-9657bf604bd4
+Oxygène Melun
+https://str0.creacast.com/oxy-melun
+
+c652f9de-55b5-4022-88a4-d7b412ef2dfd
+radio.proxlab.fr
+https://radio.proxlab.fr/radio/8000/radio.mp3
+
+e81bec59-ff56-45de-b859-071d29bb3e25
+LGTDZ
+https://listen.radioking.com/radio/483668/stream/540239
+
+9d7248eb-ffe9-4c2d-9792-63b788c3bfc8
+Flash80' Radio
+https://manager11.streamradio.fr:1535/stream
+
+a9e95cfe-9e0e-4dbe-9b67-7d52de5b940b
+M40 Mylène Farmer
+https://live.m40radio.fr/listen/m40-mylene-farmer/m40-mylene-farmer-128.mp3
+
+962521bb-0601-11e8-ae97-52543be04c81
+Radio Campus Amiens
+http://live.radio-campus.org:8000/amiens
+
+96134416-0601-11e8-ae97-52543be04c81
+RCF Alpha
+http://rcf.streamakaci.com/rcf35.mp3
+
+09297c61-bc43-4874-aa5b-357fe180cc86
+NRJ Classic Rock
+https://streaming.nrjaudio.fm/ouhm2bapu6pb
+
+b4b9dc3c-af80-4595-961d-0f085358d3d3
+Fréquence 3 – Loir-et-Cher – 89.9 FM
+https://frequence3.net-radio.fr/frequence3-fm41.flac
+
+5f8e5140-d97e-4f4b-95eb-d28b1240db5f
+Music Radio Drum & Bass
+https://radio.musicradio.ai/listen/music_radio_drum__bass/radio.mp3
+
+906a376c-da1e-4155-90f5-173b086734d8
+Transat FM
+https://transatfm.ice.infomaniak.ch/transatfm-128.aac
+
+f48b94f1-c109-4b42-9313-fe393c7dc8a6
+Radionote
+https://s18.myradiostream.com:9948/listen.mp3
